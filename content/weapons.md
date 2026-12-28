@@ -8,6 +8,7 @@
 - **DPS** is damage per hit divided by swing time. **Setup gain** compares it with the same weapon in iron, without enchants, in normal style.
 - **Damage** is before armour, dodging, parrying and misses. A health bar has 65,535 points. The damage roll is random, so this is the average.
 - **Hostile creature** means nearly everything that attacks you: trolls, goblins, spiders, wolves, bears, dragons and so on. Silver and electrum are better against these.
+- **Useful WoA** is how much Wind of Ages the weapon can still use with your settings. Power above that is wasted.
 - Weapons made of wood or stone get no bonus from the chosen metal. **A long spear counts as wooden**, even with a metal tip.
 - **Not in the table:** bows, bare hands and unique artifacts.
 - **Not included in the numbers:** the fighting style's own damage bonus, critical hits, and bonuses from gods or meditation.
@@ -21,9 +22,25 @@
 - Weapon skill makes you up to 10% faster.
 - Aggressive style makes **two-handed** weapons 10% faster. One-handed weapons gain no speed from it.
 - Defensive style adds 1 second to every swing.
-- **No swing is ever faster than 3 seconds.** Weapons with a base speed of 3, such as the small axe, reach this limit quickly. More speed is then wasted.
+- [wo] **No swing is ever faster than 3 seconds.** See [Fast weapons](#fast-weapons).
 - With stamina almost empty, each swing takes 1 second longer.
 - Frantic Charge takes up to 10% off the time, but only if the weapon has no Wind of Ages.
+
+## Fast weapons
+
+[code] Small axes, short swords, small mauls, sickles, crowbars and knives are already close to the limit of 3 seconds. Extra speed is mostly wasted on them. This is how much Wind of Ages power they can use, in normal style:
+
+{FAST_WEAPONS}
+
+What to do with such a weapon:
+
+- **Do not make it from glimmersteel for the speed.** Adamantine and seryll do more, and silver does too against hostile creatures.
+- **Skip Wind of Ages and Blessings of the Dark, and cast Nimbleness instead.** An item can hold only one of these three.
+- **For skillgain, add Circle of Cunning.** It goes together with Nimbleness. It does not go together with Blessings of the Dark.
+
+Nimbleness of 100 gives 3.3 combat rating. In an even fight, with 20 rating on both sides, you hit about 5% more often and get hit about 5% less often. Against a much weaker target it does less.
+
+**If only damage counts,** an iron small axe at skill 90 still gains 7.7% from the first 46 power of Wind of Ages. Anything above that does nothing.
 
 ## Damage
 
@@ -61,7 +78,9 @@ The last three columns show the DPS compared with iron, against a hostile creatu
 | Essence Drain | Extra wound of 10% of the hit, and heals you |
 | Bloodthirst | QL/100 × power added to the damage, so at most 10,000 per hit |
 | Venom | [wo] All damage becomes poison. 80% of normal damage at power 0, 100% at power 100{ref:Official patch notes of Wurm Online, 28 April 2026.} |
-| Nimbleness | 3.3 points of combat rating, so you hit more often. No damage |
+| Nimbleness | 3.3 points of combat rating, so you hit more often and get hit less. No damage |
+
+A weapon can hold one enchant from the damage group (Flaming Aura, Frostbrand, Rotting Touch, Essence Drain, Bloodthirst, Venom, Life Transfer) and one from the speed group (Wind of Ages, Blessings of the Dark, Nimbleness).
 
 Bloodthirst adds the same amount to every weapon. That is why it helps light weapons the most.
 
@@ -94,5 +113,4 @@ Bloodthirst adds the same amount to every weapon. That is why it helps light wea
 ## Still to check
 
 - [open] Base damage of the huge club. The code says 8, an old player spreadsheet says 7.
-- [open] Is the shortest swing on Wurm Online also 3 seconds? Test: a small axe with high Wind of Ages, with times taken from the combat log.
 - [open] Are base damage and base speed still the same on Wurm Online? The official patch notes since June 2020 that we searched mention no change.

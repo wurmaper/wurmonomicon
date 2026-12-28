@@ -1,5 +1,5 @@
 """Builds the Wurmonomicon site. Usage: py build.py  -> open docs/index.html"""
-import hashlib, html, json, os, re, shutil
+import hashlib, html, json, math, os, re, shutil
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # file name: categories shown at the bottom of the article
@@ -170,6 +170,16 @@ def weapon_materials():
     return '| Material | Damage | Base swing time | Damage to hostile creatures | Small axe | Large axe | Huge axe |\n|---|---|---|---|---|---|---|\n' + '\n'.join(rows)
 
 
+def fast_table():
+    def need(speed, skill):
+        v = math.ceil(max(0, speed * (1 - skill / 1000) + .5 - 3) / .5 * 100 - 1e-6)
+        return 'all' if v > 100 else 'up to %d' % v if v else '**none**'
+    rows = [('Base speed 2: butchering and sacrificial knife', 2), ('Base speed 3: small axe, short sword, small maul, sickle, crowbar', 3),
+            ('The same weapons in glimmersteel', 2.7), ('Base speed 4: large axe, longsword, metal staff', 4), ('The same weapons in glimmersteel', 3.6)]
+    return '| Weapon | Skill 50 | Skill 70 | Skill 90 | Skill 100 |\n|---|---|---|---|---|\n' + '\n'.join(
+        '| %s | ' % n + ' | '.join(need(v, s) for s in (50, 70, 90, 100)) + ' |' for n, v in rows)
+
+
 def yield_table():
     points = [0, 250, 750, 1250, 2297]
     rows = ['| %d | ' % f + ' | '.join(str(int(f / 15 + int(p / (100 - f / 15) / 1.5))) for p in points) + ' |' for f in (30, 50, 70, 90, 100)]
@@ -233,7 +243,7 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())

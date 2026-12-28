@@ -57,7 +57,10 @@
     function calc(w, s) {
       var m = w.metal ? METALS[s.mat] : METALS.Iron, q = s.ql / 100;
       var time = w.speed * m[1] * (1 - s.skill / 1000) + 0.5 - 0.5 * s.woa / 100;
-      if (s.aggressive && w.hands === 2) time *= 0.9;
+      var style = s.aggressive && w.hands === 2 ? 0.9 : 1;
+      // Wind of Ages power that brings the swing down to the shortest time, 3 seconds
+      var need = Math.max(0, Math.ceil(((w.speed * m[1] * (1 - s.skill / 1000) + 0.5) * style - 3) / (0.5 * style) * 100 - 1e-6));
+      time *= style;
       var hit = 1000 * w.base * (q * (1 + s.str / 300) * 0.75 + 2.4 * Math.max(0.05, 1 - (1 - q) * (1 - q)));
       if (s.ench === 'bt') hit += q * s.pow;
       hit *= m[0] * (s.hunter ? m[2] : 1) * (1 + (s.str - 20) / 200);
@@ -68,7 +71,7 @@
       // extra wounds of 500 points or less are dropped
       hit += (extra > 500 ? extra : 0) + (poison > 500 ? poison : 0);
       time = Math.max(3, time);
-      return { hit: hit, time: time, dps: hit / time };
+      return { hit: hit, time: time, dps: hit / time, need: need };
     }
     function show() {
       var ench = $('w-ench').value;
@@ -91,7 +94,7 @@
         var tr = el('tr', '', body), first = el('td', r.url ? '' : r.name, tr);
         if (r.url) el('a', r.name, first).href = r.url;
         var gain = Math.abs(r.gain) < 0.05 ? '0%' : (r.gain > 0 ? '+' : '\u2212') + Math.abs(r.gain).toFixed(1) + '%';
-        [Math.round(r.dps).toLocaleString('en'), gain, Math.round(r.hit).toLocaleString('en'), r.time.toFixed(2), r.hands].forEach(function (v) { el('td', String(v), tr).className = 'n'; });
+        [Math.round(r.dps).toLocaleString('en'), gain, Math.round(r.hit).toLocaleString('en'), r.time.toFixed(2), r.need ? r.need > 100 ? 'all' : 'up to ' + r.need : 'none', r.hands].forEach(function (v) { el('td', String(v), tr).className = 'n'; });
         el('td', s.ench === 've' ? 'poison' : r.type, tr);
         [r.reach, r.parry, r.crit, r.penalty, r.kg, r.base, r.speed].forEach(function (v) { el('td', String(v), tr).className = 'n'; });
         el('td', r.skill, tr);
@@ -113,7 +116,7 @@
     table.tHead.addEventListener('click', function (e) {
       var k = e.target.dataset.k;
       if (!k) return;
-      dir = k === key ? -dir : { name: 1, type: 1, skill: 1, time: 1, speed: 1, penalty: 1 }[k] || -1;
+      dir = k === key ? -dir : { name: 1, type: 1, skill: 1, time: 1, speed: 1, penalty: 1, need: 1 }[k] || -1;
       key = k;
       show();
     });
