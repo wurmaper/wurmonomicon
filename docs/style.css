@@ -69,3 +69,10 @@ sup{line-height:0;font-size:.75em}
 .columns ul{columns:15rem;margin-top:.3rem}
 .columns li{margin:.1rem 0;break-inside:avoid}
 @media (max-width:50rem){.page{flex-direction:column;padding:.8rem}.side{flex:none;flex-flow:row wrap;gap:.2rem 1rem}.side h3{flex:1 0 100%;margin-top:.4rem}main{padding:.9rem;width:100%}.infobox{float:none;width:100%;margin:0 0 1rem}.search{margin-left:0;flex:1 1 100%}#results{left:0;right:auto}}
+figure{margin:1rem 0}
+figcaption{font-size:.9rem;color:var(--soft);margin-top:.3rem}
+.map{width:19rem;max-width:100%;display:block;border:1px solid var(--line)}
+.map rect{stroke:var(--card);stroke-width:1}
+.map .out{fill:var(--line)}
+.map .in{fill:#d9b23c}
+.map .hive{fill:#6b3d00}

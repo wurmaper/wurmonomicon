@@ -123,6 +123,16 @@ def hive_table():
         '| %s | %d | %d × %d |' % (n * n if n == 10 else '%d to %d' % (n * n, (n + 1) ** 2 - 1), n, 2 * n + 1, 2 * n + 1) for n in range(1, 11))
 
 
+def hive_map():
+    """Drawing of the area covered by a 56 QL hive; put in after the text is converted."""
+    size, n, reach = 16, 19, 7
+    mid = n // 2
+    cells = ''.join('<rect x="%d" y="%d" width="%d" height="%d" class="%s"/>' % (x * size, y * size, size, size,
+                    'hive' if x == y == mid else 'in' if max(abs(x - mid), abs(y - mid)) <= reach else 'out') for y in range(n) for x in range(n))
+    return ('<figure><svg class="map" viewBox="0 0 %d %d" role="img" aria-label="Square of 15 by 15 tiles with the hive in the middle tile">%s</svg>'
+            '<figcaption>Range of a hive of 56 QL. The dark tile is the hive.</figcaption></figure>') % (n * size, n * size, cells)
+
+
 def yield_table():
     points = [0, 250, 750, 1250, 2297]
     rows = ['| %d | ' % f + ' | '.join(str(int(f / 15 + int(p / (100 - f / 15) / 1.5))) for p in points) + ' |' for f in (30, 50, 70, 90, 100)]
@@ -230,7 +240,7 @@ def main():
     for file, title, text, box, categories in pages:
         text = wiki(text, urls)
         if file[:-5] in ARTICLES:
-            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '')):
+            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '').replace('{HIVE_MAP}', '')):
                 h = re.match(r'## (.+)', part)
                 search.append([title, h[1] if h else '', file + ('#' + slug(h[1]) if h else ''), ' '.join(plain(part).split())])
         elif file.startswith('skill-'):
@@ -240,6 +250,7 @@ def main():
         if refs:
             toc.append(('references', 'References'))
         body = body.replace('<p>{ITEM_TABLE}</p>', read('item_table.html') if file == 'items.html' else '')
+        body = body.replace('<p>{HIVE_MAP}</p>', hive_map())
         if file == 'all-pages.html':
             body = '<div class="columns">' + body + '</div>'
         elif len(toc) > 3 and file != 'index.html':

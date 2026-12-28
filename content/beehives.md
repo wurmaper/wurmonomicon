@@ -14,7 +14,11 @@
 
 {HIVE_TABLE}
 
-If two hives reach the same tile, the one with more range left at that tile wins. If that is equal, the higher QL wins. The other hive gets nothing from the tile, even if the winner is full.
+[wo] The row for 49 to 63 QL was checked in the game: a hive of 56 QL reached 7 tiles in every direction, a square of 15 × 15 tiles with the hive in the middle.{ref:Measured by a Wurm Online player, December 2026.}
+
+{HIVE_MAP}
+
+[code] If two hives reach the same tile, the one with more range left at that tile wins. If that is equal, the higher QL wins. The other hive gets nothing from the tile, even if the winner is full.
 
 ## What bees do for a field
 
@@ -71,4 +75,5 @@ The second part is rounded down before adding, then the total is rounded down.
 
 ## Still to check
 
-- [open] None of this has been measured on Wurm Online yet. A good test: two equal fields, raked the same way, one inside and one outside the range of a hive.
+- [open] The range has been checked at one quality only. A second one, such as 48 or 64 QL, would settle the formula.
+- [open] The effect on the harvest has not been measured on Wurm Online yet. A good test: two equal fields, raked the same way, one inside and one outside the range of a hive.
