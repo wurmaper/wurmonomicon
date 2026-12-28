@@ -10,6 +10,7 @@ This is an early draft. If you find a mistake, please [open an issue](https://gi
 
 - Articles are text files in `content/`. `[[Page]]` links to another page, and `[wo]`, `[code]` and `[open]` are the source labels.
 - `python build.py` (Python 3.8 or newer) rebuilds the website in `docs/`.
+- `content/weapons.json` holds the weapon values, made by `tools/extract_weapons.py`.
 - `content/items.json` holds the item data taken from Wurm Unlimited.
 
 Unofficial fan project, not affiliated with the makers of Wurm Online.

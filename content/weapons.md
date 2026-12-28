@@ -1,0 +1,98 @@
+# Weapons
+> Damage and speed of melee weapons, for the material, enchants and fighting style you choose.
+
+[code] The table works out each weapon with the formulas from Wurm Unlimited.{ref:Wurm Unlimited server code, classes WeaponCreator, Weapon and CombatHandler.} Click a column to sort by it.
+
+{WEAPON_TABLE}
+
+- **DPS** is damage per hit divided by swing time. **Setup gain** compares it with the same weapon in iron, without enchants, in normal style.
+- **Damage** is before armour, dodging, parrying and misses. A health bar has 65,535 points. The damage roll is random, so this is the average.
+- **Hostile creature** means nearly everything that attacks you: trolls, goblins, spiders, wolves, bears, dragons and so on. Silver and electrum are better against these.
+- Weapons made of wood or stone get no bonus from the chosen metal. **A long spear counts as wooden**, even with a metal tip.
+- **Not in the table:** bows, bare hands and unique artifacts.
+- **Not included in the numbers:** the fighting style's own damage bonus, critical hits, and bonuses from gods or meditation.
+
+## Swing time
+
+[code]
+
+`time = base speed × material × (1 − skill/1000) + 0.5 − 0.5 × WoA/100`
+
+- Weapon skill makes you up to 10% faster.
+- Aggressive style makes **two-handed** weapons 10% faster. One-handed weapons gain no speed from it.
+- Defensive style adds 1 second to every swing.
+- **No swing is ever faster than 3 seconds.** Weapons with a base speed of 3, such as the small axe, reach this limit quickly. More speed is then wasted.
+- With stamina almost empty, each swing takes 1 second longer.
+- Frantic Charge takes up to 10% off the time, but only if the weapon has no Wind of Ages.
+
+## Damage
+
+[code]
+
+`damage = 1000 × base × (QL/100 × (1 + strength/300) × roll + 2.4 × (1 − (1 − QL/100)²))`
+
+- The roll is between 0.5 and 1. The QL here is the QL after damage, so repair your weapon.
+- The result is multiplied by the material and by `1 + (strength − 20)/200`.
+- Weapon skill below 50 costs up to 20% of the damage. Above 50 it adds no damage, only speed.
+- Aggressive style can add up to 25% more damage, depending on the aggressive fighting skill and a roll. The table leaves this out.
+- Defensive style takes away 20% to 50% of the damage.
+- **Rarity adds no damage and no speed.** It only raises the critical hit chance, by 10%, 30% or 50% of its value.
+
+## Materials
+
+[code]
+
+{WEAPON_MATERIALS}
+
+The last three columns show the DPS compared with iron, against a hostile creature, with no Wind of Ages, in normal style, at skill 90. Glimmersteel helps fast weapons less because of the limit of 3 seconds.
+
+- Iron and steel are equal here. Steel only does 2.5% more damage to the armour of the target.
+- Copper and lead add a poison wound of 30% and 75% of the hit. That does not make up for their low damage.
+
+## Enchants
+
+[code]
+
+| Enchant | Effect at power 100 |
+|---|---|
+| Wind of Ages, Blessings of the Dark | 0.5 seconds faster swing |
+| Flaming Aura, Frostbrand | Extra wound of 33% of the hit |
+| Rotting Touch | 20% more damage and an infection |
+| Essence Drain | Extra wound of 10% of the hit, and heals you |
+| Bloodthirst | QL/100 × power added to the damage, so at most 10,000 per hit |
+| Venom | [wo] All damage becomes poison. 80% of normal damage at power 0, 100% at power 100{ref:Official patch notes of Wurm Online, 28 April 2026.} |
+| Nimbleness | 3.3 points of combat rating, so you hit more often. No damage |
+
+Bloodthirst adds the same amount to every weapon. That is why it helps light weapons the most.
+
+## Runes
+
+[code] **No rune changes the damage or the swing time.** The combat code never looks at them, and that includes runes with "usage speed". Some runes help in other ways:
+
+- **Skill level on skill checks:** better rolls when you parry with the weapon.
+- **Reduced weight:** a lighter weapon is easier to parry with. This is a small effect.
+- **Reduced damage taken:** the weapon wears down more slowly, so it keeps its QL longer.
+
+## Critical hits
+
+- [wo] Since 11 March 2021 critical hits also work against creatures. They do 150% of the damage.{ref:Official patch notes of Wurm Online, 11 March 2021.}
+- [code] In Wurm Unlimited they only worked against players.
+- [code] The chance is at most 2% for a weapon you can make (short sword). On average that adds 1% damage, so do not choose a weapon for it.
+
+## Reach, parrying and rating penalty
+
+[code]
+
+- **Reach** sets the best distance to the target: 1 metre plus 0.3 metres for each point. If you are off by more than 1 metre, you lose 1 point of combat rating, and by more than 2 metres, 2 points.
+- **Parry %** is the chance that a parry is tried at all. After that you still need a roll. Swords parry about twice as easily as other weapons of the same weight, and light weapons parry more easily than heavy ones.
+- **Rating penalty** is taken from your combat rating while you use the weapon. Most tools have one.
+
+## Changes on Wurm Online
+
+- [wo] On PvP servers a sickle or a scythe swings 1 second slower against other players.{ref:Official patch notes of Wurm Online, 22 December 2023.} The table does not include this.
+
+## Still to check
+
+- [open] Base damage of the huge club. The code says 8, an old player spreadsheet says 7.
+- [open] Is the shortest swing on Wurm Online also 3 seconds? Test: a small axe with high Wind of Ages, with times taken from the combat log.
+- [open] Are base damage and base speed still the same on Wurm Online? The official patch notes since June 2020 that we searched mention no change.

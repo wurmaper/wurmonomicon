@@ -4,7 +4,7 @@ import hashlib, html, json, os, re, shutil
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # file name: categories shown at the bottom of the article
 ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'meditation': ['Mechanics'], 'special-tiles': ['Mechanics'],
-            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'items': ['Items']}
+            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'items': ['Items']}
 LABELS = {'wo': 'Confirmed on WO', 'code': 'WU code', 'open': 'Unverified'}
 # Percent of rolls that give skill; simulated with the roll formula from the skillgain article.
 SG_DIFF = [1, 10, 20, 30, 40, 50, 60, 70, 80, 90]
@@ -155,6 +155,21 @@ def far_map():
             'Blue: the four far points.</figcaption></figure>') % (n * size, n * size, ''.join(parts))
 
 
+# damage, swing time, damage to hostile creatures, extra poison wound
+METALS = {'Iron': (1, 1, 1, 0), 'Steel': (1, 1, 1, 0), 'Adamantine': (1.1, 1, 1, 0), 'Glimmersteel': (1, .9, 1, 0), 'Seryll': (1.05, .95, 1, 0),
+          'Silver': (1, 1, 1.1, 0), 'Electrum': (1, 1.025, 1.05, 0), 'Gold': (.975, 1.05, 1, 0), 'Brass': (.99, 1, 1, 0), 'Bronze': (.985, 1, 1, 0),
+          'Tin': (.925, .96, 1, 0), 'Zinc': (.9, .95, 1, 0), 'Copper': (.65, 1, 1, .3), 'Lead': (.5, 1, 1, .75)}
+
+
+def weapon_materials():
+    def gain(speed, m):
+        time = lambda k: max(3, speed * k * .91 + .5)
+        return (m[0] * m[2] * (1 + m[3]) / time(m[1]) * time(1) - 1) * 100
+    sign = lambda v: '0' if abs(v) < .05 else ('%+.1f%%' % v).replace('-', '\u2212').replace('.0%', '%')
+    rows = ['| %s | ' % n + ' | '.join([sign((m[0] - 1) * 100), sign((m[1] - 1) * 100), sign((m[2] - 1) * 100)] + [sign(gain(s, m)) for s in (3, 4, 6)]) + ' |' for n, m in METALS.items()]
+    return '| Material | Damage | Base swing time | Damage to hostile creatures | Small axe | Large axe | Huge axe |\n|---|---|---|---|---|---|---|\n' + '\n'.join(rows)
+
+
 def yield_table():
     points = [0, 250, 750, 1250, 2297]
     rows = ['| %d | ' % f + ' | '.join(str(int(f / 15 + int(p / (100 - f / 15) / 1.5))) for p in points) + ' |' for f in (30, 50, 70, 90, 100)]
@@ -218,7 +233,7 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())
@@ -262,7 +277,7 @@ def main():
     for file, title, text, box, categories in pages:
         text = wiki(text, urls)
         if file[:-5] in ARTICLES:
-            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '').replace('{HIVE_MAP}', '').replace('{FAR_MAP}', '')):
+            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '').replace('{HIVE_MAP}', '').replace('{FAR_MAP}', '').replace('{WEAPON_TABLE}', '')):
                 h = re.match(r'## (.+)', part)
                 search.append([title, h[1] if h else '', file + ('#' + slug(h[1]) if h else ''), ' '.join(plain(part).split())])
         elif file.startswith('skill-'):
@@ -273,6 +288,7 @@ def main():
             toc.append(('references', 'References'))
         body = body.replace('<p>{ITEM_TABLE}</p>', read('item_table.html') if file == 'items.html' else '')
         body = body.replace('<p>{HIVE_MAP}</p>', hive_map()).replace('<p>{FAR_MAP}</p>', far_map())
+        body = body.replace('<p>{WEAPON_TABLE}</p>', read('weapon_table.html') if file == 'weapons.html' else '')
         if file == 'all-pages.html':
             body = '<div class="columns">' + body + '</div>'
         elif len(toc) > 3 and file != 'index.html':
@@ -286,7 +302,10 @@ def main():
         page = title if file == 'index.html' else title + ' - Wurmonomicon'
         write(file, layout.replace('{TITLE}', page).replace('{BODY}', body).replace('href="%s"' % file, 'href="%s" aria-current="page"' % file))
     dump = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
-    write('data.js', 'var PAGES=%s;\nvar ITEMS=%s;\n' % (dump(search), dump(items)))
+    weapons = json.loads(read('content', 'weapons.json'))
+    for w in weapons:
+        w['url'] = by_name[w.pop('page')]['url'] if w['page'] else ''
+    write('data.js', 'var PAGES=%s;\nvar ITEMS=%s;\nvar WEAPONS=%s;\nvar METALS=%s;\n' % (dump(search), dump(items), dump(weapons), dump(METALS)))
     write('.nojekyll', '')
     print('built', len(pages), 'pages')
 

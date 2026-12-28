@@ -30,13 +30,13 @@ table{border-collapse:collapse;background:var(--card);font-variant-numeric:tabul
 th,td{border:1px solid var(--line);padding:.35rem .7rem;text-align:left;vertical-align:top}
 th{font-weight:600}
 td b{color:var(--accent)}
-#items{width:100%;font-size:.94rem}
+.sortable{width:100%;font-size:.94rem}
 #items td:nth-child(2),#items td:nth-child(3){text-align:right}
-#items button{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
-#items button::after{content:" \2195";color:var(--soft)}
-#items th[aria-sort=ascending] button::after{content:" \2191"}
-#items th[aria-sort=descending] button::after{content:" \2193"}
-#items small{color:var(--soft)}
+.sortable button{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.sortable button::after{content:" \2195";color:var(--soft)}
+.sortable th[aria-sort=ascending] button::after{content:" \2191"}
+.sortable th[aria-sort=descending] button::after{content:" \2193"}
+.sortable small{color:var(--soft)}
 .filters{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;margin-top:1.5rem}
 #count{color:var(--soft);margin-bottom:0}
 footer{padding:1.5rem;text-align:center;font-size:.85rem;color:var(--soft)}
@@ -80,3 +80,8 @@ figcaption{font-size:.9rem;color:var(--soft);margin-top:.3rem}
 .far-map{width:26rem}
 .map line{stroke:var(--soft);stroke-width:2;stroke-dasharray:5 5}
 .map text{fill:currentColor;font-size:15px;font-weight:700;text-anchor:middle}
+#weapons td{white-space:nowrap}
+#weapons th{vertical-align:bottom}
+#weapons td.n{text-align:right}
+#weapons th:first-child,#weapons td:first-child{position:sticky;left:0;background:var(--card)}
+#w-count{color:var(--soft);margin-bottom:0}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weapons - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=b604b915">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html">Repairing</a>
+<a href="beehives.html">Beehives and farming</a>
+<a href="flowers.html">Flowers</a>
+<a href="weapons.html" aria-current="page">Weapons</a>
+<a href="meditation.html">Meditation</a>
+<a href="special-tiles.html">Special tiles</a>
+<a href="meditation-questions.html">Meditation questions</a>
+<a href="meditation-messages.html">Meditation messages</a>
+<h3>Lists</h3>
+<a href="items.html">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Weapons</h1>
+<p class="lead">Damage and speed of melee weapons, for the material, enchants and fighting style you choose.</p>
+<p><span class="tag code">WU code</span> The table works out each weapon with the formulas from Wurm Unlimited.<sup><a href="#ref-1">[1]</a></sup> Click a column to sort by it.</p>
+<div class="filters" id="setup">
+<label>Material <select id="w-mat"></select></label>
+<label>Fighting style <select id="w-style"><option value="0">Normal</option><option value="1">Aggressive</option></select></label>
+<label>Wind of Ages <input id="w-woa" inputmode="decimal" size="4" value="0"></label>
+<label>Damage enchant <select id="w-ench"><option value="">None</option><option value="fa">Flaming Aura</option><option value="fa">Frostbrand</option><option value="rt">Rotting Touch</option><option value="bt">Bloodthirst</option><option value="ed">Essence Drain</option><option value="ve">Venom</option></select></label>
+<label>Its power <input id="w-pow" inputmode="decimal" size="6" value="0"></label>
+<label>Weapon QL <input id="w-ql" inputmode="decimal" size="4" value="90"></label>
+<label>Weapon skill <input id="w-skill" inputmode="decimal" size="4" value="90"></label>
+<label>Body strength <input id="w-str" inputmode="decimal" size="4" value="30"></label>
+</div>
+<div class="filters">
+<label><input id="w-hunter" type="checkbox" checked> Target is a hostile creature</label>
+<label><input id="w-tools" type="checkbox"> Show tools too</label>
+<label>Hands <select id="w-hands"><option value="">Any</option><option value="1">One</option><option value="2">Two</option></select></label>
+</div>
+<p id="w-count" role="status"></p>
+<div class="scroll"><table id="weapons" class="sortable"><thead><tr>
+<th><button data-k="name">Weapon</button></th><th><button data-k="dps">DPS</button></th><th><button data-k="gain">Setup gain</button></th><th><button data-k="hit">Damage per hit</button></th><th><button data-k="time">Swing (s)</button></th><th><button data-k="hands">Hands</button></th><th><button data-k="type">Damage type</button></th><th><button data-k="reach">Reach</button></th><th><button data-k="parry">Parry %</button></th><th><button data-k="crit">Crit %</button></th><th><button data-k="penalty">Rating penalty</button></th><th><button data-k="kg">Weight (kg)</button></th><th><button data-k="base">Base damage</button></th><th><button data-k="speed">Base speed</button></th><th><button data-k="skill">Skill</button></th>
+</tr></thead><tbody></tbody></table></div>
+
+<ul><li><b>DPS</b> is damage per hit divided by swing time. <b>Setup gain</b> compares it with the same weapon in iron, without enchants, in normal style.</li><li><b>Damage</b> is before armour, dodging, parrying and misses. A health bar has 65,535 points. The damage roll is random, so this is the average.</li><li><b>Hostile creature</b> means nearly everything that attacks you: trolls, goblins, spiders, wolves, bears, dragons and so on. Silver and electrum are better against these.</li><li>Weapons made of wood or stone get no bonus from the chosen metal. <b>A long spear counts as wooden</b>, even with a metal tip.</li><li><b>Not in the table:</b> bows, bare hands and unique artifacts.</li><li><b>Not included in the numbers:</b> the fighting style's own damage bonus, critical hits, and bonuses from gods or meditation.</li></ul>
+<details class="toc" open><summary>Contents</summary><ol><li><a href="#swing-time">Swing time</a></li><li><a href="#damage">Damage</a></li><li><a href="#materials">Materials</a></li><li><a href="#enchants">Enchants</a></li><li><a href="#runes">Runes</a></li><li><a href="#critical-hits">Critical hits</a></li><li><a href="#reach-parrying-and-rating-penalty">Reach, parrying and rating penalty</a></li><li><a href="#changes-on-wurm-online">Changes on Wurm Online</a></li><li><a href="#still-to-check">Still to check</a></li><li><a href="#references">References</a></li></ol></details>
+<h2 id="swing-time">Swing time</h2>
+<p><span class="tag code">WU code</span></p>
+<p class="formula"><code>time = base speed × material × (1 − skill/1000) + 0.5 − 0.5 × WoA/100</code></p>
+<ul><li>Weapon skill makes you up to 10% faster.</li><li>Aggressive style makes <b>two-handed</b> weapons 10% faster. One-handed weapons gain no speed from it.</li><li>Defensive style adds 1 second to every swing.</li><li><b>No swing is ever faster than 3 seconds.</b> Weapons with a base speed of 3, such as the small axe, reach this limit quickly. More speed is then wasted.</li><li>With stamina almost empty, each swing takes 1 second longer.</li><li>Frantic Charge takes up to 10% off the time, but only if the weapon has no Wind of Ages.</li></ul>
+<h2 id="damage">Damage</h2>
+<p><span class="tag code">WU code</span></p>
+<p class="formula"><code>damage = 1000 × base × (QL/100 × (1 + strength/300) × roll + 2.4 × (1 − (1 − QL/100)²))</code></p>
+<ul><li>The roll is between 0.5 and 1. The QL here is the QL after damage, so repair your weapon.</li><li>The result is multiplied by the material and by <code>1 + (strength − 20)/200</code>.</li><li>Weapon skill below 50 costs up to 20% of the damage. Above 50 it adds no damage, only speed.</li><li>Aggressive style can add up to 25% more damage, depending on the aggressive fighting skill and a roll. The table leaves this out.</li><li>Defensive style takes away 20% to 50% of the damage.</li><li><b>Rarity adds no damage and no speed.</b> It only raises the critical hit chance, by 10%, 30% or 50% of its value.</li></ul>
+<h2 id="materials">Materials</h2>
+<p><span class="tag code">WU code</span></p>
+<div class="scroll"><table><thead><tr><th>Material</th><th>Damage</th><th>Base swing time</th><th>Damage to hostile creatures</th><th>Small axe</th><th>Large axe</th><th>Huge axe</th></tr></thead><tbody><tr><td>Iron</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Steel</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Adamantine</td><td>+10%</td><td>0</td><td>0</td><td>+10%</td><td>+10%</td><td>+10%</td></tr><tr><td>Glimmersteel</td><td>0</td><td>−10%</td><td>0</td><td>+7.7%</td><td>+9.6%</td><td>+10.1%</td></tr><tr><td>Seryll</td><td>+5%</td><td>−5%</td><td>0</td><td>+9.6%</td><td>+9.8%</td><td>+10%</td></tr><tr><td>Silver</td><td>0</td><td>0</td><td>+10%</td><td>+10%</td><td>+10%</td><td>+10%</td></tr><tr><td>Electrum</td><td>0</td><td>+2.5%</td><td>+5%</td><td>+2.8%</td><td>+2.7%</td><td>+2.6%</td></tr><tr><td>Gold</td><td>−2.5%</td><td>+5%</td><td>0</td><td>−6.5%</td><td>−6.6%</td><td>−6.8%</td></tr><tr><td>Brass</td><td>−1%</td><td>0</td><td>0</td><td>−1%</td><td>−1%</td><td>−1%</td></tr><tr><td>Bronze</td><td>−1.5%</td><td>0</td><td>0</td><td>−1.5%</td><td>−1.5%</td><td>−1.5%</td></tr><tr><td>Tin</td><td>−7.5%</td><td>−4%</td><td>0</td><td>−4.3%</td><td>−4.1%</td><td>−4%</td></tr><tr><td>Zinc</td><td>−10%</td><td>−5%</td><td>0</td><td>−6%</td><td>−5.9%</td><td>−5.7%</td></tr><tr><td>Copper</td><td>−35%</td><td>0</td><td>0</td><td>−15.5%</td><td>−15.5%</td><td>−15.5%</td></tr><tr><td>Lead</td><td>−50%</td><td>0</td><td>0</td><td>−12.5%</td><td>−12.5%</td><td>−12.5%</td></tr></tbody></table></div>
+<p>The last three columns show the DPS compared with iron, against a hostile creature, with no Wind of Ages, in normal style, at skill 90. Glimmersteel helps fast weapons less because of the limit of 3 seconds.</p>
+<ul><li>Iron and steel are equal here. Steel only does 2.5% more damage to the armour of the target.</li><li>Copper and lead add a poison wound of 30% and 75% of the hit. That does not make up for their low damage.</li></ul>
+<h2 id="enchants">Enchants</h2>
+<p><span class="tag code">WU code</span></p>
+<div class="scroll"><table><thead><tr><th>Enchant</th><th>Effect at power 100</th></tr></thead><tbody><tr><td>Wind of Ages, Blessings of the Dark</td><td>0.5 seconds faster swing</td></tr><tr><td>Flaming Aura, Frostbrand</td><td>Extra wound of 33% of the hit</td></tr><tr><td>Rotting Touch</td><td>20% more damage and an infection</td></tr><tr><td>Essence Drain</td><td>Extra wound of 10% of the hit, and heals you</td></tr><tr><td>Bloodthirst</td><td>QL/100 × power added to the damage, so at most 10,000 per hit</td></tr><tr><td>Venom</td><td><span class="tag wo">Confirmed on WO</span> All damage becomes poison. 80% of normal damage at power 0, 100% at power 100<sup><a href="#ref-2">[2]</a></sup></td></tr><tr><td>Nimbleness</td><td>3.3 points of combat rating, so you hit more often. No damage</td></tr></tbody></table></div>
+<p>Bloodthirst adds the same amount to every weapon. That is why it helps light weapons the most.</p>
+<h2 id="runes">Runes</h2>
+<p><span class="tag code">WU code</span> <b>No rune changes the damage or the swing time.</b> The combat code never looks at them, and that includes runes with "usage speed". Some runes help in other ways:</p>
+<ul><li><b>Skill level on skill checks:</b> better rolls when you parry with the weapon.</li><li><b>Reduced weight:</b> a lighter weapon is easier to parry with. This is a small effect.</li><li><b>Reduced damage taken:</b> the weapon wears down more slowly, so it keeps its QL longer.</li></ul>
+<h2 id="critical-hits">Critical hits</h2>
+<ul><li><span class="tag wo">Confirmed on WO</span> Since 11 March 2021 critical hits also work against creatures. They do 150% of the damage.<sup><a href="#ref-3">[3]</a></sup></li><li><span class="tag code">WU code</span> In Wurm Unlimited they only worked against players.</li><li><span class="tag code">WU code</span> The chance is at most 2% for a weapon you can make (short sword). On average that adds 1% damage, so do not choose a weapon for it.</li></ul>
+<h2 id="reach-parrying-and-rating-penalty">Reach, parrying and rating penalty</h2>
+<p><span class="tag code">WU code</span></p>
+<ul><li><b>Reach</b> sets the best distance to the target: 1 metre plus 0.3 metres for each point. If you are off by more than 1 metre, you lose 1 point of combat rating, and by more than 2 metres, 2 points.</li><li><b>Parry %</b> is the chance that a parry is tried at all. After that you still need a roll. Swords parry about twice as easily as other weapons of the same weight, and light weapons parry more easily than heavy ones.</li><li><b>Rating penalty</b> is taken from your combat rating while you use the weapon. Most tools have one.</li></ul>
+<h2 id="changes-on-wurm-online">Changes on Wurm Online</h2>
+<ul><li><span class="tag wo">Confirmed on WO</span> On PvP servers a sickle or a scythe swings 1 second slower against other players.<sup><a href="#ref-4">[4]</a></sup> The table does not include this.</li></ul>
+<h2 id="still-to-check">Still to check</h2>
+<ul><li><span class="tag open">Unverified</span> Base damage of the huge club. The code says 8, an old player spreadsheet says 7.</li><li><span class="tag open">Unverified</span> Is the shortest swing on Wurm Online also 3 seconds? Test: a small axe with high Wind of Ages, with times taken from the combat log.</li><li><span class="tag open">Unverified</span> Are base damage and base speed still the same on Wurm Online? The official patch notes since June 2020 that we searched mention no change.</li></ul>
+<h2 id="references">References</h2>
+<ol class="refs"><li id="ref-1">Wurm Unlimited server code, classes WeaponCreator, Weapon and CombatHandler.</li><li id="ref-2">Official patch notes of Wurm Online, 28 April 2026.</li><li id="ref-3">Official patch notes of Wurm Online, 11 March 2021.</li><li id="ref-4">Official patch notes of Wurm Online, 22 December 2023.</li></ol>
+<p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a> | <a href="category-items.html">Items</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=b604b915"></script>
+<script src="app.js?v=b604b915"></script>
+</body>
+</html>
