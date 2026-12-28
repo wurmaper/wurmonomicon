@@ -7,9 +7,25 @@
 - [code] So you can make a special tile yourself, by changing the ground, the height or the flowers around it.
 - [code] What counts is the area of 5 × 5 tiles with you in the middle, not only your own tile.
 
+## Near and far
+
+[code] The game looks at two places:
+
+- **Near:** the 5 × 5 tiles around you, so 2 tiles each way from your own tile.
+- **Far:** four single tiles, **exactly 20 tiles north, south, east and west** of you.
+
+{FAR_MAP}
+
+"Water at a far point" means that at least one of these four tiles is under water. Nothing between the near area and the far points is checked. Water 15 or 25 tiles away does not count, and neither does water 20 tiles away diagonally. Water must be more than 5 dirt deep.
+
+- **Example for Love:** you sit on a dry meadow with flowers, and 20 tiles east of you is a lake. That is right. If the lake ends 18 tiles from you and the 20th tile is the other shore, that side does not count.
+- **Example for Knowledge:** you sit on a beach with water next to you, and the sea also reaches the tile 20 tiles away. A small pond at your feet is not enough, unless a far point happens to be in other water.
+
+**To check a place,** count 20 tiles in each of the four directions. If you miss the water by a little, move a few tiles and count again.
+
 ## Conditions for each path
 
-[code] "Near" means the 5 × 5 area. "Far" means four single points, exactly 20 tiles north, south, east and west of you. Water counts when it is more than 5 dirt deep.
+[code] "Near" and "far" are explained above.
 
 | Path | Near | Far | Height |
 |---|---|---|---|

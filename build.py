@@ -133,6 +133,28 @@ def hive_map():
             '<figcaption>Range of a hive of 56 QL. The dark tile is the hive.</figcaption></figure>') % (n * size, n * size, cells)
 
 
+def far_map():
+    """Drawing of the 5 x 5 area and the four far points; put in after the text is converted."""
+    size, n, far = 10, 45, 20
+    mid = n // 2
+    parts = []
+    for y in range(n):
+        for x in range(n):
+            dx, dy = x - mid, y - mid
+            kind = ('hive' if dx == dy == 0 else 'in' if max(abs(dx), abs(dy)) <= 2
+                    else 'far' if (abs(dx), abs(dy)) in ((far, 0), (0, far)) else 'out')
+            parts.append('<rect x="%d" y="%d" width="%d" height="%d" class="%s"/>' % (x * size, y * size, size, size, kind))
+    for name, dx, dy in (('N', 0, -1), ('S', 0, 1), ('W', -1, 0), ('E', 1, 0)):
+        a, b = 3, far - 1
+        c = (mid + .5) * size
+        parts.append('<line x1="%g" y1="%g" x2="%g" y2="%g"/>' % (c + dx * a * size, c + dy * a * size, c + dx * b * size, c + dy * b * size))
+        parts.append('<text x="%g" y="%g">%s</text>' % (c + dx * far * size + (22 if dy else 0), c + dy * far * size + (5 if dy else -12), name))
+        parts.append('<text x="%g" y="%g">20</text>' % (c + dx * 11 * size + (18 if dy else 0), c + dy * 11 * size + (5 if dy else -10)))
+    return ('<figure><svg class="map far-map" viewBox="0 0 %d %d" role="img" aria-label="You in the middle of an area of 5 by 5 tiles, '
+            'and four single tiles 20 tiles away to the north, south, west and east">%s</svg><figcaption>Dark: your tile. Yellow: the near area. '
+            'Blue: the four far points.</figcaption></figure>') % (n * size, n * size, ''.join(parts))
+
+
 def yield_table():
     points = [0, 250, 750, 1250, 2297]
     rows = ['| %d | ' % f + ' | '.join(str(int(f / 15 + int(p / (100 - f / 15) / 1.5))) for p in points) + ' |' for f in (30, 50, 70, 90, 100)]
@@ -240,7 +262,7 @@ def main():
     for file, title, text, box, categories in pages:
         text = wiki(text, urls)
         if file[:-5] in ARTICLES:
-            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '').replace('{HIVE_MAP}', '')):
+            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '').replace('{HIVE_MAP}', '').replace('{FAR_MAP}', '')):
                 h = re.match(r'## (.+)', part)
                 search.append([title, h[1] if h else '', file + ('#' + slug(h[1]) if h else ''), ' '.join(plain(part).split())])
         elif file.startswith('skill-'):
@@ -250,7 +272,7 @@ def main():
         if refs:
             toc.append(('references', 'References'))
         body = body.replace('<p>{ITEM_TABLE}</p>', read('item_table.html') if file == 'items.html' else '')
-        body = body.replace('<p>{HIVE_MAP}</p>', hive_map())
+        body = body.replace('<p>{HIVE_MAP}</p>', hive_map()).replace('<p>{FAR_MAP}</p>', far_map())
         if file == 'all-pages.html':
             body = '<div class="columns">' + body + '</div>'
         elif len(toc) > 3 and file != 'index.html':

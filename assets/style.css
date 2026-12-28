@@ -76,3 +76,7 @@ figcaption{font-size:.9rem;color:var(--soft);margin-top:.3rem}
 .map .out{fill:var(--line)}
 .map .in{fill:#d9b23c}
 .map .hive{fill:#6b3d00}
+.map .far{fill:#2f7fc4}
+.far-map{width:26rem}
+.map line{stroke:var(--soft);stroke-width:2;stroke-dasharray:5 5}
+.map text{fill:currentColor;font-size:15px;font-weight:700;text-anchor:middle}
