@@ -3,7 +3,8 @@ import hashlib, html, json, os, re, shutil
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # file name: categories shown at the bottom of the article
-ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'items': ['Items']}
+ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'meditation': ['Mechanics'],
+            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'items': ['Items']}
 LABELS = {'wo': 'Confirmed on WO', 'code': 'WU code', 'open': 'Unverified'}
 # Percent of rolls that give skill; simulated with the roll formula from the skillgain article.
 SG_DIFF = [1, 10, 20, 30, 40, 50, 60, 70, 80, 90]
@@ -110,6 +111,38 @@ def skillgain_table():
     return '\n'.join([head] + rows)
 
 
+CROPS = {'barley': 20, 'wheat': 30, 'rye': 10, 'oat': 15, 'corn': 40, 'pumpkin': 15, 'potato': 4, 'cotton': 7, 'wemp': 10, 'garlic': 70, 'onion': 60, 'reed': 20, 'rice': 80, 'strawberries': 60, 'carrots': 25, 'cabbage': 35, 'tomatoes': 45, 'sugar beet': 85, 'lettuce': 55, 'peas': 65, 'cucumber': 15}
+
+
+def crop_table():
+    return '| Crop | Difficulty |\n|---|---|\n' + '\n'.join('| %s | %d |' % (cap(n), d) for d, n in sorted((d, n) for n, d in CROPS.items()))
+
+
+def hive_table():
+    return '| QL of the hive | Tiles in each direction | Area |\n|---|---|---|\n' + '\n'.join(
+        '| %s | %d | %d × %d |' % (n * n if n == 10 else '%d to %d' % (n * n, (n + 1) ** 2 - 1), n, 2 * n + 1, 2 * n + 1) for n in range(1, 11))
+
+
+def yield_table():
+    points = [0, 250, 750, 1250, 2297]
+    rows = ['| %d | ' % f + ' | '.join(str(int(f / 15 + int(p / (100 - f / 15) / 1.5))) for p in points) + ' |' for f in (30, 50, 70, 90, 100)]
+    return '| Farming | ' + ' | '.join('%d points' % p for p in points) + ' |\n' + '|---' * 6 + '|\n' + '\n'.join(rows)
+
+
+def meditation(kind):
+    data = json.loads(read('content', 'meditation.json'))
+    out = []
+    if kind == 'messages':
+        for name, texts in [('General list', data['waiting']['Any'])] + [('Path of ' + p, data['waiting'][p]) for p in data['paths']]:
+            out.append('## %s\n\n%s' % (name, '\n'.join('- ' + t.strip() for t in texts)))
+    else:
+        for p, questions in data['paths'].items():
+            rows = ['| %d | %s | **%s** | %s |' % (q['level'], q['question'], q['answers'][q['correct']].strip(),
+                    ' / '.join(a.strip() for n, a in enumerate(q['answers']) if n != q['correct'])) for q in questions]
+            out.append('## Path of %s\n\n| Level | Question | Answer | Wrong answers |\n|---|---|---|---|\n%s' % (p, '\n'.join(rows)))
+    return '\n\n'.join(out)
+
+
 def item_link(i):
     return '[[%s]]' % cap(i['name'])
 
@@ -153,6 +186,10 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table),
+                           ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
+            if mark in text:
+                text = text.replace(mark, make())
         pages.append([name + '.html', re.match('# (.+)', text)[1], text, [], c])
     known = {p[1].lower() for p in pages}
     for s in skills:

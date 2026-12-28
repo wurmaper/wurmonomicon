@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beehives and farming - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=12a06b32">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html">Repairing</a>
+<a href="beehives.html" aria-current="page">Beehives and farming</a>
+<a href="flowers.html">Flowers</a>
+<a href="meditation.html">Meditation</a>
+<a href="meditation-questions.html">Meditation questions</a>
+<a href="meditation-messages.html">Meditation messages</a>
+<h3>Lists</h3>
+<a href="items.html">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Beehives and farming</h1>
+<p class="lead">How far bees fly, what they do for your fields and what decides the harvest.</p>
+<details class="toc" open><summary>Contents</summary><ol><li><a href="#in-short">In short</a></li><li><a href="#range-of-a-hive">Range of a hive</a></li><li><a href="#what-bees-do-for-a-field">What bees do for a field</a></li><li><a href="#raking">Raking</a></li><li><a href="#the-harvest">The harvest</a></li><li><a href="#honey">Honey</a></li><li><a href="#difficulty-of-crops">Difficulty of crops</a></li><li><a href="#still-to-check">Still to check</a></li><li><a href="#references">References</a></li></ol></details>
+<h2 id="in-short">In short</h2>
+<ul><li><span class="tag code">WU code</span> A hive of 100 QL covers <b>10 tiles in every direction</b>, plus its own tile.</li><li><span class="tag code">WU code</span> Bees add to the harvest of fields in range, even when the hive is full of honey.</li><li><span class="tag code">WU code</span> Only one hive works on each tile, so overlapping hives are wasted.</li><li><span class="tag code">WU code</span> Raking matters more than bees. Do it five times, once per growth stage.</li></ul>
+<h2 id="range-of-a-hive">Range of a hive</h2>
+<p><span class="tag code">WU code</span> The range grows only at these qualities. Anything in between changes nothing. Damage lowers the quality that counts.<sup><a href="#ref-1">[1]</a></sup></p>
+<div class="scroll"><table><thead><tr><th>QL of the hive</th><th>Tiles in each direction</th><th>Area</th></tr></thead><tbody><tr><td>1 to 3</td><td>1</td><td>3 × 3</td></tr><tr><td>4 to 8</td><td>2</td><td>5 × 5</td></tr><tr><td>9 to 15</td><td>3</td><td>7 × 7</td></tr><tr><td>16 to 24</td><td>4</td><td>9 × 9</td></tr><tr><td>25 to 35</td><td>5</td><td>11 × 11</td></tr><tr><td>36 to 48</td><td>6</td><td>13 × 13</td></tr><tr><td>49 to 63</td><td>7</td><td>15 × 15</td></tr><tr><td>64 to 80</td><td>8</td><td>17 × 17</td></tr><tr><td>81 to 99</td><td>9</td><td>19 × 19</td></tr><tr><td>100</td><td>10</td><td>21 × 21</td></tr></tbody></table></div>
+<p>If two hives reach the same tile, the one with more range left at that tile wins. If that is equal, the higher QL wins. The other hive gets nothing from the tile, even if the winner is full.</p>
+<h2 id="what-bees-do-for-a-field">What bees do for a field</h2>
+<p><span class="tag code">WU code</span> The game visits every tile about once a day. Outside winter, a hive with a queen uses one visit in three. The field then gains hidden points, depending on its growth stage:<sup><a href="#ref-2">[2]</a></sup></p>
+<div class="scroll"><table><thead><tr><th>Growth stage</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5 (ripe)</th><th>6 (ripe)</th><th>7 (weeds)</th></tr></thead><tbody><tr><td>Points per visit</td><td>0</td><td>40</td><td>100</td><td>150</td><td>170</td><td>80</td><td>60</td><td>0</td></tr></tbody></table></div>
+<p>The type of crop does not matter. With one day per stage, a field collects about 150 points on average by the time it is ripe. That is worth roughly one extra item.</p>
+<h2 id="raking">Raking</h2>
+<p><span class="tag code">WU code</span></p>
+<ul><li>Each of the first five rakings gives 50 points, plus twice the result of your Farming roll. A failed roll still gives the 50.</li><li>A rare rake adds 10 points per rarity level. If the action itself is rare, it adds 110 per level.</li><li>A field can be raked once per growth stage. After the fifth time nothing more is added.</li><li>The stored points stop at 2047, not counting the 50 per raking.<sup><a href="#ref-3">[3]</a></sup></li></ul>
+<h2 id="the-harvest">The harvest</h2>
+<p><span class="tag code">WU code</span> The number of items from one tile, for a ripe field:</p>
+<p class="formula"><code>Farming / 15 + points / (100 - Farming / 15) / 1.5</code></p>
+<p>The second part is rounded down before adding, then the total is rounded down.</p>
+<div class="scroll"><table><thead><tr><th>Farming</th><th>0 points</th><th>250 points</th><th>750 points</th><th>1250 points</th><th>2297 points</th></tr></thead><tbody><tr><td>30</td><td>2</td><td>3</td><td>7</td><td>10</td><td>17</td></tr><tr><td>50</td><td>3</td><td>4</td><td>8</td><td>11</td><td>18</td></tr><tr><td>70</td><td>4</td><td>5</td><td>9</td><td>12</td><td>20</td></tr><tr><td>90</td><td>6</td><td>7</td><td>11</td><td>14</td><td>22</td></tr><tr><td>100</td><td>6</td><td>7</td><td>11</td><td>14</td><td>22</td></tr></tbody></table></div>
+<ul><li>Harvesting at stage 3 gives half, at stage 4 it gives 70%. Stages 5 and 6 both give everything.</li><li>A ripe field moves on only one day in three on average, so there is usually some time before it turns to weeds.</li><li>A rare scythe adds 50 points per rarity level, but only for barley, wheat, rye and oat.</li><li>The difficulty of the crop does not change the number of items.<sup><a href="#ref-4">[4]</a></sup></li></ul>
+<h2 id="honey">Honey</h2>
+<p><span class="tag code">WU code</span> When a hive uses a visit, it earns nectar from that tile. The amount is multiplied by the season: 0.1 in the starfall of Diamonds, 1.5 from the Saw to the Leaf, 1.1 from the Bear to the Raven, 0.7 from Dancers to Silence. If the result is at least 5, the hive gets that many grams minus 4.</p>
+<div class="scroll"><table><thead><tr><th>Tile</th><th>Nectar before the season</th></tr></thead><tbody><tr><td>Field, stage 4</td><td>17</td></tr><tr><td>Field, stage 3</td><td>15</td></tr><tr><td>Marsh</td><td>7 to 11</td></tr><tr><td>Trees and bushes</td><td>1 to 8 for age, plus 4 to 8 for the season</td></tr><tr><td>Enchanted grass</td><td>3 to 6</td></tr><tr><td>Grass</td><td>2 to 5, multiplied by 1.5 to 4.5 if it has <a href="flowers.html">flowers</a></td></tr></tbody></table></div>
+<h2 id="difficulty-of-crops">Difficulty of crops</h2>
+<p><span class="tag code">WU code</span> Look for your best value in <a href="skillgain.html">Skillgain</a>.<sup><a href="#ref-5">[5]</a></sup></p>
+<div class="scroll"><table><thead><tr><th>Crop</th><th>Difficulty</th></tr></thead><tbody><tr><td>Potato</td><td>4</td></tr><tr><td>Cotton</td><td>7</td></tr><tr><td>Rye</td><td>10</td></tr><tr><td>Wemp</td><td>10</td></tr><tr><td>Cucumber</td><td>15</td></tr><tr><td>Oat</td><td>15</td></tr><tr><td>Pumpkin</td><td>15</td></tr><tr><td>Barley</td><td>20</td></tr><tr><td>Reed</td><td>20</td></tr><tr><td>Carrots</td><td>25</td></tr><tr><td>Wheat</td><td>30</td></tr><tr><td>Cabbage</td><td>35</td></tr><tr><td>Corn</td><td>40</td></tr><tr><td>Tomatoes</td><td>45</td></tr><tr><td>Lettuce</td><td>55</td></tr><tr><td>Onion</td><td>60</td></tr><tr><td>Strawberries</td><td>60</td></tr><tr><td>Peas</td><td>65</td></tr><tr><td>Garlic</td><td>70</td></tr><tr><td>Rice</td><td>80</td></tr><tr><td>Sugar beet</td><td>85</td></tr></tbody></table></div>
+<h2 id="still-to-check">Still to check</h2>
+<ul><li><span class="tag open">Unverified</span> None of this has been measured on Wurm Online yet. A good test: two equal fields, raked the same way, one inside and one outside the range of a hive.</li></ul>
+<h2 id="references">References</h2>
+<ol class="refs"><li id="ref-1">Wurm Unlimited server code, classes HiveZone and Zones.</li><li id="ref-2">Wurm Unlimited server code, class TilePoller.</li><li id="ref-3">Wurm Unlimited server code, class TileFieldBehaviour.</li><li id="ref-4">Wurm Unlimited server code, class Terraforming.</li><li id="ref-5">Wurm Unlimited server code, class Crops.</li></ol>
+<p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=12a06b32"></script>
+<script src="app.js?v=12a06b32"></script>
+</body>
+</html>

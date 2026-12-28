@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flowers - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=12a06b32">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html">Repairing</a>
+<a href="beehives.html">Beehives and farming</a>
+<a href="flowers.html" aria-current="page">Flowers</a>
+<a href="meditation.html">Meditation</a>
+<a href="meditation-questions.html">Meditation questions</a>
+<a href="meditation-messages.html">Meditation messages</a>
+<h3>Lists</h3>
+<a href="items.html">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Flowers</h1>
+<p class="lead">How flowers appear on grass, how they spread and how rare each colour is.</p>
+<details class="toc" open><summary>Contents</summary><ol><li><a href="#in-short">In short</a></li><li><a href="#growing-your-own">Growing your own</a></li><li><a href="#rarity-of-the-colours">Rarity of the colours</a></li><li><a href="#autumn-and-winter">Autumn and winter</a></li><li><a href="#what-flowers-are-good-for">What flowers are good for</a></li><li><a href="#still-to-check">Still to check</a></li><li><a href="#references">References</a></li></ol></details>
+<h2 id="in-short">In short</h2>
+<ul><li><span class="tag wo">Confirmed on WO</span> Flowers <b>spread</b>. When grass grows onto bare dirt, it can copy the flower from the grass beside it. One player has run a plantation of the rarest flowers this way for more than half a year.<sup><a href="#ref-1">[1]</a></sup></li><li><span class="tag code">WU code</span> New flowers appear by themselves only from the starfall of the Leaf to the Raven's starfall.</li><li><span class="tag code">WU code</span> The rarest colour is one in a thousand new flowers.</li></ul>
+<h2 id="growing-your-own">Growing your own</h2>
+<p><span class="tag code">WU code</span></p>
+<ul><li>Leave bare dirt next to grass that has the flower you want. Only the four tiles that share a side count.</li><li>When grass spreads to the dirt, the game now and then copies the flower of a neighbour. This happens for every 11th grass neighbour it checks, counted over the whole server.</li><li>More flower tiles around the dirt mean a better chance.</li><li>This copying has no season limit.<sup><a href="#ref-2">[2]</a></sup></li></ul>
+<h2 id="rarity-of-the-colours">Rarity of the colours</h2>
+<p><span class="tag code">WU code</span> Each grass tile without a flower has a chance of about 1 in 300 per day to get one. The colour is then drawn:<sup><a href="#ref-3">[3]</a></sup></p>
+<div class="scroll"><table><thead><tr><th>Flower</th><th>Chance</th></tr></thead><tbody><tr><td>Yellow</td><td>50.1%</td></tr><tr><td>Orange-red</td><td>30%</td></tr><tr><td>Purple</td><td>10%</td></tr><tr><td>White</td><td>6.2%</td></tr><tr><td>Blue</td><td>2.8%</td></tr><tr><td>Greenish-yellow</td><td>0.8%</td></tr><tr><td>White-dotted</td><td>0.1%</td></tr></tbody></table></div>
+<h2 id="autumn-and-winter">Autumn and winter</h2>
+<p><span class="tag code">WU code</span> From the starfall of Dancers to the starfall of the Digging no new flowers appear. Existing ones can vanish, with a chance of about 1 in 300 per day. Over a whole autumn and winter, about 21 real days, that is roughly 7% of your flowers.</p>
+<h2 id="what-flowers-are-good-for">What flowers are good for</h2>
+<ul><li><span class="tag code">WU code</span> The path of Love needs at least 5 flower tiles nearby. See <a href="meditation.html">Meditation</a>.</li><li><span class="tag code">WU code</span> Grass with flowers gives bees more nectar. See <a href="beehives.html">Beehives and farming</a>.</li></ul>
+<h2 id="still-to-check">Still to check</h2>
+<ul><li><span class="tag open">Unverified</span> How often does spreading grass copy a flower on Wurm Online?</li></ul>
+<h2 id="references">References</h2>
+<ol class="refs"><li id="ref-1">Reported by a Wurm Online player, December 2026.</li><li id="ref-2">Wurm Unlimited server code, class TilePoller.</li><li id="ref-3">Wurm Unlimited server code, class Terraforming.</li></ol>
+<p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=12a06b32"></script>
+<script src="app.js?v=12a06b32"></script>
+</body>
+</html>

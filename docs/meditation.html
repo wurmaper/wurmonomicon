@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meditation - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=12a06b32">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html">Repairing</a>
+<a href="beehives.html">Beehives and farming</a>
+<a href="flowers.html">Flowers</a>
+<a href="meditation.html" aria-current="page">Meditation</a>
+<a href="meditation-questions.html">Meditation questions</a>
+<a href="meditation-messages.html">Meditation messages</a>
+<h3>Lists</h3>
+<a href="items.html">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Meditation</h1>
+<p class="lead">Where the paths are, how the questions work and what each path gives.</p>
+<details class="toc" open><summary>Contents</summary><ol><li><a href="#in-short">In short</a></li><li><a href="#a-session">A session</a></li><li><a href="#where-the-paths-are">Where the paths are</a></li><li><a href="#getting-the-next-question">Getting the next question</a></li><li><a href="#what-the-paths-give">What the paths give</a></li><li><a href="#still-to-check">Still to check</a></li><li><a href="#see-also">See also</a></li><li><a href="#references">References</a></li></ol></details>
+<h2 id="in-short">In short</h2>
+<ul><li><span class="tag code">WU code</span> You need Meditating 15 to start a path. Without a path the skill stops at 20.</li><li><span class="tag code">WU code</span> Each path has its own kind of place. Only the right place gives you questions.</li><li><span class="tag code">WU code</span> A wrong answer restarts the waiting time.</li><li>All questions with answers are on <a href="meditation-questions.html">Meditation questions</a>. The texts you see during a session are on <a href="meditation-messages.html">Meditation messages</a>.</li></ul>
+<h2 id="a-session">A session</h2>
+<p><span class="tag code">WU code</span></p>
+<ul><li>A session takes 110 to 130 seconds. After 5 seconds you may fail to relax, which ends it.</li><li>To gain skill, move at least 10 tiles north, south, east or west from your last session.</li><li>From skill 20 on, sessions less than 30 minutes apart give no skill.</li><li>From skill 20 on, a counter also limits you to 5 sessions. It drops by one when more than 3 hours have passed since the last one that counted.</li><li>A rare rug gives 10% more skill per rarity level.<sup><a href="#ref-1">[1]</a></sup></li></ul>
+<h2 id="where-the-paths-are">Where the paths are</h2>
+<p><span class="tag code">WU code</span> The game looks at the 5 × 5 tiles around you, and at four points 20 tiles away. On the surface you must stand on an almost flat tile, with a slope of 10 at most.</p>
+<div class="scroll"><table><thead><tr><th>Path</th><th>Place</th></tr></thead><tbody><tr><td>Insanity</td><td>Underground, with no ore vein and no cave exit in the 5 × 5 area</td></tr><tr><td>Power</td><td>High in the mountains, on rock or cliff or beside a steep drop, with nothing much higher around</td></tr><tr><td>Love</td><td>No water in the 5 × 5 area but water 20 tiles away, grass, and at least 5 tiles with <a href="flowers.html">flowers</a></td></tr><tr><td>Knowledge</td><td>Water both in the 5 × 5 area and 20 tiles away, plus mostly sand or a steep height difference</td></tr><tr><td>Hate</td><td>Mostly mycelium, no water in the 5 × 5 area, and either marsh, tundra, clay or tar in it, or at least 4 thorn bushes</td></tr></tbody></table></div>
+<p>Too much moss, clay or tundra spoils every surface path.</p>
+<h2 id="getting-the-next-question">Getting the next question</h2>
+<p><span class="tag code">WU code</span> At path level <i>L</i> you need three things:</p>
+<ul><li><b>Time:</b> <code>L × L / 2</code> days since your last answer, and never more than 18 days. Level 1 takes 1 day. The wait is halved if your skill is above <code>15 × L</code>.</li><li><b>Skill:</b> more than <code>10 × L - 30</code>. Above skill 90 this no longer matters.</li><li><b>A successful roll</b> against difficulty <code>10 × L + 1</code>. If it fails, no question appears and you can try again.</li></ul>
+<p>Answering wrong restarts the wait. Closing the question does not.<sup><a href="#ref-2">[2]</a></sup></p>
+<h2 id="what-the-paths-give">What the paths give</h2>
+<p><span class="tag code">WU code</span> The active abilities can be used every 18 hours, except where noted.</p>
+<div class="scroll"><table><thead><tr><th>Level</th><th>Love</th><th>Hate</th><th>Knowledge</th><th>Insanity</th><th>Power</th></tr></thead><tbody><tr><td>4</td><td>Refresh a person</td><td>More damage to structures, 15 min</td><td>Creature information</td><td>Clean wounds, every hour</td><td>Ignore traps, 30 min</td></tr><tr><td>7</td><td>Enchant nature</td><td>More war damage, 15 min</td><td>Information about the area</td><td>Fill up without food</td><td>Create lava</td></tr><tr><td>9</td><td>Enemies leave you alone, 3 min</td><td>Spread fear, 3 min</td><td>Your items do not decay</td><td>Teleport, every hour</td><td>No elemental damage, 30 min</td></tr><tr><td>11</td><td>Faster healing</td><td>Immune to hostile spells</td><td>More skillgain</td><td>Less physical damage</td><td>No stamina use</td></tr></tbody></table></div>
+<ul><li><span class="tag code">WU code</span> From level 12, every path can recall home. The wait is 12 hours and drops by one hour per level, down to 1 hour.</li><li><span class="tag code">WU code</span> From level 13, every path has a strong close-range attack. The wait is 2 hours and drops by 6 minutes per level, down to 1 hour.</li></ul>
+<h2 id="still-to-check">Still to check</h2>
+<ul><li><span class="tag open">Unverified</span> Wurm Online has changed some path abilities over the years. Which rows above are out of date?</li></ul>
+<h2 id="see-also">See also</h2>
+<ul><li><a href="meditation-questions.html">Meditation questions</a></li><li><a href="meditation-messages.html">Meditation messages</a></li><li><a href="skillgain.html">Skillgain</a></li></ul>
+<h2 id="references">References</h2>
+<ol class="refs"><li id="ref-1">Wurm Unlimited server code, class Cults.</li><li id="ref-2">Wurm Unlimited server code, class Cultist.</li></ol>
+<p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=12a06b32"></script>
+<script src="app.js?v=12a06b32"></script>
+</body>
+</html>
