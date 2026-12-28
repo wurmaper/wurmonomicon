@@ -1,0 +1,224 @@
+"""Builds the Wurmonomicon site. Usage: py build.py  -> open docs/index.html"""
+import hashlib, html, json, os, re, shutil
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+# file name: categories shown at the bottom of the article
+ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'items': ['Items']}
+LABELS = {'wo': 'Confirmed on WO', 'code': 'WU code', 'open': 'Unverified'}
+# Percent of rolls that give skill; simulated with the roll formula from the skillgain article.
+SG_DIFF = [1, 10, 20, 30, 40, 50, 60, 70, 80, 90]
+SG = {10: [62, 51, 37, 24, 13, 6, 2, 1, 0, 0], 20: [53, 48, 41, 32, 22, 12, 6, 2, 1, 0], 30: [52, 53, 49, 41, 32, 21, 11, 5, 2, 0],
+      40: [44, 50, 52, 49, 41, 31, 20, 11, 4, 1], 50: [32, 42, 50, 52, 49, 41, 31, 19, 10, 4], 60: [19, 29, 40, 49, 52, 49, 41, 30, 18, 8],
+      70: [9, 17, 27, 38, 47, 51, 49, 42, 30, 17], 80: [4, 7, 15, 24, 35, 45, 50, 50, 41, 29], 90: [1, 3, 7, 13, 22, 32, 43, 50, 50, 41],
+      99: [0, 1, 3, 6, 11, 20, 31, 42, 49, 49]}
+
+
+def read(*path):
+    with open(os.path.join(ROOT, *path), encoding='utf-8') as f:
+        return f.read()
+
+
+def write(name, text):
+    with open(os.path.join(ROOT, 'docs', name), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(text)
+
+
+def inline(t):
+    t = html.escape(t, quote=False)
+    t = re.sub(r'`([^`]+)`', r'<code>\1</code>', t)
+    t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
+    t = re.sub(r'(?<![\w*])\*(\w+)\*', r'<i>\1</i>', t)
+    t = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', t)
+    t = re.sub(r'<a href="red:">', '<a class="red" title="This page does not exist yet">', t)
+    return re.sub(r'\[(wo|code|open)\]', lambda m: '<span class="tag %s">%s</span>' % (m[1], LABELS[m[1]]), t)
+
+
+def plain(t):
+    t = re.sub(r'\{ref:[^}]*\}', '', t)
+    t = re.sub(r'\[(wo|code|open)\]', '', t)
+    t = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t)
+    return re.sub(r'[*`|>]|^#+ |-{3,}', ' ', t)
+
+
+def cap(t):
+    return t[:1].upper() + t[1:]
+
+
+def wiki(text, urls):
+    """[[Page]] and [[Page|text]]; pages that do not exist yet become red links."""
+    def one(m):
+        page, label = m[1], m[2] or m[1]
+        return '[%s](%s)' % (label, urls.get(page.lower(), 'red:'))
+    return re.sub(r'\[\[([^\]|]+)(?:\|([^\]]+))?\]\]', one, text)
+
+
+def footnotes(body):
+    refs = []
+
+    def one(m):
+        if m[1] not in refs:
+            refs.append(m[1])
+        n = refs.index(m[1]) + 1
+        return '<sup><a href="#ref-%d">[%d]</a></sup>' % (n, n)
+    body = re.sub(r'\{ref:([^}]*)\}', one, body)
+    if refs:
+        body += '\n<h2 id="references">References</h2>\n<ol class="refs">%s</ol>' % ''.join('<li id="ref-%d">%s</li>' % (i + 1, r) for i, r in enumerate(refs))
+    return body, bool(refs)
+
+
+def slug(t):
+    return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
+
+
+def table(lines):
+    rows = [[c.strip() for c in l.strip('|').split('|')] for l in lines if not re.match(r'^\|[-|]+\|$', l)]
+    row = lambda cells, tag: '<tr>' + ''.join('<%s>%s</%s>' % (tag, inline(c), tag) for c in cells) + '</tr>'
+    return '<div class="scroll"><table><thead>%s</thead><tbody>%s</tbody></table></div>' % (row(rows[0], 'th'), ''.join(row(r, 'td') for r in rows[1:]))
+
+
+def convert(text):
+    """Small Markdown subset: headings, paragraphs, lists, tables, > summary, a line with only a label."""
+    out, toc, title = [], [], ''
+    for block in re.split(r'\n\s*\n', text.strip()):
+        lines = block.split('\n')
+        if lines[0].startswith('# '):
+            title = lines[0][2:]
+            out.append('<h1>%s</h1>' % inline(title))
+            lines = lines[1:]
+            if not lines:
+                continue
+        if lines[0].startswith('> '):
+            out.append('<p class="lead">%s</p>' % inline(lines[0][2:]))
+        elif lines[0].startswith('## '):
+            t = lines[0][3:]
+            toc.append((slug(t), t))
+            out.append('<h2 id="%s">%s</h2>' % (slug(t), inline(t)))
+        elif lines[0].startswith('|'):
+            out.append(table(lines))
+        elif lines[0].startswith('- '):
+            out.append('<ul>%s</ul>' % ''.join('<li>%s</li>' % inline(l[2:]) for l in lines))
+        elif re.match(r'^`[^`]+`$', block):
+            out.append('<p class="formula">%s</p>' % inline(block))
+        else:
+            out.append('<p>%s</p>' % inline(' '.join(lines)))
+    return title, '\n'.join(out), toc
+
+
+def skillgain_table():
+    head = '| Effective skill | ' + ' | '.join('Diff. %d' % d for d in SG_DIFF) + ' |\n|---|'
+    rows = ['| %d | ' % s + ' | '.join('**%d**' % v if v >= max(r) - 1 else str(v) for v in r) + ' |' for s, r in SG.items()]
+    return '\n'.join([head] + rows)
+
+
+def item_link(i):
+    return '[[%s]]' % cap(i['name'])
+
+
+def item_page(i, by_name, uses):
+    name, skill = i['name'], ' or '.join('[[%s]]' % skill_title(s, by_name) for s in i['skills'])
+    ways = '\n'.join('| ' + ' | '.join('[[%s]]' % cap(x) if x in by_name else x for x in w) + ' |' for w in i['ways'])
+    t = ['# ' + cap(name), '[code] **%s** is a craftable item, made with %s.' % (cap(name), skill),
+         '## Creation', 'Combine these two items to start. Larger items then ask for more materials, which are not listed here yet.',
+         '| Use | On |\n|---|---|\n' + ways]
+    if name in uses:
+        t += ['## Used to make', '\n'.join('- [[%s]]' % cap(u) for u in sorted(uses[name]))]
+    t += ['## Improving and repairing', 'Improving uses %s. [[Repairing]] rolls against difficulty %g.' % ('the creation skill, ' + skill if len(i['skills']) == 1 else 'a creation skill', i['difficulty'])]
+    box = [('Difficulty', '%g' % i['difficulty']), ('Weight', '%g kg' % i['kg']), ('Material', i['material']), ('Creation skill', skill)]
+    if i['tool']:
+        box.append(('Used with skill', '[[%s]]' % skill_title(i['tool'], by_name)))
+    return '\n\n'.join(t), box
+
+
+def skill_title(s, by_name):
+    return s + ' (skill)' if s.lower() in by_name else s
+
+
+def item_rows(items):
+    return '| Item | Difficulty | Weight (kg) |\n|---|---|---|\n' + '\n'.join('| %s | %g | %g |' % (item_link(i), i['difficulty'], i['kg']) for i in sorted(items, key=lambda i: (i['difficulty'], i['name'])))
+
+
+def main():
+    items = json.loads(read('content', 'items.json'))
+    by_name = {i['name'].lower(): i for i in items}
+    uses, cats = {}, {}
+    for i in items:
+        i['url'] = 'item-%s.html' % slug(i['name'])
+        cats.setdefault(cap(i['category']), []).append(i)
+        for w in i['ways']:
+            for x in w:
+                if x != i['name']:
+                    uses.setdefault(x, set()).add(i['name'])
+    skills = sorted({s for i in items for s in i['skills'] + [i['tool']] if s})
+
+    pages = []  # file, title, text, infobox, categories
+    for name, c in ARTICLES.items():
+        text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
+        pages.append([name + '.html', re.match('# (.+)', text)[1], text, [], c])
+    known = {p[1].lower() for p in pages}
+    for s in skills:
+        if s.lower() in known:
+            continue
+        made, used = [i for i in items if s in i['skills']], [i for i in items if i['tool'] == s]
+        t = ['# ' + skill_title(s, by_name), '[code] **%s** is a skill. This page is generated from item data; nobody has written an article yet.' % s]
+        if made:
+            t += ['## Items made with this skill', 'The easiest come first. See [[Skillgain]] for the difficulty to look for.', item_rows(made)]
+        if used:
+            t += ['## Items used with this skill', item_rows(used)]
+        pages.append(['skill-%s.html' % slug(s), skill_title(s, by_name), '\n\n'.join(t), [], ['Skills']])
+    for i in items:
+        text, box = item_page(i, by_name, uses)
+        pages.append([i['url'], cap(i['name']), text, box, ['Items', cap(i['category'])]])
+    for c, members in list(cats.items()):
+        pages.append(['category-%s.html' % slug(c), 'Category: ' + c, '# Category: %s\n\n%s' % (c, item_rows(members)), [], ['Items']])
+    for c in ('Mechanics', 'Skills', 'Items'):
+        members = [p[1] for p in pages if c in p[4] and (c != 'Items' or p[0].startswith('category-') or p[0] == 'items.html')]
+        pages.append(['category-%s.html' % slug(c), 'Category: ' + c, '# Category: %s\n\n%s' % (c, '\n'.join('- [[%s]]' % m for m in sorted(members))), [], []])
+    letters = {}
+    for p in pages:
+        if not p[0].startswith('category-'):
+            letters.setdefault(p[1][0].upper(), []).append(p[1])
+    pages.append(['all-pages.html', 'All pages', '# All pages\n\n' + '\n\n'.join('## %s\n\n%s' % (l, '\n'.join('- [[%s]]' % t for t in sorted(letters[l]))) for l in sorted(letters)), [], []])
+
+    urls = {p[1].lower(): p[0] for p in pages}
+    assert len(urls) == len(pages) == len({p[0] for p in pages}), 'two pages share a name'
+
+    site = os.path.join(ROOT, 'docs')
+    shutil.copytree(os.path.join(ROOT, 'assets'), site, dirs_exist_ok=True)
+    for f in os.listdir(site):  # pages that no longer exist
+        if f.endswith('.html') and f not in urls.values():
+            os.remove(os.path.join(site, f))
+    # new address for scripts and styles whenever they change, so browsers do not show old copies
+    version = hashlib.md5(''.join(read(d, f) for d in ('assets', 'content') for f in sorted(os.listdir(os.path.join(ROOT, d)))).encode()).hexdigest()[:8]
+    layout, search = read('layout.html').replace('{V}', version), []
+    for file, title, text, box, categories in pages:
+        text = wiki(text, urls)
+        if file[:-5] in ARTICLES:
+            for part in re.split(r'\n(?=## )', text.replace('{SKILLGAIN_TABLE}', '').replace('{ITEM_TABLE}', '')):
+                h = re.match(r'## (.+)', part)
+                search.append([title, h[1] if h else '', file + ('#' + slug(h[1]) if h else ''), ' '.join(plain(part).split())])
+        elif file.startswith('skill-'):
+            search.append([title, '', file, 'Skill'])
+        _, body, toc = convert(text.replace('{SKILLGAIN_TABLE}', skillgain_table()))
+        body, refs = footnotes(body)
+        if refs:
+            toc.append(('references', 'References'))
+        body = body.replace('<p>{ITEM_TABLE}</p>', read('item_table.html') if file == 'items.html' else '')
+        if file == 'all-pages.html':
+            body = '<div class="columns">' + body + '</div>'
+        elif len(toc) > 3 and file != 'index.html':
+            contents = '<details class="toc" open><summary>Contents</summary><ol>%s</ol></details>' % ''.join('<li><a href="#%s">%s</a></li>' % t for t in toc)
+            body = body.replace('<h2', contents + '\n<h2', 1)
+        if box:
+            rows = ''.join('<tr><th scope="row">%s</th><td>%s</td></tr>' % (k, inline(wiki(v, urls))) for k, v in box if v)
+            body = body.replace('</h1>', '</h1>\n<table class="infobox"><caption>%s</caption>%s</table>' % (title, rows), 1)
+        if categories:
+            body += '\n<p class="cats">Categories: %s</p>' % ' | '.join('<a href="category-%s.html">%s</a>' % (slug(c), c) for c in categories)
+        page = title if file == 'index.html' else title + ' - Wurmonomicon'
+        write(file, layout.replace('{TITLE}', page).replace('{BODY}', body).replace('href="%s"' % file, 'href="%s" aria-current="page"' % file))
+    dump = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
+    write('data.js', 'var PAGES=%s;\nvar ITEMS=%s;\n' % (dump(search), dump(items)))
+    write('.nojekyll', '')
+    print('built', len(pages), 'pages')
+
+
+main()

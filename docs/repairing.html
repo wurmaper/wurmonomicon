@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repairing - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=7e8e3f95">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html" aria-current="page">Repairing</a>
+<h3>Lists</h3>
+<a href="items.html">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Repairing</h1>
+<p class="lead">Repair time, quality loss and how to train the skill.</p>
+<details class="toc" open><summary>Contents</summary><ol><li><a href="#in-short">In short</a></li><li><a href="#repair-time">Repair time</a></li><li><a href="#quality-loss">Quality loss</a></li><li><a href="#training-the-skill">Training the skill</a></li><li><a href="#still-to-check">Still to check</a></li><li><a href="#see-also">See also</a></li><li><a href="#references">References</a></li></ol></details>
+<h2 id="in-short">In short</h2>
+<ul><li><span class="tag code">WU code</span> You get about <b>one Repairing roll per second</b>. The difficulty is the item's creation difficulty.<sup><a href="#ref-1">[1]</a></sup></li><li><span class="tag code">WU code</span> Every roll costs some quality. A better roll costs less.</li><li><span class="tag code">WU code</span> Interrupting a repair and starting again nearly <b>doubles</b> the quality lost.</li><li><span class="tag code">WU code</span> Repair often: ten small repairs cost about as much as one big one, but the item is never badly damaged.</li></ul>
+<h2 id="repair-time">Repair time</h2>
+<p><span class="tag code">WU code</span></p>
+<p>Time in seconds, never less than 2:</p>
+<p class="formula"><code>(damage + QL × damage / 100) × weight / 4 × (100 - success chance) / 10 × material</code></p>
+<ul><li><b>Weight</b> is 2 for items of 200 to 299 kg, and 3 from 300 kg. Lighter items use 1.</li><li><b>Success chance</b> is your chance to roll above 0 against the item, in percent.</li></ul>
+<div class="scroll"><table><thead><tr><th>Material</th><th>Time</th></tr></thead><tbody><tr><td>Lead</td><td>× 1.1</td></tr><tr><td>Copper</td><td>× 1.075</td></tr><tr><td>Zinc, gold</td><td>× 1.05</td></tr><tr><td>Tin</td><td>× 1.025</td></tr><tr><td>Steel, bronze</td><td>× 0.975</td></tr><tr><td>Glimmersteel, seryll</td><td>× 0.95</td></tr><tr><td>Adamantine</td><td>× 0.9</td></tr><tr><td>Everything else</td><td>× 1</td></tr></tbody></table></div>
+<p>The first second gives no roll, so a 10-second repair gives 9 rolls.<sup><a href="#ref-1">[1]</a></sup></p>
+<h2 id="quality-loss">Quality loss</h2>
+<p><span class="tag code">WU code</span> Each roll removes this much quality:</p>
+<p class="formula"><code>QL × damage / 100 × (100 - roll) / 125 / seconds / (rarity + 1) × rune</code></p>
+<ul><li><b>Damage</b> is what is left at that moment.</li><li><b>Rarity</b> is 0 for a normal item, 1 for rare, 2 for supreme, 3 for fantastic. A rare item loses half as much, a fantastic one a quarter.</li><li><b>Rune</b> is 0.95 or 0.9 with a rune that reduces repair loss.<sup><a href="#ref-1">[1]</a></sup></li></ul>
+<p><span class="tag code">WU code</span> Average loss for one full repair, starting from skill 50, difficulty 20, damage 10 and QL 70. Each block changes one value.</p>
+<div class="scroll"><table><thead><tr><th>Repairing skill</th><th>1</th><th>20</th><th>50</th><th>70</th><th>90</th><th>100</th></tr></thead><tbody><tr><td>QL lost</td><td>3.34</td><td>2.85</td><td>2.14</td><td>1.32</td><td>0.79</td><td>0.64</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Damage</th><th>1</th><th>5</th><th>10</th><th>25</th><th>50</th><th>90</th></tr></thead><tbody><tr><td>QL lost</td><td>0.19</td><td>0.97</td><td>2.14</td><td>4.98</td><td>9.34</td><td>15.7</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Item QL</th><th>10</th><th>30</th><th>50</th><th>70</th><th>90</th><th>100</th></tr></thead><tbody><tr><td>QL lost</td><td>0.30</td><td>0.92</td><td>1.54</td><td>2.14</td><td>2.73</td><td>3.03</td></tr></tbody></table></div>
+<h2 id="training-the-skill">Training the skill</h2>
+<ul><li><span class="tag code">WU code</span> Rolls between 0 and 40 count, as described in <a href="skillgain.html">Skillgain</a>. No tool or bonus is involved.</li><li><span class="tag code">WU code</span> More damage and higher QL make a repair longer, so it has more rolls. The chance per roll stays the same.</li><li><span class="tag code">WU code</span> The game lowers the quality of a new repairable item to one fifth of your skill. Some items are exempt, such as the <a href="item-mallet.html">mallet</a>, <a href="item-leggat.html">leggat</a>, <a href="item-file.html">file</a> and <a href="item-carving-knife.html">carving knife</a>.</li><li><span class="tag wo">Confirmed on WO</span> An item on lava takes 1 damage every 15 minutes, whatever its quality.<sup><a href="#ref-2">[2]</a></sup></li><li><span class="tag open">Unverified</span> One player who reached 100 Repairing used, in turn: <a href="item-mallet.html">mallet</a>, <a href="item-satchel.html">satchel</a>, <a href="item-backpack.html">backpack</a>, <a href="item-large-saddle-seat.html">large saddle seat</a>, <a href="item-chain-jacket.html">chain jacket</a>, <a href="item-beautiful-meditation-rug.html">beautiful meditation rug</a>. Their difficulty rises in that order in Wurm Unlimited, which fits the code.</li></ul>
+<p>Look up other candidates in the <a href="items.html">item table</a>, sorted by difficulty.</p>
+<h2 id="still-to-check">Still to check</h2>
+<ul><li><span class="tag open">Unverified</span> None of the formulas here have been measured on Wurm Online. An easy first test: repair an item with 10 damage and note the time and the QL before and after.</li></ul>
+<h2 id="see-also">See also</h2>
+<ul><li><a href="skillgain.html">Skillgain</a></li><li><a href="items.html">Item table</a></li></ul>
+<h2 id="references">References</h2>
+<ol class="refs"><li id="ref-1">Wurm Unlimited server code, class Item.</li><li id="ref-2">Reported by a Wurm Online player, December 2026. No test log yet.</li></ol>
+<p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a> | <a href="category-skills.html">Skills</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=7e8e3f95"></script>
+<script src="app.js?v=7e8e3f95"></script>
+</body>
+</html>

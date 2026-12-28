@@ -1,0 +1,12526 @@
+[
+{
+"name": "Colossus of Fo",
+"material": "stone",
+"difficulty": 50.0,
+"kg": 7500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"colossus brick",
+"clay"
+]
+],
+"category": "statues"
+},
+{
+"name": "Colossus of Libila",
+"material": "stone",
+"difficulty": 50.0,
+"kg": 7500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"colossus brick",
+"clay"
+]
+],
+"category": "statues"
+},
+{
+"name": "Colossus of Magranon",
+"material": "stone",
+"difficulty": 50.0,
+"kg": 7500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"colossus brick",
+"clay"
+]
+],
+"category": "statues"
+},
+{
+"name": "Colossus of Vynora",
+"material": "stone",
+"difficulty": 50.0,
+"kg": 7500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"colossus brick",
+"clay"
+]
+],
+"category": "statues"
+},
+{
+"name": "Construction marker",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 4.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"shaft"
+]
+],
+"category": "decoration"
+},
+{
+"name": "Fo puppet",
+"material": "cotton",
+"difficulty": 30.0,
+"kg": 0.5,
+"skill": "Toy making",
+"skills": [
+"Toy making"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"string of cloth"
+]
+],
+"category": "toys"
+},
+{
+"name": "Libila puppet",
+"material": "cotton",
+"difficulty": 30.0,
+"kg": 0.5,
+"skill": "Toy making",
+"skills": [
+"Toy making"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"string of cloth"
+]
+],
+"category": "toys"
+},
+{
+"name": "Magranon puppet",
+"material": "cotton",
+"difficulty": 30.0,
+"kg": 0.5,
+"skill": "Toy making",
+"skills": [
+"Toy making"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"string of cloth"
+]
+],
+"category": "toys"
+},
+{
+"name": "Vynora puppet",
+"material": "cotton",
+"difficulty": 30.0,
+"kg": 0.5,
+"skill": "Toy making",
+"skills": [
+"Toy making"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"string of cloth"
+]
+],
+"category": "toys"
+},
+{
+"name": "alchemist's cupboard",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 6.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "almanac",
+"material": "leather",
+"difficulty": 5.0,
+"kg": 0.25,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"book",
+"strip of leather"
+]
+],
+"category": "writing"
+},
+{
+"name": "altar (gold)",
+"material": "gold",
+"difficulty": 62.0,
+"kg": 5.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"gold lump"
+]
+],
+"category": "altar"
+},
+{
+"name": "altar (silver)",
+"material": "silver",
+"difficulty": 52.0,
+"kg": 5.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"silver lump"
+]
+],
+"category": "altar"
+},
+{
+"name": "altar (stone)",
+"material": "stone",
+"difficulty": 12.0,
+"kg": 200.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"clay",
+"stone brick"
+]
+],
+"category": "altar"
+},
+{
+"name": "altar (wooden)",
+"material": "wooden",
+"difficulty": 12.0,
+"kg": 150.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "altar"
+},
+{
+"name": "amphora rack",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "anchor",
+"material": "lead",
+"difficulty": 47.0,
+"kg": 20.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"lead lump"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "archaeology journal",
+"material": "leather",
+"difficulty": 20.0,
+"kg": 0.25,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"book",
+"strip of leather"
+]
+],
+"category": "writing"
+},
+{
+"name": "archery target",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 150.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"shaft"
+]
+],
+"category": "combat training"
+},
+{
+"name": "archery tower",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 1500.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "armchair",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 7.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "armour chains",
+"material": "",
+"difficulty": 15.0,
+"kg": 0.5,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"copper lump"
+],
+[
+"large anvil",
+"bronze lump"
+],
+[
+"large anvil",
+"silver lump"
+],
+[
+"large anvil",
+"gold lump"
+]
+],
+"category": "resources"
+},
+{
+"name": "armour stand",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 20.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "arrow shaft",
+"material": "wooden",
+"difficulty": 1,
+"kg": 0.1,
+"skill": "Fletching",
+"skills": [
+"Fletching"
+],
+"tool": "",
+"ways": [
+[
+"crude knife",
+"shaft"
+],
+[
+"carving knife",
+"shaft"
+]
+],
+"category": "fletching"
+},
+{
+"name": "awl",
+"material": "iron",
+"difficulty": 7.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"handle",
+"awl blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "awl blade",
+"material": "iron",
+"difficulty": 3.0,
+"kg": 0.3,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "axe",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 2.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Large axe",
+"ways": [
+[
+"shaft",
+"axe head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "axe display",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 15.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"tapestry stand",
+"axe"
+]
+],
+"category": "decoration"
+},
+{
+"name": "axe head",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 1.0,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "axe trap",
+"material": "wooden",
+"difficulty": 65.0,
+"kg": 50.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "traps"
+},
+{
+"name": "backpack",
+"material": "leather",
+"difficulty": 40.0,
+"kg": 2.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "bags"
+},
+{
+"name": "baking stone",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 2.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "tools"
+},
+{
+"name": "ball",
+"material": "",
+"difficulty": 30.0,
+"kg": 0.3,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"bronze lump"
+],
+[
+"small anvil",
+"brass lump"
+],
+[
+"small anvil",
+"lead lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "ballista",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 70.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "Ballistae",
+"ways": [
+[
+"machine mount",
+"plank"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "ballista dart",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 0.5,
+"skill": "Fletching",
+"skills": [
+"Fletching"
+],
+"tool": "",
+"ways": [
+[
+"ballista dart head",
+"shaft"
+]
+],
+"category": "fletching"
+},
+{
+"name": "ballista dart head",
+"material": "",
+"difficulty": 40.0,
+"kg": 0.2,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"bronze lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "banner",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 2.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of cloth",
+"shaft"
+]
+],
+"category": "flags"
+},
+{
+"name": "basic fishing line",
+"material": "cotton",
+"difficulty": 1,
+"kg": 0.01,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"string of cloth"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "basinet helm",
+"material": "",
+"difficulty": 20.0,
+"kg": 1.7,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "battering ram",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 200.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "War machines",
+"ways": [
+[
+"wooden beam",
+"large nails"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "battering ram head",
+"material": "",
+"difficulty": 40.0,
+"kg": 10.0,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "battle of Kyara tapestry",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "beautiful meditation rug",
+"material": "cotton",
+"difficulty": 80.0,
+"kg": 1.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "bed",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 40.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"head board",
+"bed frame"
+]
+],
+"category": "furniture"
+},
+{
+"name": "bed frame",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 20.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "construction material"
+},
+{
+"name": "bee hive",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 60.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "tools"
+},
+{
+"name": "bee smoker",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 2.1,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "beige tapestry",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "belaying pin",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.5,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "Clubs",
+"ways": [
+[
+"carving knife",
+"shaft"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "bell cot",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 30.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "construction material"
+},
+{
+"name": "bell tower",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 36.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"huge bell",
+"bell cot"
+]
+],
+"category": "decoration"
+},
+{
+"name": "bench (stone)",
+"material": "stone",
+"difficulty": 5.0,
+"kg": 110.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"slab"
+]
+],
+"category": "furniture"
+},
+{
+"name": "bench (wooden)",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 90.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "birdcage",
+"material": "brass",
+"difficulty": 75.0,
+"kg": 10.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"brass ribbon",
+"wires"
+]
+],
+"category": "decoration"
+},
+{
+"name": "black bear rug",
+"material": "animal",
+"difficulty": 50.0,
+"kg": 3.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"fur",
+"salt"
+]
+],
+"category": "rugs"
+},
+{
+"name": "black dye",
+"material": "water",
+"difficulty": 40.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"tannin",
+"iron lump"
+]
+],
+"category": "dyes"
+},
+{
+"name": "black ink",
+"material": "water",
+"difficulty": 20.0,
+"kg": 0.1,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"fruit press",
+"ink sac"
+]
+],
+"category": "writing"
+},
+{
+"name": "black squire wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"squire wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "black wolf rug",
+"material": "animal",
+"difficulty": 50.0,
+"kg": 3.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"fur",
+"salt"
+]
+],
+"category": "rugs"
+},
+{
+"name": "blind catseye",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 0.5,
+"skill": "Paving",
+"skills": [
+"Paving"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "highway"
+},
+{
+"name": "blue common wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"common wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "blue dye",
+"material": "water",
+"difficulty": 15.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"woad"
+]
+],
+"category": "dyes"
+},
+{
+"name": "blue foresters wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"foresters wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "blue peasant wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"peasant wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "blue squire wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"squire wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "boat lock",
+"material": "iron",
+"difficulty": 40.0,
+"kg": 0.8,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "locks"
+},
+{
+"name": "bone fishing hook",
+"material": "bone",
+"difficulty": 6.0,
+"kg": 0.01,
+"skill": "Miscellaneous items",
+"skills": [
+"Miscellaneous items"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"goblin skull"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "book",
+"material": "paper",
+"difficulty": 10.0,
+"kg": 0.2,
+"skill": "Papyrusmaking",
+"skills": [
+"Papyrusmaking"
+],
+"tool": "",
+"ways": [
+[
+"papyrus sheet",
+"string of cloth"
+],
+[
+"paper sheet",
+"string of cloth"
+]
+],
+"category": "writing"
+},
+{
+"name": "bow",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 1.0,
+"skill": "Bowyery",
+"skills": [
+"Bowyery"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"log"
+]
+],
+"category": "bows"
+},
+{
+"name": "bow rack",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 20.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "bow string",
+"material": "vegetarian",
+"difficulty": 10.0,
+"kg": 0.01,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"wemp fibre"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "bow trap",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 30.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "traps"
+},
+{
+"name": "bowl",
+"material": "",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"copper lump"
+],
+[
+"large anvil",
+"bronze lump"
+],
+[
+"large anvil",
+"silver lump"
+],
+[
+"large anvil",
+"gold lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "decoration"
+},
+{
+"name": "bracelet",
+"material": "",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "jewelry"
+},
+{
+"name": "braided fishing line",
+"material": "cotton",
+"difficulty": 20.0,
+"kg": 0.01,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"heavy fishing line"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "branding iron",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 0.3,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "brass lump",
+"material": "brass",
+"difficulty": 10.0,
+"kg": 0.1,
+"skill": "Metallurgy",
+"skills": [
+"Metallurgy"
+],
+"tool": "",
+"ways": [
+[
+"zinc lump",
+"copper lump"
+]
+],
+"category": "resources"
+},
+{
+"name": "brass ribbon",
+"material": "brass",
+"difficulty": 5.0,
+"kg": 3.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"brass lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "brazier bowl",
+"material": "copper",
+"difficulty": 60.0,
+"kg": 3.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"copper lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "brazier stand",
+"material": "copper",
+"difficulty": 60.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"copper lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "breast plate",
+"material": "",
+"difficulty": 50.0,
+"kg": 5.2,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "bridle",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 0.8,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"mouth bit",
+"headstall"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "bronze lump",
+"material": "bronze",
+"difficulty": 10.0,
+"kg": 0.1,
+"skill": "Metallurgy",
+"skills": [
+"Metallurgy"
+],
+"tool": "",
+"ways": [
+[
+"tin lump",
+"copper lump"
+]
+],
+"category": "resources"
+},
+{
+"name": "brown bear helm",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 0.7,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"brown bear rug"
+]
+],
+"category": "armour"
+},
+{
+"name": "brown bear rug",
+"material": "animal",
+"difficulty": 50.0,
+"kg": 3.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"fur",
+"salt"
+]
+],
+"category": "rugs"
+},
+{
+"name": "brown common wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"common wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "bulk container unit",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 6.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "bulk storage bin",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "buoy",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 3.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small barrel",
+"mooring anchor"
+]
+],
+"category": "decoration"
+},
+{
+"name": "butchering knife",
+"material": "iron",
+"difficulty": 1,
+"kg": 1.2,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Butchering knife",
+"ways": [
+[
+"handle",
+"butchering knife blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "butchering knife blade",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 1.1,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "cake tin",
+"material": "tin",
+"difficulty": 15.0,
+"kg": 0.6,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"tin lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "campfire",
+"material": "wooden",
+"difficulty": 1,
+"kg": 1.5,
+"skill": "Firemaking",
+"skills": [
+"Firemaking"
+],
+"tool": "",
+"ways": [
+[
+"steel and flint",
+"kindling"
+],
+[
+"wood scrap",
+"kindling"
+]
+],
+"category": "fire"
+},
+{
+"name": "candelabra",
+"material": "",
+"difficulty": 20.0,
+"kg": 2.5,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"copper lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "candle",
+"material": "fat",
+"difficulty": 1,
+"kg": 0.05,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"fat",
+"string of cloth"
+],
+[
+"beeswax",
+"string of cloth"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "canopy bed",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 40.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"head board",
+"bed frame"
+]
+],
+"category": "furniture"
+},
+{
+"name": "caravel",
+"material": "wooden",
+"difficulty": 70.0,
+"kg": 2400.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"keel section",
+"keel section"
+]
+],
+"category": "ships"
+},
+{
+"name": "carved pumpkin",
+"material": "vegetarian",
+"difficulty": 1,
+"kg": 1.0,
+"skill": "Cooking",
+"skills": [
+"Cooking"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"pumpkin"
+],
+[
+"crude knife",
+"pumpkin"
+]
+],
+"category": "decoration"
+},
+{
+"name": "carving knife",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.4,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Carving knife",
+"ways": [
+[
+"handle",
+"carving knife blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "carving knife blade",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "catseye",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 0.5,
+"skill": "Paving",
+"skills": [
+"Paving"
+],
+"tool": "",
+"ways": [
+[
+"eye",
+"blind catseye"
+]
+],
+"category": "highway"
+},
+{
+"name": "cauldron",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 5.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "cavalry motif tapestry",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "chain",
+"material": "",
+"difficulty": 35.0,
+"kg": 0.1,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+]
+],
+"category": "jewelry"
+},
+{
+"name": "chain barding",
+"material": "iron",
+"difficulty": 60.0,
+"kg": 25.0,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "chain boot",
+"material": "",
+"difficulty": 30.0,
+"kg": 0.7,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "armour"
+},
+{
+"name": "chain coif",
+"material": "",
+"difficulty": 35.0,
+"kg": 0.4,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "armour"
+},
+{
+"name": "chain gauntlet",
+"material": "",
+"difficulty": 40.0,
+"kg": 0.3,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "armour"
+},
+{
+"name": "chain jacket",
+"material": "",
+"difficulty": 65.0,
+"kg": 2.2,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "armour"
+},
+{
+"name": "chain pants",
+"material": "",
+"difficulty": 50.0,
+"kg": 2.2,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "armour"
+},
+{
+"name": "chain sleeve",
+"material": "",
+"difficulty": 45.0,
+"kg": 0.7,
+"skill": "Chain armour smithing",
+"skills": [
+"Chain armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"armour chains"
+]
+],
+"category": "armour"
+},
+{
+"name": "chair",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 5.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "furniture"
+},
+{
+"name": "cheese drill",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 3.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"bladder",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "chicken coop",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 60.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"large nails"
+]
+],
+"category": "storage"
+},
+{
+"name": "chisel blade",
+"material": "iron",
+"difficulty": 3.0,
+"kg": 0.3,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "christmas tree",
+"material": "wooden",
+"difficulty": 1,
+"kg": 15.0,
+"skill": "Miscellaneous items",
+"skills": [
+"Miscellaneous items"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"wood scrap",
+"felled tree"
+]
+],
+"category": "decoration"
+},
+{
+"name": "clay beer stein",
+"material": "bone",
+"difficulty": 50.0,
+"kg": 3.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay bowl",
+"material": "clay",
+"difficulty": 5.0,
+"kg": 0.5,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay brick",
+"material": "clay",
+"difficulty": 3.0,
+"kg": 5.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "construction material"
+},
+{
+"name": "clay flask",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 0.1,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay flowerpot",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 0.6,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay jar",
+"material": "clay",
+"difficulty": 1,
+"kg": 0.3,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay keystone",
+"material": "clay",
+"difficulty": 20.0,
+"kg": 80.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "construction material"
+},
+{
+"name": "clay measuring jug",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 0.3,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay pie dish",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 0.6,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay planter",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 0.6,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay roasting dish",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 0.6,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "clay shaper",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 0.1,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "clay shingle",
+"material": "clay",
+"difficulty": 1,
+"kg": 2.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "construction material"
+},
+{
+"name": "clay smelting pot",
+"material": "clay",
+"difficulty": 40.0,
+"kg": 0.5,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "tools"
+},
+{
+"name": "cloth barding",
+"material": "cotton",
+"difficulty": 40.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "cloth glove",
+"material": "cotton",
+"difficulty": 5.0,
+"kg": 0.1,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "cloth pants",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "cloth shirt",
+"material": "cotton",
+"difficulty": 15.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "cloth shoe",
+"material": "cotton",
+"difficulty": 15.0,
+"kg": 0.2,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "coffer",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 100.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "coffin",
+"material": "stone",
+"difficulty": 20.0,
+"kg": 240.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"slab"
+]
+],
+"category": "storage"
+},
+{
+"name": "cog",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 800.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"keel section",
+"keel section"
+]
+],
+"category": "ships"
+},
+{
+"name": "colossus",
+"material": "stone",
+"difficulty": 50.0,
+"kg": 7500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"colossus brick",
+"clay"
+]
+],
+"category": "statues"
+},
+{
+"name": "colossus brick",
+"material": "stone",
+"difficulty": 20.0,
+"kg": 15.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "colourful carpet",
+"material": "cotton",
+"difficulty": 30.0,
+"kg": 4.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "common wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of wool cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "compass",
+"material": "brass",
+"difficulty": 10.0,
+"kg": 0.6,
+"skill": "Miscellaneous items",
+"skills": [
+"Miscellaneous items"
+],
+"tool": "",
+"ways": [
+[
+"olive oil",
+"pottery jar"
+]
+],
+"category": "tools"
+},
+{
+"name": "concrete",
+"material": "clay",
+"difficulty": 25.0,
+"kg": 3.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"lye",
+"mortar"
+]
+],
+"category": "resources"
+},
+{
+"name": "copper sheet",
+"material": "copper",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"copper lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "corbita",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 1400.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"keel section",
+"keel section"
+]
+],
+"category": "ships"
+},
+{
+"name": "cordage rope",
+"material": "wemp",
+"difficulty": 40.0,
+"kg": 0.5,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"wemp fibre"
+]
+],
+"category": "ropes"
+},
+{
+"name": "corrosive trap",
+"material": "pottery",
+"difficulty": 25.0,
+"kg": 10.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "traps"
+},
+{
+"name": "cotton sheet",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 1.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "resources"
+},
+{
+"name": "crate rack",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "creature cage",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 150.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"large nails"
+]
+],
+"category": "storage"
+},
+{
+"name": "creature transporter",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 240.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"small wheel axle"
+]
+],
+"category": "carts"
+},
+{
+"name": "crowbar",
+"material": "steel",
+"difficulty": 17.0,
+"kg": 2.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Clubs",
+"ways": [
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "crows nest",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 40.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "crude axe",
+"material": "stone",
+"difficulty": 1,
+"kg": 3.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Pickaxe",
+"ways": [
+[
+"shaft",
+"crude axe head"
+],
+[
+"crude shaft",
+"crude axe head"
+]
+],
+"category": "tools"
+},
+{
+"name": "crude axe head",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 2.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"crude knife",
+"rock shards"
+],
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "crude knife",
+"material": "stone",
+"difficulty": 1,
+"kg": 0.6,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "Carving knife",
+"ways": [
+[
+"rock",
+"rock shards"
+]
+],
+"category": "tools"
+},
+{
+"name": "crude pickaxe",
+"material": "stone",
+"difficulty": 1,
+"kg": 3.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Pickaxe",
+"ways": [
+[
+"shaft",
+"crude pickaxe head"
+],
+[
+"crude shaft",
+"crude pickaxe head"
+]
+],
+"category": "tools"
+},
+{
+"name": "crude pickaxe head",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 2.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"crude knife",
+"rock shards"
+],
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "crude shaft",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 1.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"crude knife",
+"branch"
+],
+[
+"carving knife",
+"branch"
+]
+],
+"category": "construction material"
+},
+{
+"name": "crude shovel",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 2.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Shovel",
+"ways": [
+[
+"shaft",
+"crude shovel blade"
+],
+[
+"crude shaft",
+"crude shovel blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "crude shovel blade",
+"material": "stone",
+"difficulty": 1,
+"kg": 1.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"crude knife",
+"rock shards"
+],
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "cupboard",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 6.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "dark common wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"common wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "dark foresters wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"foresters wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "deck board",
+"material": "wooden",
+"difficulty": 27.0,
+"kg": 4.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"saw",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "decorative fountain",
+"material": "stone",
+"difficulty": 30.0,
+"kg": 50.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "fountains and wells"
+},
+{
+"name": "deed stake",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 0.2,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "deep water fishing reel",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 0.53,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"reinforced handle",
+"metal reel"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "diamond staff",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "Staff",
+"ways": [
+[
+"star diamond",
+"staff"
+]
+],
+"category": "magic"
+},
+{
+"name": "dioptra",
+"material": "bronze",
+"difficulty": 70.0,
+"kg": 0.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"protractor",
+"sight"
+]
+],
+"category": "tools"
+},
+{
+"name": "door lock",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.6,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "locks"
+},
+{
+"name": "dragon scale boot",
+"material": "leather",
+"difficulty": 40.0,
+"kg": 0.5,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"scale"
+]
+],
+"category": "armour"
+},
+{
+"name": "dragon scale glove",
+"material": "leather",
+"difficulty": 30.0,
+"kg": 0.3,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"scale"
+]
+],
+"category": "armour"
+},
+{
+"name": "dragon scale jacket",
+"material": "",
+"difficulty": 65.0,
+"kg": 2.2,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"scale"
+]
+],
+"category": "armour"
+},
+{
+"name": "dragon scale pants",
+"material": "leather",
+"difficulty": 50.0,
+"kg": 1.2,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"scale"
+]
+],
+"category": "armour"
+},
+{
+"name": "dragon scale sleeve",
+"material": "leather",
+"difficulty": 35.0,
+"kg": 0.4,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"scale"
+]
+],
+"category": "armour"
+},
+{
+"name": "drake hide boot",
+"material": "leather",
+"difficulty": 55.0,
+"kg": 0.4,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"drake hide"
+]
+],
+"category": "armour"
+},
+{
+"name": "drake hide cap",
+"material": "leather",
+"difficulty": 60.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"drake hide"
+]
+],
+"category": "armour"
+},
+{
+"name": "drake hide glove",
+"material": "leather",
+"difficulty": 50.0,
+"kg": 0.2,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"drake hide"
+]
+],
+"category": "armour"
+},
+{
+"name": "drake hide jacket",
+"material": "leather",
+"difficulty": 70.0,
+"kg": 0.6,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"drake hide"
+]
+],
+"category": "armour"
+},
+{
+"name": "drake hide pants",
+"material": "leather",
+"difficulty": 50.0,
+"kg": 0.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"drake hide"
+]
+],
+"category": "armour"
+},
+{
+"name": "drake hide sleeve",
+"material": "leather",
+"difficulty": 50.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"drake hide"
+]
+],
+"category": "armour"
+},
+{
+"name": "dredge",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 4.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"square piece of cloth",
+"rope"
+]
+],
+"category": "tools"
+},
+{
+"name": "dredge scraping lip",
+"material": "steel",
+"difficulty": 3.0,
+"kg": 1.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "electrum lump",
+"material": "electrum",
+"difficulty": 30.0,
+"kg": 0.1,
+"skill": "Metallurgy",
+"skills": [
+"Metallurgy"
+],
+"tool": "",
+"ways": [
+[
+"gold lump",
+"silver lump"
+]
+],
+"category": "resources"
+},
+{
+"name": "emerald staff",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "Staff",
+"ways": [
+[
+"star emerald",
+"staff"
+]
+],
+"category": "magic"
+},
+{
+"name": "empty high bookshelf",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 30.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "empty low bookshelf",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 19.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "empty shelf",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "decoration"
+},
+{
+"name": "epic portal",
+"material": "stone",
+"difficulty": 1,
+"kg": 2000.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"log",
+"stone brick"
+]
+],
+"category": "epic"
+},
+{
+"name": "explorer tent",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 3.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"square piece of cloth"
+]
+],
+"category": "tents"
+},
+{
+"name": "exquisite meditation rug",
+"material": "cotton",
+"difficulty": 95.0,
+"kg": 1.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "farmer's salve",
+"material": "fat",
+"difficulty": 5.0,
+"kg": 0.1,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"garlic",
+"fat"
+]
+],
+"category": "healing"
+},
+{
+"name": "fence bars",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "festivities motif tapestry",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "file",
+"material": "iron",
+"difficulty": 7.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"handle",
+"file blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "file blade",
+"material": "iron",
+"difficulty": 3.0,
+"kg": 0.3,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "fine high chair",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 7.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "fine meditation rug",
+"material": "cotton",
+"difficulty": 65.0,
+"kg": 1.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "fish keep net",
+"material": "cotton",
+"difficulty": 45.0,
+"kg": 10.0,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"rope"
+]
+],
+"category": "tools"
+},
+{
+"name": "fishing net",
+"material": "cotton",
+"difficulty": 1,
+"kg": 0.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"string of cloth",
+"string of cloth"
+]
+],
+"category": "tools"
+},
+{
+"name": "fishing pole",
+"material": "wooden",
+"difficulty": 1,
+"kg": 0.86,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "fishing rod",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 1.506,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"fishing pole",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "fishing rod rack",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "flag",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 2.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of cloth",
+"shaft"
+]
+],
+"category": "flags"
+},
+{
+"name": "floor boards",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 10.3,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "construction material"
+},
+{
+"name": "floor loom",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 150.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "tools"
+},
+{
+"name": "food storage bin",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "foot board",
+"material": "wooden",
+"difficulty": 7.0,
+"kg": 6.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "construction material"
+},
+{
+"name": "foresters wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of wool cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "forge",
+"material": "stone",
+"difficulty": 12.0,
+"kg": 70.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "fire"
+},
+{
+"name": "fork",
+"material": "",
+"difficulty": 10.0,
+"kg": 0.03,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Cooking",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"silver lump"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "foundation pillar",
+"material": "stone",
+"difficulty": 20.0,
+"kg": 1500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "epic"
+},
+{
+"name": "fountain",
+"material": "stone",
+"difficulty": 40.0,
+"kg": 120.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "fountains and wells"
+},
+{
+"name": "fruit press",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 2.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "tools"
+},
+{
+"name": "frying pan",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 2.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "gate lock",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.8,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "locks"
+},
+{
+"name": "girth",
+"material": "leather",
+"difficulty": 18.0,
+"kg": 2.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "gold sheet",
+"material": "gold",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "grape trellis",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 5.0,
+"skill": "Gardening",
+"skills": [
+"Gardening"
+],
+"tool": "",
+"ways": [
+[
+"grape seedling",
+"shaft"
+],
+[
+"sprout",
+"shaft"
+]
+],
+"category": "decoration"
+},
+{
+"name": "gravestone",
+"material": "stone",
+"difficulty": 30.0,
+"kg": 20.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "decoration"
+},
+{
+"name": "great helm",
+"material": "",
+"difficulty": 25.0,
+"kg": 1.7,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "green common wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"common wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "green dye",
+"material": "water",
+"difficulty": 10.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"copper lump"
+]
+],
+"category": "dyes"
+},
+{
+"name": "green foresters wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"foresters wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "green peasant wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"peasant wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "green squire wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"squire wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "green tapestry",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "grindstone",
+"material": "stone",
+"difficulty": 10.0,
+"kg": 3.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "tools"
+},
+{
+"name": "grooming brush",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 0.35,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"wemp fibre",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "guard tower",
+"material": "stone",
+"difficulty": 20.0,
+"kg": 500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "towers"
+},
+{
+"name": "halberd",
+"material": "iron",
+"difficulty": 40.0,
+"kg": 4.5,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Halberd",
+"ways": [
+[
+"staff",
+"huge halberd head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "halter rope",
+"material": "wemp",
+"difficulty": 70.0,
+"kg": 2.0,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope",
+"rope"
+]
+],
+"category": "ropes"
+},
+{
+"name": "hammer",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 1.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Hammer",
+"ways": [
+[
+"shaft",
+"hammer head"
+]
+],
+"category": "tools"
+},
+{
+"name": "hammer head",
+"material": "iron",
+"difficulty": 4.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "handle",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.1,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "construction material"
+},
+{
+"name": "hanging lamp",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 5.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"log",
+"hanging lamp head"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "hanging lamp head",
+"material": "iron",
+"difficulty": 50.0,
+"kg": 0.8,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"copper lump"
+],
+[
+"large anvil",
+"bronze lump"
+],
+[
+"large anvil",
+"brass lump"
+],
+[
+"large anvil",
+"gold lump"
+],
+[
+"large anvil",
+"silver lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "hatchet",
+"material": "iron",
+"difficulty": 11.0,
+"kg": 2.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Hatchet",
+"ways": [
+[
+"shaft",
+"hatchet head"
+]
+],
+"category": "tools"
+},
+{
+"name": "hatchet head",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 1.5,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "head board",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 8.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "construction material"
+},
+{
+"name": "headstall",
+"material": "leather",
+"difficulty": 16.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "heavy fishing line",
+"material": "cotton",
+"difficulty": 15.0,
+"kg": 0.01,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"spinning wheel",
+"medium fishing line"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "high bookshelf",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 30.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "high chair",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 7.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "hooks",
+"material": "iron",
+"difficulty": 1,
+"kg": 0.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"bronze lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "hops trellis",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 5.0,
+"skill": "Gardening",
+"skills": [
+"Gardening"
+],
+"tool": "",
+"ways": [
+[
+"hops seedling",
+"shaft"
+]
+],
+"category": "decoration"
+},
+{
+"name": "horse shoe",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 0.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing",
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"gold lump"
+],
+[
+"large anvil",
+"silver lump"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "huge axe",
+"material": "iron",
+"difficulty": 35.0,
+"kg": 2.5,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Huge axe",
+"ways": [
+[
+"shaft",
+"huge axe head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "huge axe head",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 1.5,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "huge bell",
+"material": "bronze",
+"difficulty": 30.0,
+"kg": 8.3,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large clapper",
+"large bell resonator"
+]
+],
+"category": "construction material"
+},
+{
+"name": "huge halberd head",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 2.5,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "huge oil barrel",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 60.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "huge sword blade",
+"material": "iron",
+"difficulty": 2.0,
+"kg": 3.9,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "blades"
+},
+{
+"name": "huge tub",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 60.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "hull plank",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 8.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"saw",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "hunting arrow",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 0.14,
+"skill": "Fletching",
+"skills": [
+"Fletching"
+],
+"tool": "",
+"ways": [
+[
+"hunting arrow head",
+"arrow shaft"
+]
+],
+"category": "fletching"
+},
+{
+"name": "hunting arrow head",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 0.04,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"bronze lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "imperial lamp head",
+"material": "iron",
+"difficulty": 55.0,
+"kg": 0.8,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "imperial street lamp",
+"material": "iron",
+"difficulty": 45.0,
+"kg": 25.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"iron lump",
+"imperial lamp head"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "iron sheet",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "ivy trellis",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 5.0,
+"skill": "Gardening",
+"skills": [
+"Gardening"
+],
+"tool": "",
+"ways": [
+[
+"ivy seedling",
+"shaft"
+]
+],
+"category": "decoration"
+},
+{
+"name": "keel section",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 60.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"hatchet",
+"felled tree"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "key copy",
+"material": "copper",
+"difficulty": 30.0,
+"kg": 0.05,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"key form",
+"copper lump"
+]
+],
+"category": "locks"
+},
+{
+"name": "key mould",
+"material": "clay",
+"difficulty": 3.0,
+"kg": 0.4,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"key",
+"clay"
+],
+[
+"key copy",
+"clay"
+]
+],
+"category": "tools"
+},
+{
+"name": "kiln",
+"material": "stone",
+"difficulty": 50.0,
+"kg": 410.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"stone brick"
+]
+],
+"category": "fire"
+},
+{
+"name": "kindling",
+"material": "wooden",
+"difficulty": 1,
+"kg": 1.5,
+"skill": "Woodcutting",
+"skills": [
+"Carpentry",
+"Woodcutting"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"log"
+],
+[
+"saw",
+"log"
+],
+[
+"huge axe",
+"log"
+],
+[
+"small axe",
+"log"
+],
+[
+"axe",
+"log"
+],
+[
+"carving knife",
+"wood scrap"
+],
+[
+"carving knife",
+"plank"
+],
+[
+"crude knife",
+"wood scrap"
+],
+[
+"saw",
+"wood scrap"
+],
+[
+"huge axe",
+"wood scrap"
+],
+[
+"small axe",
+"wood scrap"
+],
+[
+"axe",
+"wood scrap"
+],
+[
+"hatchet",
+"log"
+],
+[
+"hatchet",
+"wood scrap"
+],
+[
+"crude knife",
+"branch"
+],
+[
+"carving knife",
+"branch"
+],
+[
+"butchering knife",
+"branch"
+]
+],
+"category": "kindlings"
+},
+{
+"name": "kingdom banner",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 2.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of cloth",
+"shaft"
+]
+],
+"category": "flags"
+},
+{
+"name": "kingdom flag",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 2.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of cloth",
+"shaft"
+]
+],
+"category": "flags"
+},
+{
+"name": "kingdom tabard",
+"material": "cotton",
+"difficulty": 25.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "knarr",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 2000.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"keel section",
+"keel section"
+]
+],
+"category": "ships"
+},
+{
+"name": "knife",
+"material": "",
+"difficulty": 10.0,
+"kg": 0.03,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Cooking",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"silver lump"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "knife trap",
+"material": "wooden",
+"difficulty": 55.0,
+"kg": 40.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "traps"
+},
+{
+"name": "label",
+"material": "paper",
+"difficulty": 5.0,
+"kg": 0.002,
+"skill": "Papyrusmaking",
+"skills": [
+"Papyrusmaking"
+],
+"tool": "",
+"ways": [
+[
+"scissors",
+"papyrus sheet"
+],
+[
+"scissors",
+"paper sheet"
+]
+],
+"category": "writing"
+},
+{
+"name": "lamp",
+"material": "iron",
+"difficulty": 25.0,
+"kg": 5.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"log",
+"lamp head"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "lamp head",
+"material": "iron",
+"difficulty": 40.0,
+"kg": 0.8,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"brass lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "lantern",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 0.8,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "larder",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 6.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "container"
+},
+{
+"name": "large anvil",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 10.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "large bar table",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 18.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "large barrel",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 5.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "large bell resonator",
+"material": "bronze",
+"difficulty": 60.0,
+"kg": 6.3,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"bronze lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "large brazier bowl",
+"material": "gold",
+"difficulty": 60.0,
+"kg": 5.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"gold lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "large cart",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 240.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"small wheel axle"
+]
+],
+"category": "carts"
+},
+{
+"name": "large chain link",
+"material": "iron",
+"difficulty": 28.0,
+"kg": 1.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "large chest",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 20.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "large clapper",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 2.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "large clay amphora",
+"material": "clay",
+"difficulty": 70.0,
+"kg": 12.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "large colourful carpet",
+"material": "cotton",
+"difficulty": 40.0,
+"kg": 5.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "large crate",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"large nails"
+]
+],
+"category": "storage"
+},
+{
+"name": "large dining table",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 18.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "large mast",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 100.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"hatchet",
+"felled tree"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "large maul",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 5.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Large maul",
+"ways": [
+[
+"shaft",
+"large maul head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "large maul head",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 4.0,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "large nails",
+"material": "iron",
+"difficulty": 1,
+"kg": 0.3,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "large padlock",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 0.4,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "locks"
+},
+{
+"name": "large saddle",
+"material": "leather",
+"difficulty": 60.0,
+"kg": 6.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"girth",
+"large saddle seat"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "large saddle seat",
+"material": "leather",
+"difficulty": 60.0,
+"kg": 2.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "large shield (iron)",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 4.5,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Large metal shield",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+]
+],
+"category": "shields"
+},
+{
+"name": "large shield (wooden)",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 3.0,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Large wooden shield",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "shields"
+},
+{
+"name": "large sign",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 5.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "signs"
+},
+{
+"name": "large square rig",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 106.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"large mast",
+"square sail"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "large storage unit",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 200.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "large tackle",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 10.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "lead sheet",
+"material": "lead",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"lead lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "leather",
+"material": "leather",
+"difficulty": 1,
+"kg": 3.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"lye",
+"hide"
+],
+[
+"needle",
+"leather pieces"
+]
+],
+"category": "resources"
+},
+{
+"name": "leather adventurer hat",
+"material": "leather",
+"difficulty": 10.0,
+"kg": 0.4,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "clothes"
+},
+{
+"name": "leather barding",
+"material": "leather",
+"difficulty": 40.0,
+"kg": 15.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "leather belt",
+"material": "leather",
+"difficulty": 5.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "clothes"
+},
+{
+"name": "leather boot",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 0.4,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "armour"
+},
+{
+"name": "leather cap",
+"material": "leather",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "armour"
+},
+{
+"name": "leather glove",
+"material": "leather",
+"difficulty": 10.0,
+"kg": 0.2,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "armour"
+},
+{
+"name": "leather jacket",
+"material": "leather",
+"difficulty": 30.0,
+"kg": 0.6,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "armour"
+},
+{
+"name": "leather knife",
+"material": "iron",
+"difficulty": 7.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"handle",
+"leather knife blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "leather knife blade",
+"material": "iron",
+"difficulty": 3.0,
+"kg": 0.3,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "leather pants",
+"material": "leather",
+"difficulty": 10.0,
+"kg": 0.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "armour"
+},
+{
+"name": "leather sleeve",
+"material": "leather",
+"difficulty": 25.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "armour"
+},
+{
+"name": "leather wound handle",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.13,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"strip of leather",
+"handle"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "leggat",
+"material": "wooden",
+"difficulty": 1,
+"kg": 1.2,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "Hammer",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "tools"
+},
+{
+"name": "light fishing line",
+"material": "cotton",
+"difficulty": 5.0,
+"kg": 0.01,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"spinning wheel",
+"basic fishing line"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "light fishing reel",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.25,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"handle",
+"wood reel"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "lock picks",
+"material": "iron",
+"difficulty": 40.0,
+"kg": 0.05,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"copper lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "long bow",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 1.0,
+"skill": "Bowyery",
+"skills": [
+"Bowyery"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"log"
+]
+],
+"category": "bows"
+},
+{
+"name": "long spear",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 2.7,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Long spear",
+"ways": [
+[
+"spear tip",
+"staff"
+]
+],
+"category": "weapons"
+},
+{
+"name": "long sword blade",
+"material": "iron",
+"difficulty": 1,
+"kg": 2.9,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "blades"
+},
+{
+"name": "longsword",
+"material": "iron",
+"difficulty": 30.0,
+"kg": 3.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Longsword",
+"ways": [
+[
+"handle",
+"long sword blade"
+]
+],
+"category": "weapons"
+},
+{
+"name": "lounge chair",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 8.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "furniture"
+},
+{
+"name": "low bookshelf",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 19.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "lunchbox",
+"material": "tin",
+"difficulty": 60.0,
+"kg": 0.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"tin sheet",
+"lead sheet"
+]
+],
+"category": "container"
+},
+{
+"name": "lye",
+"material": "coal",
+"difficulty": 3.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"ash"
+]
+],
+"category": "alchemy"
+},
+{
+"name": "machine mount",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 50.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "Ballistae",
+"ways": [
+[
+"large nails",
+"log"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "mallet",
+"material": "wooden",
+"difficulty": 1,
+"kg": 1.2,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Hammer",
+"ways": [
+[
+"shaft",
+"mallet head"
+]
+],
+"category": "tools"
+},
+{
+"name": "mallet head",
+"material": "wooden",
+"difficulty": 1,
+"kg": 0.2,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "man trap",
+"material": "steel",
+"difficulty": 65.0,
+"kg": 10.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"dredge scraping lip",
+"dredge scraping lip"
+]
+],
+"category": "traps"
+},
+{
+"name": "marble brazier pillar",
+"material": "marble",
+"difficulty": 60.0,
+"kg": 855.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"marble brick",
+"mortar"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "marble brick",
+"material": "marble",
+"difficulty": 5.0,
+"kg": 15.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "marble keystone",
+"material": "marble",
+"difficulty": 20.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "marble planter",
+"material": "marble",
+"difficulty": 15.0,
+"kg": 90.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"marble brick",
+"marble brick"
+]
+],
+"category": "decoration"
+},
+{
+"name": "marble slab",
+"material": "marble",
+"difficulty": 20.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "market stall",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 250.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "decoration"
+},
+{
+"name": "maul",
+"material": "iron",
+"difficulty": 17.0,
+"kg": 4.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Medium maul",
+"ways": [
+[
+"shaft",
+"maul head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "maul head",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 3.0,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "meditation rug",
+"material": "cotton",
+"difficulty": 45.0,
+"kg": 1.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "medium fishing line",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 0.01,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"light fishing line"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "medium fishing reel",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 0.28,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"leather wound handle",
+"wood reel"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "medium mast",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 80.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"hatchet",
+"felled tree"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "metal brush",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 1.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"wires"
+]
+],
+"category": "tools"
+},
+{
+"name": "metal torch",
+"material": "iron",
+"difficulty": 25.0,
+"kg": 0.8,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "military tent",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 3.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"square piece of cloth"
+]
+],
+"category": "tents"
+},
+{
+"name": "mine door (gold)",
+"material": "gold",
+"difficulty": 85.0,
+"kg": 121.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"door lock",
+"gold sheet"
+]
+],
+"category": "mine doors"
+},
+{
+"name": "mine door (silver)",
+"material": "silver",
+"difficulty": 75.0,
+"kg": 121.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"door lock",
+"silver sheet"
+]
+],
+"category": "mine doors"
+},
+{
+"name": "mine door (steel)",
+"material": "steel",
+"difficulty": 90.0,
+"kg": 61.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"door lock",
+"steel sheet"
+]
+],
+"category": "mine doors"
+},
+{
+"name": "mine door (stone)",
+"material": "stone",
+"difficulty": 55.0,
+"kg": 120.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "mine doors"
+},
+{
+"name": "mine door (wooden)",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 42.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "mine doors"
+},
+{
+"name": "mooring anchor",
+"material": "lead",
+"difficulty": 1,
+"kg": 20.5,
+"skill": "Miscellaneous items",
+"skills": [
+"Miscellaneous items"
+],
+"tool": "",
+"ways": [
+[
+"mooring rope",
+"anchor"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "mooring rope",
+"material": "wemp",
+"difficulty": 30.0,
+"kg": 0.5,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"wemp fibre"
+]
+],
+"category": "ropes"
+},
+{
+"name": "mortar",
+"material": "clay",
+"difficulty": 15.0,
+"kg": 2.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"clay",
+"heap of sand"
+]
+],
+"category": "construction material"
+},
+{
+"name": "mortar and pestle",
+"material": "marble",
+"difficulty": 50.0,
+"kg": 0.1,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "tools"
+},
+{
+"name": "mountain lion rug",
+"material": "animal",
+"difficulty": 50.0,
+"kg": 0.4,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"pelt",
+"salt"
+]
+],
+"category": "rugs"
+},
+{
+"name": "mouth bit",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 0.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "necklace",
+"material": "",
+"difficulty": 40.0,
+"kg": 0.1,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+]
+],
+"category": "jewelry"
+},
+{
+"name": "needle (copper)",
+"material": "copper",
+"difficulty": 1,
+"kg": 0.005,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"copper lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "needle (iron)",
+"material": "iron",
+"difficulty": 1,
+"kg": 0.005,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "net trap",
+"material": "cotton",
+"difficulty": 45.0,
+"kg": 10.0,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope",
+"rope"
+]
+],
+"category": "traps"
+},
+{
+"name": "oar",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 5.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"saw",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "obelisk",
+"material": "stone",
+"difficulty": 40.0,
+"kg": 1500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "epic"
+},
+{
+"name": "oil lamp",
+"material": "brass",
+"difficulty": 40.0,
+"kg": 0.3,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"brass lump"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "opal staff",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "Staff",
+"ways": [
+[
+"black opal",
+"staff"
+]
+],
+"category": "magic"
+},
+{
+"name": "open fireplace",
+"material": "stone",
+"difficulty": 60.0,
+"kg": 100.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"mortar",
+"stone brick"
+]
+],
+"category": "fire"
+},
+{
+"name": "open helm",
+"material": "",
+"difficulty": 15.0,
+"kg": 1.1,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "orange tapestry",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "ornate fountain",
+"material": "stone",
+"difficulty": 40.0,
+"kg": 120.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "fountains and wells"
+},
+{
+"name": "oven",
+"material": "stone",
+"difficulty": 10.0,
+"kg": 70.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "fire"
+},
+{
+"name": "padded handle",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.4,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"reinforced handle",
+"square piece of cloth"
+],
+[
+"reinforced handle",
+"square piece of wool cloth"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "paper sheet",
+"material": "paper",
+"difficulty": 5.0,
+"kg": 0.01,
+"skill": "Papyrusmaking",
+"skills": [
+"Papyrusmaking"
+],
+"tool": "",
+"ways": [
+[
+"press",
+"wood pulp"
+]
+],
+"category": "writing"
+},
+{
+"name": "papyrus sheet",
+"material": "paper",
+"difficulty": 5.0,
+"kg": 0.01,
+"skill": "Papyrusmaking",
+"skills": [
+"Papyrusmaking"
+],
+"tool": "",
+"ways": [
+[
+"press",
+"reed fibre"
+]
+],
+"category": "writing"
+},
+{
+"name": "patchwork pants",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of wool cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "paupers high chair",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 7.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "pavilion",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 2.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"square piece of cloth"
+]
+],
+"category": "tents"
+},
+{
+"name": "pearl necklace",
+"material": "",
+"difficulty": 40.0,
+"kg": 0.1,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"string of cloth",
+"pearl"
+]
+],
+"category": "decoration"
+},
+{
+"name": "peasant wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of wool cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "peg",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.1,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "construction material"
+},
+{
+"name": "pendulum",
+"material": "",
+"difficulty": 10.0,
+"kg": 0.4,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"chain",
+"ball"
+]
+],
+"category": "tools"
+},
+{
+"name": "pickaxe",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 2.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Pickaxe",
+"ways": [
+[
+"shaft",
+"pickaxe head"
+]
+],
+"category": "tools"
+},
+{
+"name": "pickaxe head",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 1.0,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "pile",
+"material": "coal",
+"difficulty": 15.0,
+"kg": 2500.0,
+"skill": "Coal-making",
+"skills": [
+"Coal-making"
+],
+"tool": "",
+"ways": [
+[
+"kindling",
+"log"
+]
+],
+"category": "production"
+},
+{
+"name": "pillar",
+"material": "stone",
+"difficulty": 20.0,
+"kg": 1500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "decoration"
+},
+{
+"name": "plain white cloth pants",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "plain white cloth sleeve",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 0.2,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "plank",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 2.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"saw",
+"log"
+]
+],
+"category": "construction material"
+},
+{
+"name": "planter rack",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "plate",
+"material": "wooden",
+"difficulty": 1,
+"kg": 0.25,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "plate gauntlet",
+"material": "",
+"difficulty": 30.0,
+"kg": 0.8,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "plate leggings",
+"material": "",
+"difficulty": 45.0,
+"kg": 4.2,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "plate sabaton",
+"material": "",
+"difficulty": 35.0,
+"kg": 1.7,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "plate vambrace",
+"material": "",
+"difficulty": 40.0,
+"kg": 2.2,
+"skill": "Plate armour smithing",
+"skills": [
+"Plate armour smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "armour"
+},
+{
+"name": "pliers",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 0.3,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "pointing sign",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 3.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "signs"
+},
+{
+"name": "pole trap",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 50.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "traps"
+},
+{
+"name": "polearms rack",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 20.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "practice doll",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 7.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"shaft"
+]
+],
+"category": "combat training"
+},
+{
+"name": "press",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 2.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "tools"
+},
+{
+"name": "professional fishing reel",
+"material": "steel",
+"difficulty": 40.0,
+"kg": 0.55,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"padded handle",
+"professional reel"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "professional reel",
+"material": "steel",
+"difficulty": 25.0,
+"kg": 0.15,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "protractor",
+"material": "brass",
+"difficulty": 50.0,
+"kg": 0.05,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"brass lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "pylon",
+"material": "stone",
+"difficulty": 55.0,
+"kg": 2000.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"slab",
+"clay"
+]
+],
+"category": "epic"
+},
+{
+"name": "quiver",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 0.25,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "bags"
+},
+{
+"name": "rack for empty bsb",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "rake",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 1.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Rake",
+"ways": [
+[
+"shaft",
+"rake blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "rake blade",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "range pole",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 0.1,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"staff",
+"square piece of cloth"
+]
+],
+"category": "tools"
+},
+{
+"name": "rectangular marble table",
+"material": "marble",
+"difficulty": 45.0,
+"kg": 100.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"marble slab",
+"clay"
+]
+],
+"category": "furniture"
+},
+{
+"name": "red common wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"common wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "red dye",
+"material": "water",
+"difficulty": 30.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"cochineal"
+]
+],
+"category": "dyes"
+},
+{
+"name": "red foresters wool hat",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"foresters wool hat"
+]
+],
+"category": "clothes"
+},
+{
+"name": "red peasant wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"peasant wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "red squire wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"squire wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "reed pen",
+"material": "reed",
+"difficulty": 10.0,
+"kg": 0.2,
+"skill": "Carving knife",
+"skills": [
+"Carving knife"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"reed plants"
+]
+],
+"category": "writing"
+},
+{
+"name": "reinforced handle",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 0.38,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"leather wound handle",
+"wires"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "reins",
+"material": "leather",
+"difficulty": 16.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "ribbon",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 3.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "ring",
+"material": "",
+"difficulty": 40.0,
+"kg": 0.05,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+]
+],
+"category": "jewelry"
+},
+{
+"name": "rivets",
+"material": "iron",
+"difficulty": 1,
+"kg": 0.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"bronze lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "rope",
+"material": "wemp",
+"difficulty": 1,
+"kg": 0.5,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"wemp fibre"
+]
+],
+"category": "ropes"
+},
+{
+"name": "rope tool",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 1.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "rope trap",
+"material": "wemp",
+"difficulty": 25.0,
+"kg": 3.0,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope",
+"cordage rope"
+]
+],
+"category": "traps"
+},
+{
+"name": "rose trellis",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 5.0,
+"skill": "Gardening",
+"skills": [
+"Gardening"
+],
+"tool": "",
+"ways": [
+[
+"rose seedling",
+"shaft"
+],
+[
+"sprout",
+"shaft"
+]
+],
+"category": "decoration"
+},
+{
+"name": "round marble table",
+"material": "marble",
+"difficulty": 45.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"marble slab",
+"clay"
+]
+],
+"category": "furniture"
+},
+{
+"name": "round table",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 10.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "rounded stone",
+"material": "stone",
+"difficulty": 1,
+"kg": 15.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "royal lounge chaise",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 10.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "furniture"
+},
+{
+"name": "royal throne",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 30.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "ruby staff",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "Staff",
+"ways": [
+[
+"star ruby",
+"staff"
+]
+],
+"category": "magic"
+},
+{
+"name": "rudder",
+"material": "wooden",
+"difficulty": 17.0,
+"kg": 13.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "rune of Fo",
+"material": "iron",
+"difficulty": 80.0,
+"kg": 0.1,
+"skill": "Stone cutting",
+"skills": [
+"Fine carpentry",
+"Jewelry smithing",
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"rift stone shard",
+"electrum lump"
+],
+[
+"rift crystal",
+"electrum lump"
+],
+[
+"rift wood",
+"electrum lump"
+]
+],
+"category": "magic"
+},
+{
+"name": "sacrificial knife",
+"material": "silver",
+"difficulty": 30.0,
+"kg": 1.23,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Butchering knife",
+"ways": [
+[
+"leather wound handle",
+"sacrificial knife blade"
+]
+],
+"category": "weapons"
+},
+{
+"name": "sacrificial knife blade",
+"material": "silver",
+"difficulty": 20.0,
+"kg": 1.1,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"silver lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "saddle",
+"material": "leather",
+"difficulty": 30.0,
+"kg": 5.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"girth",
+"saddle seat"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "saddle bags",
+"material": "leather",
+"difficulty": 30.0,
+"kg": 3.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"small bag",
+"leather belt"
+]
+],
+"category": "animal equipment"
+},
+{
+"name": "saddle seat",
+"material": "leather",
+"difficulty": 30.0,
+"kg": 2.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "sandstone brick",
+"material": "sandstone",
+"difficulty": 1,
+"kg": 15.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "sandstone keystone",
+"material": "sandstone",
+"difficulty": 20.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "sandstone slab",
+"material": "sandstone",
+"difficulty": 3.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "sandwich",
+"material": "vegetarian",
+"difficulty": 10.0,
+"kg": 0.18,
+"skill": "Baking",
+"skills": [
+"Baking"
+],
+"tool": "",
+"ways": [
+[
+"jam",
+"bread"
+],
+[
+"cheese",
+"bread"
+],
+[
+"feta cheese",
+"bread"
+],
+[
+"buffalo cheese",
+"bread"
+],
+[
+"goat cheese",
+"bread"
+],
+[
+"maple syrup",
+"bread"
+],
+[
+"honey",
+"bread"
+],
+[
+"egg",
+"bread"
+]
+],
+"category": "food"
+},
+{
+"name": "sapphire staff",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "Staff",
+"ways": [
+[
+"star sapphire",
+"staff"
+]
+],
+"category": "magic"
+},
+{
+"name": "satchel",
+"material": "cotton",
+"difficulty": 20.0,
+"kg": 0.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "bags"
+},
+{
+"name": "sauce pan",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 1.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "saw",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 1.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Saw",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "scissor blade",
+"material": "iron",
+"difficulty": 3.0,
+"kg": 0.3,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "scissors",
+"material": "iron",
+"difficulty": 7.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"scissor blade",
+"scissor blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "scythe",
+"material": "iron",
+"difficulty": 22.0,
+"kg": 1.2,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Scythe",
+"ways": [
+[
+"shaft",
+"scythe blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "scythe blade",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.6,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "scythe trap",
+"material": "stone",
+"difficulty": 65.0,
+"kg": 50.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "traps"
+},
+{
+"name": "seat",
+"material": "wooden",
+"difficulty": 6.0,
+"kg": 20.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"saw",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "shaft",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 1.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Miscellaneous items",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"branch"
+],
+[
+"carving knife",
+"branch"
+],
+[
+"butchering knife",
+"branch"
+]
+],
+"category": "construction material"
+},
+{
+"name": "shield (iron)",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 3.0,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Medium metal shield",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+]
+],
+"category": "shields"
+},
+{
+"name": "shield (wooden)",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 2.0,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Medium wooden shield",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "shields"
+},
+{
+"name": "ship helm",
+"material": "wooden",
+"difficulty": 57.0,
+"kg": 20.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "ship transporter",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 240.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"small wheel axle"
+]
+],
+"category": "carts"
+},
+{
+"name": "shop sign",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 8.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "signs"
+},
+{
+"name": "short bow",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 1.0,
+"skill": "Bowyery",
+"skills": [
+"Bowyery"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"log"
+]
+],
+"category": "bows"
+},
+{
+"name": "short sword",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Shortsword",
+"ways": [
+[
+"handle",
+"short sword blade"
+]
+],
+"category": "weapons"
+},
+{
+"name": "short sword blade",
+"material": "iron",
+"difficulty": 1,
+"kg": 1.9,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"steel lump"
+]
+],
+"category": "blades"
+},
+{
+"name": "shovel",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 2.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Shovel",
+"ways": [
+[
+"shaft",
+"shovel blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "shovel blade",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 1.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "shrine",
+"material": "stone",
+"difficulty": 25.0,
+"kg": 1500.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"slab",
+"clay"
+]
+],
+"category": "epic"
+},
+{
+"name": "sickle",
+"material": "iron",
+"difficulty": 25.0,
+"kg": 0.5,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Sickle",
+"ways": [
+[
+"handle",
+"sickle blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "sickle blade",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 0.4,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "siege shield",
+"material": "",
+"difficulty": 10.0,
+"kg": 30.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Carpentry",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "sight",
+"material": "bronze",
+"difficulty": 40.0,
+"kg": 0.05,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"bronze lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "silver sheet",
+"material": "silver",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"silver lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "skull cup",
+"material": "bone",
+"difficulty": 75.0,
+"kg": 1.0,
+"skill": "Tailoring",
+"skills": [
+"Tailoring"
+],
+"tool": "",
+"ways": [
+[
+"awl",
+"goblin skull"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "slab",
+"material": "stone",
+"difficulty": 3.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "slate brick",
+"material": "slate",
+"difficulty": 1,
+"kg": 15.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "slate keystone",
+"material": "slate",
+"difficulty": 20.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "slate shingle",
+"material": "slate",
+"difficulty": 1,
+"kg": 7.5,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "slate slab",
+"material": "slate",
+"difficulty": 3.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "small anvil",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 2.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"mallet",
+"iron lump"
+],
+[
+"hammer",
+"iron lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "small axe",
+"material": "iron",
+"difficulty": 11.0,
+"kg": 1.5,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Small Axe",
+"ways": [
+[
+"shaft",
+"small axe head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "small axe head",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.5,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "small bag",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 1.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "small barrel",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 2.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "small barrel rack",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "small bedside table",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 10.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "small bell",
+"material": "brass",
+"difficulty": 20.0,
+"kg": 0.5,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"tiny clapper",
+"small resonator"
+]
+],
+"category": "toys"
+},
+{
+"name": "small brazier",
+"material": "copper",
+"difficulty": 60.0,
+"kg": 4.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"brazier stand",
+"brazier bowl"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "small bucket",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 1.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "small cart",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 60.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"small wheel axle"
+]
+],
+"category": "carts"
+},
+{
+"name": "small catapult",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 400.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "Catapults",
+"ways": [
+[
+"shaft",
+"log"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "small chest",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 5.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "small clay amphora",
+"material": "clay",
+"difficulty": 50.0,
+"kg": 6.0,
+"skill": "Pottery",
+"skills": [
+"Pottery"
+],
+"tool": "",
+"ways": [
+[
+"hand",
+"clay"
+]
+],
+"category": "pottery"
+},
+{
+"name": "small colourful carpet",
+"material": "cotton",
+"difficulty": 20.0,
+"kg": 3.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "rugs"
+},
+{
+"name": "small crate",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"large nails"
+]
+],
+"category": "storage"
+},
+{
+"name": "small mast",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 60.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"hatchet",
+"felled tree"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "small maul",
+"material": "iron",
+"difficulty": 11.0,
+"kg": 3.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Small maul",
+"ways": [
+[
+"shaft",
+"small maul head"
+]
+],
+"category": "weapons"
+},
+{
+"name": "small maul head",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 2.0,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "small metal shield",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 1.5,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Small metal shield",
+"ways": [
+[
+"large anvil",
+"iron lump"
+],
+[
+"large anvil",
+"glimmersteel lump"
+],
+[
+"large anvil",
+"steel lump"
+],
+[
+"large anvil",
+"adamantine lump"
+],
+[
+"large anvil",
+"seryll lump"
+]
+],
+"category": "shields"
+},
+{
+"name": "small nails",
+"material": "iron",
+"difficulty": 1,
+"kg": 0.2,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "small padlock",
+"material": "iron",
+"difficulty": 15.0,
+"kg": 0.2,
+"skill": "Locksmithing",
+"skills": [
+"Locksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+]
+],
+"category": "locks"
+},
+{
+"name": "small raft",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 60.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "small resonator",
+"material": "brass",
+"difficulty": 60.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"brass lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "small rowing boat",
+"material": "wooden",
+"difficulty": 17.0,
+"kg": 120.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"keel section",
+"keel section"
+]
+],
+"category": "ships"
+},
+{
+"name": "small sailing boat",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 140.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"keel section",
+"keel section"
+]
+],
+"category": "ships"
+},
+{
+"name": "small shield",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 1.0,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Small wooden shield",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "shields"
+},
+{
+"name": "small sign",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 3.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "signs"
+},
+{
+"name": "small square sail",
+"material": "cotton",
+"difficulty": 50.0,
+"kg": 4.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "sails"
+},
+{
+"name": "small square table",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 10.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "small tackle",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 5.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "small tortoise shield",
+"material": "bone",
+"difficulty": 10.0,
+"kg": 0.7,
+"skill": "Shield smithing",
+"skills": [
+"Shield smithing"
+],
+"tool": "Small wooden shield",
+"ways": [
+[
+"small nails",
+"small tortoise shell"
+]
+],
+"category": "shields"
+},
+{
+"name": "small tripod table",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 12.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "furniture"
+},
+{
+"name": "small wheel",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 5.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "cart parts"
+},
+{
+"name": "small wheel axle",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 11.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"small wheel"
+]
+],
+"category": "cart parts"
+},
+{
+"name": "small wine barrel",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 2.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "smelter",
+"material": "stone",
+"difficulty": 65.0,
+"kg": 1000.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"stone brick"
+]
+],
+"category": "fire"
+},
+{
+"name": "spatula",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 0.1,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"shaft"
+],
+[
+"crude knife",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "spear",
+"material": "steel",
+"difficulty": 40.0,
+"kg": 3.7,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Long spear",
+"ways": [
+[
+"staff",
+"spear tip"
+]
+],
+"category": "weapons"
+},
+{
+"name": "spear tip",
+"material": "iron",
+"difficulty": 5.0,
+"kg": 0.7,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+]
+],
+"category": "blades"
+},
+{
+"name": "spike barrier",
+"material": "",
+"difficulty": 10.0,
+"kg": 30.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Carpentry",
+"ways": [
+[
+"large nails",
+"log"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "spindle",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 0.6,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"log"
+]
+],
+"category": "tools"
+},
+{
+"name": "spinnaker rig",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 66.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"small mast",
+"small square sail"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "spinning wheel",
+"material": "wooden",
+"difficulty": 40.0,
+"kg": 4.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small wheel",
+"shaft"
+]
+],
+"category": "tools"
+},
+{
+"name": "spirit castle",
+"material": "stone",
+"difficulty": 60.0,
+"kg": 240.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "mailboxes"
+},
+{
+"name": "spirit cottage",
+"material": "stone",
+"difficulty": 60.0,
+"kg": 240.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "mailboxes"
+},
+{
+"name": "spirit gate",
+"material": "stone",
+"difficulty": 55.0,
+"kg": 500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "epic"
+},
+{
+"name": "spirit house",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 150.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "mailboxes"
+},
+{
+"name": "spirit mansion",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 150.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "mailboxes"
+},
+{
+"name": "spoon",
+"material": "",
+"difficulty": 10.0,
+"kg": 0.03,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Cooking",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"silver lump"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "spring",
+"material": "steel",
+"difficulty": 30.0,
+"kg": 1.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "square piece of cloth",
+"material": "cotton",
+"difficulty": 5.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"string of cloth"
+]
+],
+"category": "resources"
+},
+{
+"name": "square piece of wool cloth",
+"material": "wool",
+"difficulty": 15.0,
+"kg": 0.6,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"floor loom",
+"yarn"
+]
+],
+"category": "resources"
+},
+{
+"name": "square rig",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 86.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"medium mast",
+"square sail"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "square sail",
+"material": "cotton",
+"difficulty": 65.0,
+"kg": 5.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "sails"
+},
+{
+"name": "square yard rig",
+"material": "wooden",
+"difficulty": 55.0,
+"kg": 106.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"tall mast",
+"square sail"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "squire wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of wool cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "staff (steel)",
+"material": "steel",
+"difficulty": 10.0,
+"kg": 3.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Staff",
+"ways": [
+[
+"large anvil",
+"steel lump"
+]
+],
+"category": "weapons"
+},
+{
+"name": "staff (wooden)",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 2.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "Staff",
+"ways": [
+[
+"carving knife",
+"log"
+]
+],
+"category": "weapons"
+},
+{
+"name": "statue of Tich",
+"material": "marble",
+"difficulty": 30.0,
+"kg": 60.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of boy",
+"material": "stone",
+"difficulty": 10.0,
+"kg": 60.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+],
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of demon",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 100.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of dog",
+"material": "stone",
+"difficulty": 5.0,
+"kg": 70.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of girl",
+"material": "stone",
+"difficulty": 10.0,
+"kg": 60.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+],
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of horse",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 70.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+],
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of nymph",
+"material": "stone",
+"difficulty": 15.0,
+"kg": 70.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+],
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statue of troll",
+"material": "stone",
+"difficulty": 5.0,
+"kg": 150.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+],
+[
+"stone chisel",
+"shards"
+]
+],
+"category": "statues"
+},
+{
+"name": "statuette",
+"material": "",
+"difficulty": 20.0,
+"kg": 1.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+]
+],
+"category": "statuettes"
+},
+{
+"name": "statuette of Fo",
+"material": "",
+"difficulty": 40.0,
+"kg": 1.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+]
+],
+"category": "statuettes"
+},
+{
+"name": "statuette of Libila",
+"material": "",
+"difficulty": 40.0,
+"kg": 1.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+]
+],
+"category": "statuettes"
+},
+{
+"name": "statuette of Magranon",
+"material": "",
+"difficulty": 40.0,
+"kg": 1.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+]
+],
+"category": "statuettes"
+},
+{
+"name": "statuette of Vynora",
+"material": "",
+"difficulty": 40.0,
+"kg": 1.0,
+"skill": "Jewelry smithing",
+"skills": [
+"Jewelry smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"electrum lump"
+]
+],
+"category": "statuettes"
+},
+{
+"name": "steel and flint",
+"material": "steel",
+"difficulty": 10.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"flint",
+"steel lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "steel lump",
+"material": "steel",
+"difficulty": 4.0,
+"kg": 0.4,
+"skill": "Metallurgy",
+"skills": [
+"Metallurgy"
+],
+"tool": "",
+"ways": [
+[
+"charcoal",
+"iron lump"
+]
+],
+"category": "resources"
+},
+{
+"name": "steel sheet",
+"material": "steel",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"steel lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "stern",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 120.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"tenon",
+"hull plank"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "stick trap",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 50.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "traps"
+},
+{
+"name": "still",
+"material": "copper",
+"difficulty": 45.0,
+"kg": 50.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"copper sheet",
+"copper sheet"
+]
+],
+"category": "tools"
+},
+{
+"name": "stirrups",
+"material": "leather",
+"difficulty": 22.0,
+"kg": 1.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "animal equipment part"
+},
+{
+"name": "stone brick",
+"material": "stone",
+"difficulty": 1,
+"kg": 15.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "stone chisel",
+"material": "iron",
+"difficulty": 7.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "Stone chisel",
+"ways": [
+[
+"handle",
+"chisel blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "stone keystone",
+"material": "stone",
+"difficulty": 20.0,
+"kg": 80.0,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "construction material"
+},
+{
+"name": "stool",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 4.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "strange device",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 150.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "War machines",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "string of cloth",
+"material": "cotton",
+"difficulty": 1,
+"kg": 0.2,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"spindle",
+"cotton"
+],
+[
+"spindle",
+"rags"
+]
+],
+"category": "resources"
+},
+{
+"name": "strip of leather",
+"material": "leather",
+"difficulty": 1,
+"kg": 0.03,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"scissors",
+"leather"
+]
+],
+"category": "resources"
+},
+{
+"name": "studded leather boot",
+"material": "leather",
+"difficulty": 20.0,
+"kg": 0.5,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather boot"
+]
+],
+"category": "armour"
+},
+{
+"name": "studded leather cap",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 0.4,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather cap"
+]
+],
+"category": "armour"
+},
+{
+"name": "studded leather glove",
+"material": "leather",
+"difficulty": 20.0,
+"kg": 0.3,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather glove"
+]
+],
+"category": "armour"
+},
+{
+"name": "studded leather jacket",
+"material": "leather",
+"difficulty": 45.0,
+"kg": 0.9,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather jacket"
+]
+],
+"category": "armour"
+},
+{
+"name": "studded leather pants",
+"material": "leather",
+"difficulty": 20.0,
+"kg": 1.2,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather pants"
+]
+],
+"category": "armour"
+},
+{
+"name": "studded leather sleeve",
+"material": "leather",
+"difficulty": 15.0,
+"kg": 0.4,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"rivets",
+"leather sleeve"
+]
+],
+"category": "armour"
+},
+{
+"name": "support beam",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 60.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"log"
+]
+],
+"category": "mine doors"
+},
+{
+"name": "sword display",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 16.5,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"tapestry stand",
+"longsword"
+]
+],
+"category": "decoration"
+},
+{
+"name": "tackle box",
+"material": "tin",
+"difficulty": 10.0,
+"kg": 1.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"tin lump"
+]
+],
+"category": "tools"
+},
+{
+"name": "tall kingdom banner",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 5.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of cloth",
+"shaft"
+]
+],
+"category": "flags"
+},
+{
+"name": "tall mast",
+"material": "wooden",
+"difficulty": 45.0,
+"kg": 120.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"hatchet",
+"felled tree"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "tall square rig",
+"material": "wooden",
+"difficulty": 65.0,
+"kg": 166.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"tall mast",
+"square sail"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "tannin",
+"material": "water",
+"difficulty": 40.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"acorn"
+]
+],
+"category": "alchemy"
+},
+{
+"name": "tapestry of Ehizellbob",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "tapestry of Evening",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "tapestry of Faeldray",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "tapestry of Mclavin",
+"material": "wool",
+"difficulty": 30.0,
+"kg": 12.0,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"square piece of wool cloth",
+"tapestry stand"
+]
+],
+"category": "decoration"
+},
+{
+"name": "tapestry stand",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"shaft"
+]
+],
+"category": "resources"
+},
+{
+"name": "temple",
+"material": "stone",
+"difficulty": 35.0,
+"kg": 1500.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"slab",
+"clay"
+]
+],
+"category": "epic"
+},
+{
+"name": "tenon",
+"material": "wooden",
+"difficulty": 3.0,
+"kg": 1.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "thatch",
+"material": "vegetarian",
+"difficulty": 5.0,
+"kg": 0.05,
+"skill": "Thatching",
+"skills": [
+"Thatching"
+],
+"tool": "",
+"ways": [
+[
+"leggat",
+"reed plants"
+],
+[
+"leggat",
+"mixed grass"
+]
+],
+"category": "construction material"
+},
+{
+"name": "thick rope",
+"material": "wemp",
+"difficulty": 20.0,
+"kg": 5.5,
+"skill": "Ropemaking",
+"skills": [
+"Ropemaking"
+],
+"tool": "",
+"ways": [
+[
+"rope tool",
+"wemp fibre"
+]
+],
+"category": "ropes"
+},
+{
+"name": "tin sheet",
+"material": "tin",
+"difficulty": 30.0,
+"kg": 6.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"tin lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "tiny clapper",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.1,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "toolbelt",
+"material": "leather",
+"difficulty": 35.0,
+"kg": 1.0,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"hooks",
+"leather belt"
+]
+],
+"category": "clothes"
+},
+{
+"name": "torch",
+"material": "wooden",
+"difficulty": 1,
+"kg": 1.0,
+"skill": "Firemaking",
+"skills": [
+"Firemaking"
+],
+"tool": "",
+"ways": [
+[
+"tar",
+"shaft"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "torch lamp",
+"material": "iron",
+"difficulty": 35.0,
+"kg": 5.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"log",
+"metal torch"
+]
+],
+"category": "lights and lamps"
+},
+{
+"name": "trash heap",
+"material": "wooden",
+"difficulty": 1,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"ribbon",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "trebuchet",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 1200.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "Trebuchets",
+"ways": [
+[
+"log",
+"log"
+]
+],
+"category": "warmachines"
+},
+{
+"name": "triangular rig",
+"material": "wooden",
+"difficulty": 25.0,
+"kg": 65.0,
+"skill": "Ship building",
+"skills": [
+"Ship building"
+],
+"tool": "",
+"ways": [
+[
+"small mast",
+"triangular sail"
+]
+],
+"category": "shipbuilding"
+},
+{
+"name": "triangular sail",
+"material": "cotton",
+"difficulty": 55.0,
+"kg": 4.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "sails"
+},
+{
+"name": "trowel",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.45,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"handle",
+"trowel blade"
+]
+],
+"category": "tools"
+},
+{
+"name": "trowel blade",
+"material": "iron",
+"difficulty": 7.0,
+"kg": 0.35,
+"skill": "Blades smithing",
+"skills": [
+"Blades smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "two handed sword",
+"material": "iron",
+"difficulty": 40.0,
+"kg": 4.0,
+"skill": "Weapon smithing",
+"skills": [
+"Weapon smithing"
+],
+"tool": "Two handed sword",
+"ways": [
+[
+"handle",
+"huge sword blade"
+]
+],
+"category": "weapons"
+},
+{
+"name": "village message board",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 5.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "signs"
+},
+{
+"name": "village recruitment board",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 5.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"shaft",
+"plank"
+]
+],
+"category": "signs"
+},
+{
+"name": "wagon",
+"material": "wooden",
+"difficulty": 70.0,
+"kg": 240.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"plank",
+"small wheel axle"
+]
+],
+"category": "carts"
+},
+{
+"name": "wagoner container",
+"material": "wooden",
+"difficulty": 30.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "war arrow",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 0.14,
+"skill": "Fletching",
+"skills": [
+"Fletching"
+],
+"tool": "",
+"ways": [
+[
+"war arrow head",
+"arrow shaft"
+]
+],
+"category": "fletching"
+},
+{
+"name": "war arrow head",
+"material": "iron",
+"difficulty": 20.0,
+"kg": 0.04,
+"skill": "Weapon heads smithing",
+"skills": [
+"Weapon heads smithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"glimmersteel lump"
+],
+[
+"small anvil",
+"adamantine lump"
+],
+[
+"small anvil",
+"seryll lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"bronze lump"
+]
+],
+"category": "weapon heads"
+},
+{
+"name": "wardrobe",
+"material": "wooden",
+"difficulty": 60.0,
+"kg": 100.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"plank"
+]
+],
+"category": "furniture"
+},
+{
+"name": "washing bowl",
+"material": "brass",
+"difficulty": 40.0,
+"kg": 7.0,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"brass lump"
+]
+],
+"category": "furniture"
+},
+{
+"name": "water skin",
+"material": "leather",
+"difficulty": 20.0,
+"kg": 0.25,
+"skill": "Leatherworking",
+"skills": [
+"Leatherworking"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"leather"
+]
+],
+"category": "bags"
+},
+{
+"name": "wax sealing kit",
+"material": "paper",
+"difficulty": 1,
+"kg": 1.0,
+"skill": "Papyrusmaking",
+"skills": [
+"Papyrusmaking"
+],
+"tool": "",
+"ways": [
+[
+"square piece of cloth",
+"beeswax"
+]
+],
+"category": "cooking utensils"
+},
+{
+"name": "waystone",
+"material": "stone",
+"difficulty": 45.0,
+"kg": 6.6,
+"skill": "Paving",
+"skills": [
+"Paving"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "highway"
+},
+{
+"name": "weapons rack",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 20.0,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"small nails",
+"plank"
+]
+],
+"category": "storage"
+},
+{
+"name": "well",
+"material": "stone",
+"difficulty": 30.0,
+"kg": 120.0,
+"skill": "Masonry",
+"skills": [
+"Masonry"
+],
+"tool": "",
+"ways": [
+[
+"stone brick",
+"clay"
+]
+],
+"category": "fountains and wells"
+},
+{
+"name": "whetstone",
+"material": "stone",
+"difficulty": 5.0,
+"kg": 0.3,
+"skill": "Stone cutting",
+"skills": [
+"Stone cutting"
+],
+"tool": "",
+"ways": [
+[
+"stone chisel",
+"rock shards"
+]
+],
+"category": "tools"
+},
+{
+"name": "white cloth hood",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "white cloth jacket",
+"material": "cotton",
+"difficulty": 30.0,
+"kg": 0.5,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "white cloth sleeve",
+"material": "cotton",
+"difficulty": 10.0,
+"kg": 0.2,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"needle",
+"square piece of cloth"
+]
+],
+"category": "clothes"
+},
+{
+"name": "white dye",
+"material": "water",
+"difficulty": 20.0,
+"kg": 1.0,
+"skill": "Natural substances",
+"skills": [
+"Natural substances"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"zinc lump"
+]
+],
+"category": "dyes"
+},
+{
+"name": "wine barrel rack",
+"material": "wooden",
+"difficulty": 50.0,
+"kg": 6.5,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"large nails",
+"wooden beam"
+]
+],
+"category": "container"
+},
+{
+"name": "wires",
+"material": "iron",
+"difficulty": 10.0,
+"kg": 0.4,
+"skill": "Blacksmithing",
+"skills": [
+"Blacksmithing"
+],
+"tool": "",
+"ways": [
+[
+"small anvil",
+"iron lump"
+],
+[
+"small anvil",
+"steel lump"
+],
+[
+"small anvil",
+"copper lump"
+],
+[
+"small anvil",
+"silver lump"
+],
+[
+"small anvil",
+"gold lump"
+],
+[
+"small anvil",
+"bronze lump"
+]
+],
+"category": "construction material"
+},
+{
+"name": "wood pulp",
+"material": "wooden",
+"difficulty": 5.0,
+"kg": 3.0,
+"skill": "Papyrusmaking",
+"skills": [
+"Papyrusmaking"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"wood scrap"
+]
+],
+"category": "writing"
+},
+{
+"name": "wood reel",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 0.15,
+"skill": "Fine carpentry",
+"skills": [
+"Fine carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"shaft"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "wood shingle",
+"material": "wooden",
+"difficulty": 10.0,
+"kg": 0.25,
+"skill": "Woodcutting",
+"skills": [
+"Woodcutting"
+],
+"tool": "",
+"ways": [
+[
+"saw",
+"plank"
+]
+],
+"category": "construction material"
+},
+{
+"name": "wooden beam",
+"material": "wooden",
+"difficulty": 35.0,
+"kg": 15.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"hatchet",
+"log"
+]
+],
+"category": "construction material"
+},
+{
+"name": "wooden fishing hook",
+"material": "wooden",
+"difficulty": 4.0,
+"kg": 0.005,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"carving knife",
+"log"
+],
+[
+"crude knife",
+"log"
+]
+],
+"category": "tool parts"
+},
+{
+"name": "yarn",
+"material": "wool",
+"difficulty": 1,
+"kg": 0.2,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"spinning wheel",
+"wool"
+]
+],
+"category": "resources"
+},
+{
+"name": "yellow peasant wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"peasant wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "yellow squire wool cap",
+"material": "wool",
+"difficulty": 10.0,
+"kg": 0.3,
+"skill": "Cloth tailoring",
+"skills": [
+"Cloth tailoring"
+],
+"tool": "",
+"ways": [
+[
+"water",
+"squire wool cap"
+]
+],
+"category": "clothes"
+},
+{
+"name": "yoke",
+"material": "wooden",
+"difficulty": 20.0,
+"kg": 20.0,
+"skill": "Carpentry",
+"skills": [
+"Carpentry"
+],
+"tool": "",
+"ways": [
+[
+"saw",
+"log"
+]
+],
+"category": "cart parts"
+},
+{
+"name": "yoyo",
+"material": "wooden",
+"difficulty": 15.0,
+"kg": 0.1,
+"skill": "Toy making",
+"skills": [
+"Toy making"
+],
+"tool": "",
+"ways": [
+[
+"string of cloth",
+"shaft"
+]
+],
+"category": "toys"
+}
+]

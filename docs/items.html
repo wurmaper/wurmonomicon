@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Item table - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=7e8e3f95">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html">Repairing</a>
+<h3>Lists</h3>
+<a href="items.html" aria-current="page">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Item table</h1>
+<p class="lead">Difficulty, weight and creation skill of craftable items.</p>
+<p><span class="tag code">WU code</span> Everything in this table comes from Wurm Unlimited. Items added to Wurm Online later are missing, and some values may have changed.</p>
+<p>The creation difficulty is also the difficulty for repairing the item. The skill that creates an item is also the one that improves it.</p>
+<div class="filters">
+<label>Name or ingredient <input id="q" type="search" autocomplete="off"></label>
+<label>Creation skill <select id="skill"><option value="">All skills</option></select></label>
+<label>Difficulty from <input id="dmin" inputmode="decimal" size="4"></label>
+<label>to <input id="dmax" inputmode="decimal" size="4"></label>
+</div>
+<p id="count" role="status"></p>
+<div class="scroll"><table id="items"><thead><tr>
+<th><button data-k="name">Item</button></th><th><button data-k="difficulty">Difficulty</button></th><th><button data-k="kg">Weight (kg)</button></th><th><button data-k="skill">Creation skill</button></th><th>Start with</th>
+</tr></thead><tbody></tbody></table></div>
+
+<h2 id="what-the-table-leaves-out">What the table leaves out</h2>
+<ul><li>Food and drink made with recipes.</li><li>Items that the code creates for many metals at once are listed once. "Iron lump" often stands for other metals too.</li><li>Runes, except the ones listed in the code one by one.</li></ul>
+<p class="cats">Categories: <a href="category-items.html">Items</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=7e8e3f95"></script>
+<script src="app.js?v=7e8e3f95"></script>
+</body>
+</html>
