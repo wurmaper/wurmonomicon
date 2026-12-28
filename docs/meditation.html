@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meditation - Wurmonomicon</title>
-<link rel="stylesheet" href="style.css?v=6faed22a">
+<link rel="stylesheet" href="style.css?v=f268e7e2">
 </head>
 <body>
 <header>
@@ -23,6 +23,7 @@
 <a href="beehives.html">Beehives and farming</a>
 <a href="flowers.html">Flowers</a>
 <a href="meditation.html" aria-current="page">Meditation</a>
+<a href="special-tiles.html">Special tiles</a>
 <a href="meditation-questions.html">Meditation questions</a>
 <a href="meditation-messages.html">Meditation messages</a>
 <h3>Lists</h3>
@@ -45,9 +46,9 @@
 <p><span class="tag code">WU code</span></p>
 <ul><li>A session takes 110 to 130 seconds. After 5 seconds you may fail to relax, which ends it.</li><li>To gain skill, move at least 10 tiles north, south, east or west from your last session.</li><li>From skill 20 on, sessions less than 30 minutes apart give no skill.</li><li>From skill 20 on, a counter also limits you to 5 sessions. It drops by one when more than 3 hours have passed since the last one that counted.</li><li>A rare rug gives 10% more skill per rarity level.<sup><a href="#ref-1">[1]</a></sup></li></ul>
 <h2 id="where-the-paths-are">Where the paths are</h2>
-<p><span class="tag code">WU code</span> The game looks at the 5 × 5 tiles around you, and at four points 20 tiles away. On the surface you must stand on an almost flat tile, with a slope of 10 at most.</p>
-<div class="scroll"><table><thead><tr><th>Path</th><th>Place</th></tr></thead><tbody><tr><td>Insanity</td><td>Underground, with no ore vein and no cave exit in the 5 × 5 area</td></tr><tr><td>Power</td><td>High in the mountains, on rock or cliff or beside a steep drop, with nothing much higher around</td></tr><tr><td>Love</td><td>No water in the 5 × 5 area but water 20 tiles away, grass, and at least 5 tiles with <a href="flowers.html">flowers</a></td></tr><tr><td>Knowledge</td><td>Water both in the 5 × 5 area and 20 tiles away, plus mostly sand or a steep height difference</td></tr><tr><td>Hate</td><td>Mostly mycelium, no water in the 5 × 5 area, and either marsh, tundra, clay or tar in it, or at least 4 thorn bushes</td></tr></tbody></table></div>
-<p>Too much moss, clay or tundra spoils every surface path.</p>
+<p>Main article: <a href="special-tiles.html">Special tiles</a></p>
+<p><span class="tag code">WU code</span> The game decides from the terrain around you, so the same tile can change its path when the terrain changes.</p>
+<div class="scroll"><table><thead><tr><th>Path</th><th>Place</th></tr></thead><tbody><tr><td>Insanity</td><td>Underground, away from ore veins and cave exits</td></tr><tr><td>Power</td><td>Very high in the mountains, on rock or beside a steep drop</td></tr><tr><td>Love</td><td>Grass with flowers, close to water but not beside it</td></tr><tr><td>Knowledge</td><td>Beside water, on sand or by a steep height difference</td></tr><tr><td>Hate</td><td>Mycelium with some marsh, tundra, clay, tar or thorn bushes</td></tr></tbody></table></div>
 <h2 id="getting-the-next-question">Getting the next question</h2>
 <p><span class="tag code">WU code</span> At path level <i>L</i> you need three things:</p>
 <ul><li><b>Time:</b> <code>L × L / 2</code> days since your last answer, and never more than 18 days. Level 1 takes 1 day. The wait is halved if your skill is above <code>15 × L</code>.</li><li><b>Skill:</b> more than <code>10 × L - 30</code>. Above skill 90 this no longer matters.</li><li><b>A successful roll</b> against difficulty <code>10 × L + 1</code>. If it fails, no question appears and you can try again.</li></ul>
@@ -59,14 +60,14 @@
 <h2 id="still-to-check">Still to check</h2>
 <ul><li><span class="tag open">Unverified</span> Wurm Online has changed some path abilities over the years. Which rows above are out of date?</li></ul>
 <h2 id="see-also">See also</h2>
-<ul><li><a href="meditation-questions.html">Meditation questions</a></li><li><a href="meditation-messages.html">Meditation messages</a></li><li><a href="skillgain.html">Skillgain</a></li></ul>
+<ul><li><a href="special-tiles.html">Special tiles</a></li><li><a href="meditation-questions.html">Meditation questions</a></li><li><a href="meditation-messages.html">Meditation messages</a></li><li><a href="skillgain.html">Skillgain</a></li></ul>
 <h2 id="references">References</h2>
 <ol class="refs"><li id="ref-1">Wurm Unlimited server code, class Cults.</li><li id="ref-2">Wurm Unlimited server code, class Cultist.</li></ol>
 <p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a></p>
 </main>
 </div>
 <footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
-<script src="data.js?v=6faed22a"></script>
-<script src="app.js?v=6faed22a"></script>
+<script src="data.js?v=f268e7e2"></script>
+<script src="app.js?v=f268e7e2"></script>
 </body>
 </html>

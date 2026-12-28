@@ -20,17 +20,17 @@
 
 ## Where the paths are
 
-[code] The game looks at the 5 × 5 tiles around you, and at four points 20 tiles away. On the surface you must stand on an almost flat tile, with a slope of 10 at most.
+Main article: [[Special tiles]]
+
+[code] The game decides from the terrain around you, so the same tile can change its path when the terrain changes.
 
 | Path | Place |
 |---|---|
-| Insanity | Underground, with no ore vein and no cave exit in the 5 × 5 area |
-| Power | High in the mountains, on rock or cliff or beside a steep drop, with nothing much higher around |
-| Love | No water in the 5 × 5 area but water 20 tiles away, grass, and at least 5 tiles with [[flowers]] |
-| Knowledge | Water both in the 5 × 5 area and 20 tiles away, plus mostly sand or a steep height difference |
-| Hate | Mostly mycelium, no water in the 5 × 5 area, and either marsh, tundra, clay or tar in it, or at least 4 thorn bushes |
-
-Too much moss, clay or tundra spoils every surface path.
+| Insanity | Underground, away from ore veins and cave exits |
+| Power | Very high in the mountains, on rock or beside a steep drop |
+| Love | Grass with flowers, close to water but not beside it |
+| Knowledge | Beside water, on sand or by a steep height difference |
+| Hate | Mycelium with some marsh, tundra, clay, tar or thorn bushes |
 
 ## Getting the next question
 
@@ -62,6 +62,7 @@ Answering wrong restarts the wait. Closing the question does not.{ref:Wurm Unlim
 
 ## See also
 
+- [[Special tiles]]
 - [[Meditation questions]]
 - [[Meditation messages]]
 - [[Skillgain]]

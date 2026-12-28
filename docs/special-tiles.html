@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Special tiles - Wurmonomicon</title>
+<link rel="stylesheet" href="style.css?v=f268e7e2">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Wurmonomicon</a>
+<div class="search"><input id="search" type="search" placeholder="Search" aria-label="Search articles and items" autocomplete="off"><div id="results" hidden></div></div>
+</header>
+<div class="page">
+<nav class="side" aria-label="Main">
+<h3>Navigation</h3>
+<a href="index.html">Main page</a>
+<a href="all-pages.html">All pages</a>
+<a href="#" id="random">Random item</a>
+<h3>Mechanics</h3>
+<a href="skillgain.html">Skillgain</a>
+<a href="repairing.html">Repairing</a>
+<a href="beehives.html">Beehives and farming</a>
+<a href="flowers.html">Flowers</a>
+<a href="meditation.html">Meditation</a>
+<a href="special-tiles.html" aria-current="page">Special tiles</a>
+<a href="meditation-questions.html">Meditation questions</a>
+<a href="meditation-messages.html">Meditation messages</a>
+<h3>Lists</h3>
+<a href="items.html">Item table</a>
+<a href="category-items.html">Items by category</a>
+<a href="category-skills.html">Skills</a>
+<h3>Calculators</h3>
+<a href="https://wurmaper.github.io/wurm-grinder/">Grinder</a>
+<a href="https://wurmaper.github.io/wurm-vehicle-max-speed-calculator/">Vehicle speed</a>
+<h3>Help out</h3>
+<a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a>
+</nav>
+<main>
+<h1>Special tiles</h1>
+<p class="lead">Where to meditate to get the question for your path, and how to change a tile from one path to another.</p>
+<details class="toc" open><summary>Contents</summary><ol><li><a href="#in-short">In short</a></li><li><a href="#conditions-for-each-path">Conditions for each path</a></li><li><a href="#changing-a-tile">Changing a tile</a></li><li><a href="#building-a-love-tile">Building a Love tile</a></li><li><a href="#how-to-tell-that-it-works">How to tell that it works</a></li><li><a href="#still-to-check">Still to check</a></li><li><a href="#references">References</a></li></ol></details>
+<h2 id="in-short">In short</h2>
+<ul><li><span class="tag code">WU code</span> No tile belongs to a path for good. The game looks at the <b>terrain as it is now</b>, every time you meditate.<sup><a href="#ref-1">[1]</a></sup></li><li><span class="tag code">WU code</span> So you can make a special tile yourself, by changing the ground, the height or the flowers around it.</li><li><span class="tag code">WU code</span> What counts is the area of 5 × 5 tiles with you in the middle, not only your own tile.</li></ul>
+<h2 id="conditions-for-each-path">Conditions for each path</h2>
+<p><span class="tag code">WU code</span> "Near" means the 5 × 5 area. "Far" means four single points, exactly 20 tiles north, south, east and west of you. Water counts when it is more than 5 dirt deep.</p>
+<div class="scroll"><table><thead><tr><th>Path</th><th>Near</th><th>Far</th><th>Height</th></tr></thead><tbody><tr><td><b>Knowledge</b></td><td>Water, and either sand as the most common tile or a big height difference</td><td>Water at one of the points</td><td>Up to 2000 dirt above the sea</td></tr><tr><td><b>Love</b></td><td>No water, grass, at least 5 tiles with <a href="flowers.html">flowers</a></td><td>Water at one of the points</td><td>Up to 2000</td></tr><tr><td><b>Hate</b></td><td>No water, mycelium as the most common tile, and either one marsh, tundra, clay or tar tile or at least 4 thorn bushes</td><td>Anything</td><td>Up to 2000</td></tr><tr><td><b>Power</b></td><td>Rock or cliff as the most common tile, or a big drop. Nothing much higher around</td><td>Nothing more than 400 dirt higher</td><td>Above 2000</td></tr><tr><td><b>Insanity</b></td><td>Underground, no ore vein and no cave exit</td><td>Anything</td><td>Any</td></tr></tbody></table></div>
+<ul><li><b>A big height difference</b> is more than 100 dirt near you, or more than 400 dirt at a far point.</li><li><b>On the surface your own tile must be almost flat.</b> Its corners may differ by 10 dirt at most.</li><li><b>Moss, clay or tundra</b> must not be the most common tile near you. That blocks every surface path.</li><li>If a place fits both Hate and Love, it counts as Hate.</li></ul>
+<h2 id="changing-a-tile">Changing a tile</h2>
+<p><span class="tag code">WU code</span></p>
+<div class="scroll"><table><thead><tr><th>From</th><th>To</th><th>What to do</th></tr></thead><tbody><tr><td>Knowledge</td><td>Love</td><td>Sand to flower grass is <b>not enough</b>. The water also has to go: no tile near you may be under water, but one far point must be. Raise the shore, or move 3 tiles inland.</td></tr><tr><td>Love</td><td>Knowledge</td><td>Bring water within 2 tiles and make sand the most common tile.</td></tr><tr><td>Love</td><td>Nothing</td><td>Leave fewer than 5 flower tiles.</td></tr><tr><td>Any surface path</td><td>Power</td><td>Raise the place above 2000 dirt, with rock or a big drop near it. Above that height only Power is possible.</td></tr></tbody></table></div>
+<h2 id="building-a-love-tile">Building a Love tile</h2>
+<p><span class="tag code">WU code</span> The safest area is plain grass on all 25 tiles, with flowers on 5 of them or more. Trees, bushes, dirt and rock among the grass do no harm.</p>
+<p>A few kinds of tile spoil it, because of a quirk in how the game picks the second most common tile. Even <b>one</b> tile of sand, gravel, stone slabs or reed near you is enough.</p>
+<h2 id="how-to-tell-that-it-works">How to tell that it works</h2>
+<p><span class="tag code">WU code</span></p>
+<ul><li>At the end of the session you see "This is indeed a special place." This is not shown for Insanity.</li><li>If the place belongs to another path, you may read "You gain no inspiration here for your own path."</li><li>The thought you see after 5 seconds can give the path away. See <a href="meditation-messages.html">Meditation messages</a>.</li></ul>
+<p>The question itself also needs time and skill. See <a href="meditation.html">Meditation</a>.</p>
+<h2 id="still-to-check">Still to check</h2>
+<ul><li><span class="tag open">Unverified</span> Does the sand quirk for Love exist on Wurm Online? Test: a working Love tile, with one of the 25 tiles changed to sand.</li><li><span class="tag open">Unverified</span> Has anybody turned a tile from one path to another on Wurm Online?</li></ul>
+<h2 id="references">References</h2>
+<ol class="refs"><li id="ref-1">Wurm Unlimited server code, class Cults.</li></ol>
+<p class="cats">Categories: <a href="category-mechanics.html">Mechanics</a></p>
+</main>
+</div>
+<footer>Unofficial fan project, not affiliated with the makers of Wurm Online. Early draft. <a href="https://github.com/wurmaper/wurmonomicon/issues">Report a mistake</a></footer>
+<script src="data.js?v=f268e7e2"></script>
+<script src="app.js?v=f268e7e2"></script>
+</body>
+</html>

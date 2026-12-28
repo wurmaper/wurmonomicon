@@ -36,7 +36,7 @@
 
 ## What flowers are good for
 
-- [code] The path of Love needs at least 5 flower tiles nearby. See [[Meditation]].
+- [code] The path of Love needs at least 5 flower tiles nearby. See [[Special tiles]].
 - [code] Grass with flowers gives bees more nectar. See [[Beehives and farming]].
 
 ## Still to check

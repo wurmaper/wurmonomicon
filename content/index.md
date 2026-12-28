@@ -20,7 +20,7 @@ A label covers the paragraph, list item or table row it stands in. If it stands 
 ## Browse
 
 - **Mechanics:** [[Skillgain]], [[Repairing]], [[Beehives and farming]], [[Flowers]]
-- **Meditation:** [[Meditation|how it works]], [[Meditation questions|questions and answers]], [[Meditation messages|messages]]
+- **Meditation:** [[Meditation|how it works]], [[Special tiles|special tiles]], [[Meditation questions|questions and answers]], [[Meditation messages|messages]]
 - **Items:** [[Item table]] with {ITEMS} craftable items, or [[Category: Items|items by category]]
 - **Skills:** [[Category: Skills|{SKILLS} skills]] with the items they make or use
 - **Everything:** [[All pages]]
