@@ -1,0 +1,1263 @@
+[
+ {
+  "name": "Acid Protection",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 30,
+  "faith": 32,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Animal Demise",
+  "gods": [
+   "Magranon",
+   "Libila",
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 50,
+  "faith": 43,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Aura of Shared Pain",
+  "gods": [
+   "Libila",
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 35,
+  "difficulty": 60,
+  "faith": 25,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Bearpaws",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 20,
+  "difficulty": 29,
+  "faith": 35,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Blaze",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 50,
+  "faith": 46,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Bless",
+  "gods": [
+   "All"
+  ],
+  "time": 10,
+  "favor": 10,
+  "difficulty": 10,
+  "faith": 8,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Blessings of the Dark",
+  "gods": [
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 70,
+  "difficulty": 60,
+  "faith": 51,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Bloodthirst",
+  "gods": [
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 50,
+  "difficulty": 60,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Break Altar",
+  "gods": [
+   "All"
+  ],
+  "time": 30,
+  "favor": 20,
+  "difficulty": 50,
+  "faith": 40,
+  "cooldown": 300,
+  "offensive": false
+ },
+ {
+  "name": "Charm Animal",
+  "gods": [
+   "Fo"
+  ],
+  "time": 20,
+  "favor": 40,
+  "difficulty": 35,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": true
+ },
+ {
+  "name": "Circle of Cunning",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 50,
+  "difficulty": 60,
+  "faith": 51,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Cleanse",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 26,
+  "difficulty": 30,
+  "faith": 33,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Corrosion",
+  "gods": [
+   "Libila"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 50,
+  "faith": 44,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Corrupt",
+  "gods": [
+   "Libila"
+  ],
+  "time": 30,
+  "favor": 26,
+  "difficulty": 30,
+  "faith": 33,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Courier",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 20,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Cure Light",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 10,
+  "difficulty": 5,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Cure Medium",
+  "gods": [
+   "Fo"
+  ],
+  "time": 12,
+  "favor": 13,
+  "difficulty": 10,
+  "faith": 32,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Cure Serious",
+  "gods": [
+   "Fo"
+  ],
+  "time": 15,
+  "favor": 17,
+  "difficulty": 15,
+  "faith": 35,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Dark Messenger",
+  "gods": [
+   "Libila"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 40,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Dirt",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 20,
+  "difficulty": 50,
+  "faith": 40,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Disintegrate",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 60,
+  "favor": 80,
+  "difficulty": 70,
+  "faith": 70,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Dispel",
+  "gods": [
+   "All"
+  ],
+  "time": 5,
+  "favor": 10,
+  "difficulty": 20,
+  "faith": 10,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Dominate",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 20,
+  "favor": 40,
+  "difficulty": 35,
+  "faith": 39,
+  "cooldown": 0,
+  "offensive": true
+ },
+ {
+  "name": "Drain Health",
+  "gods": [
+   "Libila"
+  ],
+  "time": 3,
+  "favor": 15,
+  "difficulty": 20,
+  "faith": 19,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Drain Stamina",
+  "gods": [
+   "Libila"
+  ],
+  "time": 9,
+  "favor": 20,
+  "difficulty": 20,
+  "faith": 10,
+  "cooldown": 0,
+  "offensive": true
+ },
+ {
+  "name": "Essence Drain",
+  "gods": [
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 100,
+  "difficulty": 60,
+  "faith": 61,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Excel",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 20,
+  "difficulty": 30,
+  "faith": 35,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Fire Pillar",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 10,
+  "favor": 30,
+  "difficulty": 10,
+  "faith": 37,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Fire Protection",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 30,
+  "faith": 28,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Fireheart",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 7,
+  "favor": 20,
+  "difficulty": 20,
+  "faith": 35,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Flaming Aura",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 20,
+  "favor": 45,
+  "difficulty": 60,
+  "faith": 39,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Focused Will",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 10,
+  "favor": 10,
+  "difficulty": 5,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Forest Giant Strength",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 50,
+  "difficulty": 49,
+  "faith": 55,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Frantic Charge",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 5,
+  "favor": 20,
+  "difficulty": 30,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Frost Protection",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 30,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Frostbrand",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 45,
+  "difficulty": 60,
+  "faith": 40,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Fungus Trap",
+  "gods": [
+   "Libila"
+  ],
+  "time": 10,
+  "favor": 23,
+  "difficulty": 20,
+  "faith": 33,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Genesis",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 30,
+  "difficulty": 40,
+  "faith": 70,
+  "cooldown": 30,
+  "offensive": false
+ },
+ {
+  "name": "Glacial",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 50,
+  "faith": 47,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Goat Shape",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 10,
+  "favor": 20,
+  "difficulty": 20,
+  "faith": 25,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Heal",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 30,
+  "faith": 40,
+  "cooldown": 10,
+  "offensive": false
+ },
+ {
+  "name": "Hell Strength",
+  "gods": [
+   "Libila"
+  ],
+  "time": 10,
+  "favor": 60,
+  "difficulty": 40,
+  "faith": 45,
+  "cooldown": 30,
+  "offensive": false
+ },
+ {
+  "name": "Holy Crop",
+  "gods": [
+   "Fo"
+  ],
+  "time": 100,
+  "favor": 300,
+  "difficulty": 60,
+  "faith": 50,
+  "cooldown": 7200,
+  "offensive": false
+ },
+ {
+  "name": "Human Demise",
+  "gods": [
+   "Libila",
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 60,
+  "difficulty": 80,
+  "faith": 61,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Humid Drizzle",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 20,
+  "faith": 21,
+  "cooldown": 30,
+  "offensive": false
+ },
+ {
+  "name": "Hypothermia",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 15,
+  "favor": 50,
+  "difficulty": 30,
+  "faith": 70,
+  "cooldown": 60,
+  "offensive": true
+ },
+ {
+  "name": "Ice Pillar",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 10,
+  "favor": 30,
+  "difficulty": 10,
+  "faith": 35,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Inferno",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 20,
+  "favor": 40,
+  "difficulty": 50,
+  "faith": 65,
+  "cooldown": 60,
+  "offensive": true
+ },
+ {
+  "name": "Land of the Dead",
+  "gods": [
+   "Libila"
+  ],
+  "time": 60,
+  "favor": 300,
+  "difficulty": 70,
+  "faith": 70,
+  "cooldown": 259200,
+  "offensive": false
+ },
+ {
+  "name": "Legendary Demise",
+  "gods": [
+   "Magranon",
+   "Libila",
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 50,
+  "difficulty": 50,
+  "faith": 51,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Life Transfer",
+  "gods": [
+   "Fo"
+  ],
+  "time": 20,
+  "favor": 100,
+  "difficulty": 60,
+  "faith": 61,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Light Token",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 10,
+  "favor": 5,
+  "difficulty": 10,
+  "faith": 20,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Light of Fo",
+  "gods": [
+   "Fo"
+  ],
+  "time": 15,
+  "favor": 60,
+  "difficulty": 40,
+  "faith": 33,
+  "cooldown": 120,
+  "offensive": false
+ },
+ {
+  "name": "Locate Artifact",
+  "gods": [
+   "All"
+  ],
+  "time": 30,
+  "favor": 70,
+  "difficulty": 70,
+  "faith": 80,
+  "cooldown": 1800,
+  "offensive": false
+ },
+ {
+  "name": "Locate Soul",
+  "gods": [
+   "All"
+  ],
+  "time": 10,
+  "favor": 20,
+  "difficulty": 10,
+  "faith": 20,
+  "cooldown": 120,
+  "offensive": false
+ },
+ {
+  "name": "Lurker in the Dark",
+  "gods": [
+   "Magranon",
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 30,
+  "difficulty": 60,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Lurker in the Deep",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 30,
+  "difficulty": 60,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Lurker in the Woods",
+  "gods": [
+   "Fo",
+   "Magranon"
+  ],
+  "time": 20,
+  "favor": 30,
+  "difficulty": 60,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Mass Stamina",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 15,
+  "favor": 50,
+  "difficulty": 20,
+  "faith": 40,
+  "cooldown": 900,
+  "offensive": false
+ },
+ {
+  "name": "Mend",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 29,
+  "difficulty": 20,
+  "faith": 29,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Mind Stealer",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 100,
+  "difficulty": 60,
+  "faith": 50,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Mole Senses",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 30,
+  "favor": 60,
+  "difficulty": 40,
+  "faith": 65,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Monster Demise",
+  "gods": [
+   "Magranon",
+   "Libila",
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 40,
+  "faith": 41,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Morning Fog",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 5,
+  "difficulty": 10,
+  "faith": 7,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Nimbleness",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 60,
+  "difficulty": 60,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Nolocate",
+  "gods": [
+   "All"
+  ],
+  "time": 15,
+  "favor": 60,
+  "difficulty": 10,
+  "faith": 22,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Oakshell",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 20,
+  "difficulty": 19,
+  "faith": 35,
+  "cooldown": 30,
+  "offensive": false
+ },
+ {
+  "name": "Opulence",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 10,
+  "difficulty": 10,
+  "faith": 15,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Pain Rain",
+  "gods": [
+   "Libila"
+  ],
+  "time": 10,
+  "favor": 40,
+  "difficulty": 20,
+  "faith": 40,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Phantasms",
+  "gods": [
+   "Libila"
+  ],
+  "time": 10,
+  "favor": 10,
+  "difficulty": 10,
+  "faith": 20,
+  "cooldown": 0,
+  "offensive": true
+ },
+ {
+  "name": "Poison Protection",
+  "gods": [
+   "Libila"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 30,
+  "faith": 27,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Purge",
+  "gods": [
+   "All"
+  ],
+  "time": 15,
+  "favor": 35,
+  "difficulty": 30,
+  "faith": 45,
+  "cooldown": 300,
+  "offensive": true
+ },
+ {
+  "name": "Rebirth",
+  "gods": [
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 40,
+  "difficulty": 40,
+  "faith": 40,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Refresh",
+  "gods": [
+   "Fo"
+  ],
+  "time": 9,
+  "favor": 15,
+  "difficulty": 20,
+  "faith": 20,
+  "cooldown": 180,
+  "offensive": false
+ },
+ {
+  "name": "Reveal Creatures",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 40,
+  "favor": 30,
+  "difficulty": 25,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Reveal Settlements",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 30,
+  "difficulty": 25,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Rite of Death",
+  "gods": [
+   "Libila"
+  ],
+  "time": 100,
+  "favor": 300,
+  "difficulty": 60,
+  "faith": 50,
+  "cooldown": 43200,
+  "offensive": false
+ },
+ {
+  "name": "Rite of Spring",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 100,
+  "favor": 300,
+  "difficulty": 60,
+  "faith": 50,
+  "cooldown": 43200,
+  "offensive": false
+ },
+ {
+  "name": "Ritual of the Sun",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 100,
+  "favor": 300,
+  "difficulty": 60,
+  "faith": 50,
+  "cooldown": 43200,
+  "offensive": false
+ },
+ {
+  "name": "Rotting Gut",
+  "gods": [
+   "Libila"
+  ],
+  "time": 7,
+  "favor": 10,
+  "difficulty": 10,
+  "faith": 35,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Rotting Touch",
+  "gods": [
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 40,
+  "difficulty": 60,
+  "faith": 33,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Scorn of Libila",
+  "gods": [
+   "Libila"
+  ],
+  "time": 15,
+  "favor": 40,
+  "difficulty": 50,
+  "faith": 40,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Shard of Ice",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 7,
+  "favor": 20,
+  "difficulty": 30,
+  "faith": 35,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Sixth Sense",
+  "gods": [
+   "Fo",
+   "Magranon",
+   "Vynora"
+  ],
+  "time": 10,
+  "favor": 15,
+  "difficulty": 20,
+  "faith": 6,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Smite",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 30,
+  "favor": 50,
+  "difficulty": 70,
+  "faith": 70,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Strongwall",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 180,
+  "favor": 70,
+  "difficulty": 70,
+  "faith": 70,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Sunder",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 30,
+  "favor": 50,
+  "difficulty": 30,
+  "faith": 60,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Tangleweave",
+  "gods": [
+   "All"
+  ],
+  "time": 3,
+  "favor": 15,
+  "difficulty": 30,
+  "faith": 10,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Tentacles",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 10,
+  "favor": 30,
+  "difficulty": 20,
+  "faith": 33,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Tornado",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 15,
+  "favor": 50,
+  "difficulty": 30,
+  "faith": 40,
+  "cooldown": 120,
+  "offensive": true
+ },
+ {
+  "name": "Toxin",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 20,
+  "faith": 45,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Truehit",
+  "gods": [
+   "Libila"
+  ],
+  "time": 10,
+  "favor": 10,
+  "difficulty": 15,
+  "faith": 30,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Venom",
+  "gods": [
+   "Fo"
+  ],
+  "time": 20,
+  "favor": 100,
+  "difficulty": 60,
+  "faith": 62,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Vessel",
+  "gods": [
+   "All"
+  ],
+  "time": 30,
+  "favor": 5,
+  "difficulty": 70,
+  "faith": 31,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Ward",
+  "gods": [
+   "Fo"
+  ],
+  "time": 20,
+  "favor": 20,
+  "difficulty": 20,
+  "faith": 43,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Weakness",
+  "gods": [
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 50,
+  "difficulty": 40,
+  "faith": 40,
+  "cooldown": 30,
+  "offensive": true
+ },
+ {
+  "name": "Web Armour",
+  "gods": [
+   "Magranon",
+   "Libila"
+  ],
+  "time": 20,
+  "favor": 35,
+  "difficulty": 60,
+  "faith": 25,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Wild Growth",
+  "gods": [
+   "Fo"
+  ],
+  "time": 30,
+  "favor": 40,
+  "difficulty": 40,
+  "faith": 41,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Willowspine",
+  "gods": [
+   "Fo"
+  ],
+  "time": 10,
+  "favor": 20,
+  "difficulty": 29,
+  "faith": 35,
+  "cooldown": 30,
+  "offensive": false
+ },
+ {
+  "name": "Wind of Ages",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 20,
+  "favor": 50,
+  "difficulty": 60,
+  "faith": 50,
+  "cooldown": 0,
+  "offensive": false
+ },
+ {
+  "name": "Wisdom of Vynora",
+  "gods": [
+   "Vynora"
+  ],
+  "time": 30,
+  "favor": 30,
+  "difficulty": 50,
+  "faith": 30,
+  "cooldown": 1800,
+  "offensive": false
+ },
+ {
+  "name": "Worm Brains",
+  "gods": [
+   "Libila"
+  ],
+  "time": 15,
+  "favor": 40,
+  "difficulty": 40,
+  "faith": 51,
+  "cooldown": 60,
+  "offensive": true
+ },
+ {
+  "name": "Wrath of Magranon",
+  "gods": [
+   "Magranon"
+  ],
+  "time": 10,
+  "favor": 50,
+  "difficulty": 50,
+  "faith": 50,
+  "cooldown": 300,
+  "offensive": true
+ },
+ {
+  "name": "Zombie Infestation",
+  "gods": [
+   "Libila"
+  ],
+  "time": 30,
+  "favor": 120,
+  "difficulty": 50,
+  "faith": 50,
+  "cooldown": 1800,
+  "offensive": false
+ }
+]

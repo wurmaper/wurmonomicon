@@ -1,12 +1,13 @@
 """Builds the Wurmonomicon site. Usage: py build.py  -> open docs/index.html"""
 import hashlib, html, json, math, os, re, shutil
 
+import channeling
 import runes
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # file name: categories shown at the bottom of the article
 ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'meditation': ['Mechanics'], 'special-tiles': ['Mechanics'],
-            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'bloodthirst': ['Spells', 'Mechanics'], 'sorcery': ['Spells', 'Mechanics'], 'runes': ['Mechanics', 'Runes'], 'items': ['Items']}
+            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'bloodthirst': ['Spells', 'Mechanics'], 'sorcery': ['Spells', 'Mechanics'], 'channeling': ['Spells', 'Skills', 'Mechanics'], 'runes': ['Mechanics', 'Runes'], 'items': ['Items']}
 
 LABELS = {'wo': 'Confirmed on WO', 'code': 'WU code', 'open': 'Unverified'}
 # Percent of rolls that give skill; simulated with the roll formula from the skillgain article.
@@ -297,7 +298,7 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_BONUS}', bt_bonus), *rune_marks(),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_BONUS}', bt_bonus), ('{CHANNEL_TABLE}', channeling.spell_table), ('{CHANNEL_GODS}', channeling.god_table), *rune_marks(),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())

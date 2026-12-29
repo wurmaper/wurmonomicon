@@ -44,8 +44,9 @@ A bad tool lowers your effective skill. At high skill that can bring rolls back 
 
 ## How much one roll gives
 
-- [code] The size of the gain depends on your skill level, not on the result or the difficulty. A roll of 1 gives as much as a roll of 39.{ref:Wurm Unlimited server code, class Skill.}
-- [wo] A longer action gives more skill. Two 3-second actions are not better than one 6-second action.{ref:Reported by a Wurm Online player, December 2026. No test log yet.}
+- [code] The size of the gain depends on your skill level, not on the result. A roll of 1 gives as much as a roll of 39.{ref:Wurm Unlimited server code, class Skill.}
+- [wo] The difficulty does not change the size either, only the chance.{ref:Player measurements on Wurm Online, November 2026, spells of difficulty 10 to 70.}
+- [wo] The gain **grows evenly with time**: a 30-second action gives three times as much as a 10-second one. See the [measurements](channeling.html#skill-per-second).{ref:Player measurements on Wurm Online, November 2026, spells of 5 to 30 seconds.}
 - [code] Wurm Unlimited often uses a fixed time instead, so its skill per hour does not carry over.
 
 ## Channeling
@@ -60,7 +61,7 @@ Main article: [[Channeling]]
 ## Still to check
 
 - [open] Is a roll of exactly 40 in or out? The code excludes it.
-- [open] How exactly does skillgain grow with the length of an action?
+- [open] The measurements of time come from Channeling. Is it the same for other skills?
 
 ## See also
 

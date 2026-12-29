@@ -21,7 +21,7 @@ A label covers the paragraph, list item or table row it stands in. If it stands 
 
 - **Mechanics:** [[Skillgain]], [[Repairing]], [[Beehives and farming]], [[Flowers]], [[Weapons]]
 - **Meditation:** [[Meditation|how it works]], [[Special tiles|special tiles]], [[Meditation questions|questions and answers]], [[Meditation messages|messages]]
-- **Spells:** [[Bloodthirst]], [[Sorcery]]
+- **Spells:** [[Bloodthirst]], [[Sorcery]], [[Channeling]]
 - **Runes:** [[Runes|all runes and which tool they fit]]
 - **Items:** [[Item table]] with {ITEMS} craftable items, or [[Category: Items|items by category]]
 - **Skills:** [[Category: Skills|{SKILLS} skills]] with the items they make or use
@@ -29,7 +29,7 @@ A label covers the paragraph, list item or table row it stands in. If it stands 
 
 ## Wanted articles
 
-Links in red lead to pages that nobody has written yet: [[Body stamina]], [[Channeling]], [[Mining]], [[Digging]], [[Tree felling]], [[Butchering and filleting]], [[Alcohol and difficulty]], [[Vehicle speed]].
+Links in red lead to pages that nobody has written yet: [[Body stamina]], [[Mining]], [[Digging]], [[Tree felling]], [[Butchering and filleting]], [[Alcohol and difficulty]], [[Vehicle speed]].
 
 ## Calculators
 
