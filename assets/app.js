@@ -64,21 +64,23 @@
       return found;
     }
     function calc(w, s, metal) {
-      var m = w.metal ? METALS[metal] : METALS.Iron, q = s.ql / 100;
+      var m = w.metal ? METALS[metal] : METALS.Iron;
+      // Wurm Online raises the effective quality of weapons below 70 QL
+      var q = (s.ql < 70 ? 20 + 50 * (Math.sqrt(s.ql) - 1) / (Math.sqrt(70) - 1) : s.ql) / 100;
       var time = w.speed * m[1] * (1 - s.skill / 1000) + 0.5 - 0.5 * s.woa / 100;
       var style = s.aggressive && w.hands === 2 ? 0.9 : 1;
       // Wind of Ages power that brings the swing down to the shortest time, 3 seconds
       var need = Math.max(0, Math.ceil(((w.speed * m[1] * (1 - s.skill / 1000) + 0.5) * style - 3) / (0.5 * style) * 100 - 1e-6));
       time *= style;
       var hit = 1000 * w.base * (q * (1 + s.str / 300) * 0.75 + 2.4 * Math.max(0.05, 1 - (1 - q) * (1 - q)));
-      if (s.ench === 'bt') hit += q * s.pow;
+      if (s.ench === 'bt') hit *= 1 + q * s.pow / 30000;
       hit *= m[0] * (s.hunter ? m[2] : 1) * (1 + (s.str - 20) / 200);
       if (s.skill < 50) hit *= 0.8 + 0.2 * s.skill / 50;
       if (s.ench === 've') hit *= 0.8 + 0.2 * s.pow / 100;
       if (s.ench === 'rt') hit *= 1 + s.pow / 500;
       var extra = (s.ench === 'fa' ? s.pow / 300 : s.ench === 'ed' ? s.pow / 1000 : 0) * hit, poison = m[3] * hit;
-      // extra wounds of 500 points or less are dropped
-      hit += (extra > 500 ? extra : 0) + (poison > 500 ? poison : 0);
+      // extra wounds of 500 points or less are dropped, except for Flaming Aura and Frostbrand
+      hit += (extra > 500 || s.ench === 'fa' ? extra : 0) + (poison > 500 ? poison : 0);
       time = Math.max(3, time);
       return { hit: hit, time: time, dps: hit / time, need: need, mat: w.metal ? metal : '\u2013' };
     }

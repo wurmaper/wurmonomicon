@@ -181,51 +181,36 @@ HIT = 1000 * (.9 * 1.1 * .75 + 2.4 * .99)  # damage for 1 point of base damage a
 
 def best_setups():
     """Best metal and damage enchant for each weapon at QL 90, skill 90 and 30 body strength, against a hostile creature."""
-    def dps(w, m, woa, flat=0):
+    def dps(w, m, woa):
         time = (w['speed'] * m[1] * .91 + .5 - .5 * woa / 100) * (.9 if w['hands'] == 2 else 1)
-        return (HIT * w['base'] + flat) * m[0] * m[2] * (1 + m[3]) * 1.05 / max(3, time)
+        return HIT * w['base'] * m[0] * m[2] * (1 + m[3]) * 1.05 / max(3, time)
     rows = []
     for w in json.loads(read('content', 'weapons.json')):
         if not w['weapon']:
             continue
-        cells, last = [], None
+        cells = []
         for woa in (0, 100):
             top = 0
             for n, m in (METALS if w['metal'] else {'any': METALS['Iron']}).items():
                 if dps(w, m, woa) > top + 1e-6:
-                    top, name, last = dps(w, m, woa), n, m
+                    top, name = dps(w, m, woa), n
             cells += [name, '{:,.0f}'.format(top)]
-        aura, blood = top * 4 / 3, dps(w, last, 100, 9000)
-        cells += ['Bloodthirst' if blood > aura else 'Flaming Aura', '**{:,.0f}**'.format(max(aura, blood))]
-        rows.append((-max(aura, blood), '| %s | %d | %s |' % (cap(w['name']), w['hands'], ' | '.join(cells))))
-    return ('| Weapon | Hands | Best metal, no WoA | DPS | Best metal, WoA 100 | DPS | Best damage enchant | DPS with everything |\n|---|---|---|---|---|---|---|---|\n'
+        # Bloodthirst: QL/100 x power/30000
+        rows.append((-top, '| %s | %d | %s | **%s** |' % (cap(w['name']), w['hands'], ' | '.join(cells), '{:,.0f}'.format(top * 1.3))))
+    return ('| Weapon | Hands | Best metal, no WoA | DPS | Best metal, WoA 100 | DPS | With Bloodthirst 10,000 too |\n|---|---|---|---|---|---|---|\n'
             + '\n'.join(r for _, r in sorted(rows)))
-
-
-def bt_kills(rating, power=1000.0):
-    """Kills needed to bring Bloodthirst from 1000 to 10,000."""
-    n = 0
-    while power < 10000:
-        power += rating * (max(.5, 1 - (power - 5000) / 5000) if power > 5000 else 1)
-        n += 1
-    return n
 
 
 def bt_creatures():
     num = lambda v: '%g' % round(v, 1)
-    rows = ['| %s | %s | %s to %s | %s to %s | %s |' % (cap(c['name']), num(c['cr']), num(c['cr'] * .9), num(c['cr'] * 1.4), num(c['cr'] * .45), num(c['cr'] * .7),
-            '{:,}'.format(bt_kills(c['cr'] * 1.2))) for c in json.loads(read('content', 'creatures.json')) if c['name'] != 'Zombie']
-    return '| Creature | Rating | Per kill up to 5,000 | Per kill from 7,500 | Kills from 1,000 to 10,000 |\n|---|---|---|---|---|\n' + '\n'.join(rows)
+    rows = ['| %s | %s | %s to %s | %s |' % (cap(c['name']), num(c['cr']), num(c['cr'] * .9), num(c['cr'] * 1.4), '{:,}'.format(math.ceil(9000 / (c['cr'] * 1.2) - 1e-9)))
+            for c in json.loads(read('content', 'creatures.json')) if c['name'] != 'Zombie']
+    return '| Creature | Rating | Power per kill | Kills from 1,000 to 10,000 |\n|---|---|---|---|\n' + '\n'.join(rows)
 
 
-def bt_weapons():
-    rows = []
-    for w in json.loads(read('content', 'weapons.json')):
-        if w['weapon']:
-            hit = HIT * w['base']
-            beats = hit / 3 / .9
-            rows.append((beats, '| %s | +%.0f%% | %s |' % (cap(w['name']), 9000 / hit * 100, '{:,.0f}'.format(beats) if beats < 10000 else 'never')))
-    return '| Weapon | Damage from Bloodthirst 10,000 | Better than Flaming Aura 100 from |\n|---|---|---|\n' + '\n'.join(r for _, r in sorted(rows))
+def bt_bonus():
+    rows = ['| {:,} | '.format(p) + ' | '.join('+%.1f%%' % (q * p / 30000) for q in (70, 80, 90, 100)) + ' | %g%% |' % (p / 1000) for p in (100, 1000, 2500, 5000, 7500, 10000)]
+    return '| Power | 70 QL | 80 QL | 90 QL | 100 QL | Chance of infection |\n|---|---|---|---|---|---|\n' + '\n'.join(rows)
 
 
 def fast_table():
@@ -301,8 +286,7 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_WEAPONS}', bt_weapons),
-                           ('{BT_TOTAL}', lambda: '{:,}'.format(round(bt_kills(.1) / 10, -2)).replace('.0', '')),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_BONUS}', bt_bonus),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())
