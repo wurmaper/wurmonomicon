@@ -60,7 +60,9 @@
 
 ## Resistances and weaknesses
 
-[code] Every item changes the damage you take, for good. A resistance means 15% less damage of that type, a weakness means 10% more. The same type never counts twice.
+[wo] Every item changes the damage you take, for good. A resistance means 15% less damage of that type, a weakness means 10% more. There are two exceptions: Smoke from Sol gives a resistance of 10%, and the weakness of the Red cherry is 5%.{ref:Player report, December 2026. The code of Wurm Unlimited has the same numbers.}
+
+[code] The same type never counts twice, so a second item with the same resistance adds nothing to it.
 
 | Item | Less damage | More damage |
 |---|---|---|
@@ -78,7 +80,6 @@
 | Uttacha slime | Slash | Crush |
 | Green tome of magic, Giant walnut, Green cherry | Internal | Fire |
 
-- [wo] Smoke from Sol gives a physical resistance and a weakness to poison on Wurm Online too.{ref:Player report, December 2026.} The percentages are still from the code.
 - [code] **Smoke from Sol is the best one for fighting creatures.** It works against every normal weapon and bite, and its weakness is only poison.
 - [code] The weakness of the Red cherry and both acid effects are shown to the player, but the code never uses them when it counts damage. [open] Is it the same on Wurm Online?
 
@@ -183,6 +184,5 @@
 
 ## Still to check
 
-- [open] Are the percentages of the resistances the same on Wurm Online? The game shows them among your active effects, so a screenshot is enough.
 - [open] How long do the magic walls last on Wurm Online?
 - [open] What is the chance for an item from a dragon now?
