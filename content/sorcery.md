@@ -31,6 +31,8 @@
 | Giant walnut | Next to a tree | Druid | Lightning, Sprout Trees |
 | Green cherry | Next to a tree | Valkyrie / Berserker | Stoneskin |
 
+[wo] Smoke from Sol gives exactly this on Wurm Online. The titles window lists it as "Crone (Occultist)", and above a female character it shows as Crone.{ref:Player report, December 2026.}
+
 [code] What the places mean:
 
 - **Desert:** the 3×3 area is all sand, and there is also sand exactly 20 tiles away in all eight directions.
@@ -76,6 +78,7 @@
 | Uttacha slime | Slash | Crush |
 | Green tome of magic, Giant walnut, Green cherry | Internal | Fire |
 
+- [wo] Smoke from Sol gives a physical resistance and a weakness to poison on Wurm Online too.{ref:Player report, December 2026.} The percentages are still from the code.
 - [code] **Smoke from Sol is the best one for fighting creatures.** It works against every normal weapon and bite, and its weakness is only poison.
 - [code] The weakness of the Red cherry and both acid effects are shown to the player, but the code never uses them when it counts damage. [open] Is it the same on Wurm Online?
 
@@ -180,6 +183,6 @@
 
 ## Still to check
 
-- [open] Are the resistances on Wurm Online the same? The game shows them with numbers among your active effects, so a screenshot is enough.
+- [open] Are the percentages of the resistances the same on Wurm Online? The game shows them among your active effects, so a screenshot is enough.
 - [open] How long do the magic walls last on Wurm Online?
 - [open] What is the chance for an item from a dragon now?
