@@ -35,10 +35,11 @@ The skill in the heading is your **effective** skill, see [below](#your-effectiv
 
 ## Vessel
 
-- [code] It costs 5 favour and takes 30 seconds. You need at least 7.5 favour to start.
-- [code] **Favour stored in the gem is not lost.** The gem gives back twice as much as you put in. It takes as much as you have left, up to the QL of the gem.
+- [wo] A cast uses **7.5 favour** if you start as soon as you have that much: 5 for the spell and 2.5 that go into the gem. It takes 30 seconds.{ref:Player measurements on Wurm Online, November 2026.}
+- [code] With more favour left the gem takes more, up to its QL. For training, cast at 7.5 favour or use poor gems.
+- [code] **The stored favour is not lost.** The gem gives back twice as much as you put in. You can collect a whole pile of gems and take the favour out later.
 - [code] Taking the favour out lowers the QL of the gem by half of the favour you get. A gem below 1 QL is gone.
-- [wo] A gem **below 10 QL** stores nothing and loses 3 QL with each cast. That still gives skill, so poor gems are good for training.{ref:Player measurements on Wurm Online, November 2026. The code of Wurm Unlimited does the same.}
+- [wo] A gem **below 10 QL** stores nothing, so a cast uses only 5 favour. The gem loses 3 QL with each cast. That still gives skill, so poor gems are good for training.{ref:Player measurements on Wurm Online, November 2026. The code of Wurm Unlimited does the same.}
 - [code] A gem that already holds favour cannot be used again until you take the favour out.
 - [code] The difficulty is 70, so it is slow at low skill: with an effective skill of 40 only one cast in ten gives skill, with 70 it is two in five. A failure costs only 1 favour, so you lose time, not favour.
 
@@ -52,7 +53,9 @@ How it is counted:
 
 - The chance for a result from 0 to 40 comes from the roll formula in [[Skillgain]].
 - A failed cast costs only a **fifth** of the favour. That makes hard spells cheaper than they look.
-- The table leaves out attack spells, because they roll against the target, and spells with a cooldown above 1 minute.
+- The table leaves out attack spells, because they roll against the target, and all spells with a **cooldown**, because for training you cast again and again.
+- Spells for **PvP servers** are left out: Corrupt, Zombie Infestation and Land of the Dead do not work elsewhere, and Cleanse is only good against mycelium. Libila gets Strongwall only on PvP servers.
+- Vessel counts as 7.5 favour. What you get back from the gems later is extra.
 - Spells below 30 in every column are left out too.
 - The casting time of a few spells may differ on Wurm Online. The table has the values of Wurm Unlimited.
 

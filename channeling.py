@@ -26,16 +26,21 @@ def chances(skill, diff):
     return good / total, fail / total
 
 
+def cost(spell):
+    # Vessel also moves at least 2.5 favour into the gem.
+    return 7.5 if spell['name'] == 'Vessel' else spell['favor']
+
+
 def value(spell, skill):
     good, fail = chances(skill, spell['difficulty'])
-    return 100 * spell['time'] * good / (spell['favor'] * (1 - .8 * fail))
+    return 100 * spell['time'] * good / (cost(spell) * (1 - fail) + spell['favor'] / 5 * fail)
 
 
 # Corrupt only works on PvP servers, Cleanse needs mycelium.
 PVP = ('Corrupt', 'Cleanse')
-# Attack spells roll against the target, and long cooldowns rule out grinding.
+# Attack spells roll against the target, and a cooldown rules out casting again and again.
 USABLE = [dict(s, value={l: value(s, l) for l in LEVELS}) for s in SPELLS
-          if not s['offensive'] and s['cooldown'] <= 60 and s['time'] >= 5 and s['favor'] <= 100]
+          if not s['offensive'] and not s['cooldown'] and s['name'] not in PVP and s['time'] >= 5 and s['favor'] <= 100]
 
 
 def spell_table():
@@ -43,7 +48,7 @@ def spell_table():
     for s in sorted(USABLE, key=lambda s: (-s['value'][70], s['name'])):
         if max(s['value'].values()) < 30:
             continue
-        out += '| %s | %s | %d | %d | %d | %d s | %s |\n' % (s['name'] + (' (PvP)' if s['name'] in PVP else ''), ', '.join(s['gods']), s['faith'], s['difficulty'], s['favor'], s['time'],
+        out += '| %s | %s | %d | %d | %g | %d s | %s |\n' % (s['name'], ', '.join(s['gods']), s['faith'], s['difficulty'], cost(s), s['time'],
                                                           ' | '.join('%.0f' % s['value'][l] for l in LEVELS))
     return out
 
@@ -53,7 +58,7 @@ def god_table():
     for god in GODS:
         cells = []
         for l in LEVELS:
-            best = sorted((s for s in USABLE if god in s['gods'] and s['faith'] < 70 and s['name'] not in PVP), key=lambda s: (-round(s['value'][l]), s['name']))[:2]
+            best = sorted((s for s in USABLE if god in s['gods'] and s['faith'] < 70), key=lambda s: (-round(s['value'][l]), s['name']))[:2]
             cells.append(', '.join('%s (%.0f)' % (s['name'], s['value'][l]) for s in best))
         out += '| %s | %s |\n' % (god, ' | '.join(cells))
     return out
