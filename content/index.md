@@ -21,7 +21,7 @@ A label covers the paragraph, list item or table row it stands in. If it stands 
 
 - **Mechanics:** [[Skillgain]], [[Repairing]], [[Beehives and farming]], [[Flowers]], [[Weapons]]
 - **Meditation:** [[Meditation|how it works]], [[Special tiles|special tiles]], [[Meditation questions|questions and answers]], [[Meditation messages|messages]]
-- **Spells:** [[Bloodthirst]]
+- **Spells:** [[Bloodthirst]], [[Sorcery]]
 - **Runes:** [[Runes|all runes and which tool they fit]]
 - **Items:** [[Item table]] with {ITEMS} craftable items, or [[Category: Items|items by category]]
 - **Skills:** [[Category: Skills|{SKILLS} skills]] with the items they make or use
