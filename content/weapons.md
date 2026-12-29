@@ -20,10 +20,10 @@
 {BEST_SETUPS}
 
 - **Best one-handed weapon: an adamantine sickle.** Even without Wind of Ages it beats every other one-handed weapon that has Wind of Ages 100. The price is a rating penalty of 2, so in an even fight you hit about 4% less often and get hit about 3% more often. It also parries badly (20%).
-- **Best two-handed weapons: huge axe and metal staff.** With Wind of Ages 100 they are almost equal. The staff parries much better (100% against 20%).
+- **Best two-handed weapon: a metal staff with Bloodthirst.** A huge axe with Flaming Aura is almost equal. The staff parries much better (100% against 20%).
 - **Fast weapons** (base speed 3 or less) want adamantine. **Slow weapons with Wind of Ages** want glimmersteel, but adamantine is less than 2% behind and wears down more slowly.
 - Against hostile creatures silver gives the same DPS as adamantine. It wears down much faster.
-- **Damage enchant:** Flaming Aura and Frostbrand at power 100 add 33% to every weapon. Bloodthirst beats them only above the power in the last column. "Never" means not even at 10,000.
+- **Damage enchant:** Bloodthirst at 10,000 compared with Flaming Aura or Frostbrand at 100, which add 33% to every weapon. A weapon you use a lot gets to 10,000 by itself, see [[Bloodthirst]]. Only the heaviest weapons are better off with Flaming Aura.
 
 ## Swing time
 
@@ -91,13 +91,13 @@ The three axe columns show the DPS compared with iron, against a hostile creatur
 | Flaming Aura, Frostbrand | Extra wound of 33% of the hit |
 | Rotting Touch | 20% more damage and an infection. Your weapon wears down twice as fast |
 | Essence Drain | Extra wound of 10% of the hit, and heals you |
-| Bloodthirst | QL/100 × power added to the damage, so at most 10,000 per hit |
+| [[Bloodthirst]] | QL/100 × power added to the damage, so at most 10,000 per hit |
 | Venom | [wo] All damage becomes poison. 80% of normal damage at power 0, 100% at power 100{ref:Official patch notes of Wurm Online, 28 April 2026.} |
 | Nimbleness | 3.3 points of combat rating, so you hit more often and get hit less. No damage |
 
 A weapon can hold one enchant from the damage group (Flaming Aura, Frostbrand, Rotting Touch, Essence Drain, Bloodthirst, Venom, Life Transfer) and one from the speed group (Wind of Ages, Blessings of the Dark, Nimbleness). Circle of Cunning can be added to any of them except Blessings of the Dark, which already contains it.
 
-Bloodthirst adds the same amount to every weapon. That is why it helps light weapons the most.
+Bloodthirst adds the same amount to every weapon. That is why it helps light weapons the most. It grows with every creature you kill.
 
 ## Wear and rarity
 

@@ -119,7 +119,7 @@
     // A first power, so that choosing an enchant shows a difference at once.
     $('w-ench').addEventListener('change', function () {
       var p = $('w-pow'), bt = this.value === 'bt', v = parseFloat(p.value) || 0;
-      if (this.value && (!v || (bt && v <= 200))) p.value = bt ? 5000 : 90;
+      if (this.value && (!v || (bt && v <= 200))) p.value = bt ? 10000 : 90;
       if (!bt && v > 200) p.value = 90;
       show();
     });

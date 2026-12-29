@@ -4,7 +4,7 @@ import hashlib, html, json, math, os, re, shutil
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # file name: categories shown at the bottom of the article
 ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'meditation': ['Mechanics'], 'special-tiles': ['Mechanics'],
-            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'items': ['Items']}
+            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'bloodthirst': ['Spells', 'Mechanics'], 'items': ['Items']}
 LABELS = {'wo': 'Confirmed on WO', 'code': 'WU code', 'open': 'Unverified'}
 # Percent of rolls that give skill; simulated with the roll formula from the skillgain article.
 SG_DIFF = [1, 10, 20, 30, 40, 50, 60, 70, 80, 90]
@@ -176,27 +176,56 @@ def weapon_materials():
     return '| Material | Damage | Base swing time | Damage to hostile creatures | Small axe | Large axe | Huge axe | Wear | Parrying |\n|---|---|---|---|---|---|---|---|---|\n' + '\n'.join(rows)
 
 
+HIT = 1000 * (.9 * 1.1 * .75 + 2.4 * .99)  # damage for 1 point of base damage at QL 90 and 30 body strength
+
+
 def best_setups():
-    """Best material for each weapon at QL 90, skill 90 and 30 body strength, against a hostile creature."""
-    def dps(w, m, woa):
+    """Best metal and damage enchant for each weapon at QL 90, skill 90 and 30 body strength, against a hostile creature."""
+    def dps(w, m, woa, flat=0):
         time = (w['speed'] * m[1] * .91 + .5 - .5 * woa / 100) * (.9 if w['hands'] == 2 else 1)
-        return hit * w['base'] * m[0] * m[2] * (1 + m[3]) * 1.05 / max(3, time)
-    hit = 1000 * (.9 * 1.1 * .75 + 2.4 * .99)  # for 1 point of base damage
+        return (HIT * w['base'] + flat) * m[0] * m[2] * (1 + m[3]) * 1.05 / max(3, time)
     rows = []
     for w in json.loads(read('content', 'weapons.json')):
         if not w['weapon']:
             continue
-        cells, last = [], 0
+        cells, last = [], None
         for woa in (0, 100):
             top = 0
             for n, m in (METALS if w['metal'] else {'any': METALS['Iron']}).items():
                 if dps(w, m, woa) > top + 1e-6:
-                    top, name = dps(w, m, woa), n
+                    top, name, last = dps(w, m, woa), n, m
             cells += [name, '{:,.0f}'.format(top)]
-        bt = hit * w['base'] / 3 / .9  # Bloodthirst power that equals Flaming Aura 100
-        rows.append((-top, '| %s | %d | %s | %s |' % (cap(w['name']), w['hands'], ' | '.join(cells), '{:,.0f}'.format(bt) if bt < 10000 else 'never')))
-    return ('| Weapon | Hands | Best metal, no WoA | DPS | Best metal, WoA 100 | DPS | Bloodthirst beats Flaming Aura from |\n|---|---|---|---|---|---|---|\n'
+        aura, blood = top * 4 / 3, dps(w, last, 100, 9000)
+        cells += ['Bloodthirst' if blood > aura else 'Flaming Aura', '**{:,.0f}**'.format(max(aura, blood))]
+        rows.append((-max(aura, blood), '| %s | %d | %s |' % (cap(w['name']), w['hands'], ' | '.join(cells))))
+    return ('| Weapon | Hands | Best metal, no WoA | DPS | Best metal, WoA 100 | DPS | Best damage enchant | DPS with everything |\n|---|---|---|---|---|---|---|---|\n'
             + '\n'.join(r for _, r in sorted(rows)))
+
+
+def bt_kills(rating, power=1000.0):
+    """Kills needed to bring Bloodthirst from 1000 to 10,000."""
+    n = 0
+    while power < 10000:
+        power += rating * (max(.5, 1 - (power - 5000) / 5000) if power > 5000 else 1)
+        n += 1
+    return n
+
+
+def bt_creatures():
+    num = lambda v: '%g' % round(v, 1)
+    rows = ['| %s | %s | %s to %s | %s to %s | %s |' % (cap(c['name']), num(c['cr']), num(c['cr'] * .9), num(c['cr'] * 1.4), num(c['cr'] * .45), num(c['cr'] * .7),
+            '{:,}'.format(bt_kills(c['cr'] * 1.2))) for c in json.loads(read('content', 'creatures.json')) if c['name'] != 'Zombie']
+    return '| Creature | Rating | Per kill up to 5,000 | Per kill from 7,500 | Kills from 1,000 to 10,000 |\n|---|---|---|---|---|\n' + '\n'.join(rows)
+
+
+def bt_weapons():
+    rows = []
+    for w in json.loads(read('content', 'weapons.json')):
+        if w['weapon']:
+            hit = HIT * w['base']
+            beats = hit / 3 / .9
+            rows.append((beats, '| %s | +%.0f%% | %s |' % (cap(w['name']), 9000 / hit * 100, '{:,.0f}'.format(beats) if beats < 10000 else 'never')))
+    return '| Weapon | Damage from Bloodthirst 10,000 | Better than Flaming Aura 100 from |\n|---|---|---|\n' + '\n'.join(r for _, r in sorted(rows))
 
 
 def fast_table():
@@ -272,7 +301,8 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_WEAPONS}', bt_weapons),
+                           ('{BT_TOTAL}', lambda: '{:,}'.format(round(bt_kills(.1) / 10, -2)).replace('.0', '')),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())
@@ -293,7 +323,7 @@ def main():
         pages.append([i['url'], cap(i['name']), text, box, ['Items', cap(i['category'])]])
     for c, members in list(cats.items()):
         pages.append(['category-%s.html' % slug(c), 'Category: ' + c, '# Category: %s\n\n%s' % (c, item_rows(members)), [], ['Items']])
-    for c in ('Mechanics', 'Skills', 'Items'):
+    for c in ('Mechanics', 'Spells', 'Skills', 'Items'):
         members = [p[1] for p in pages if c in p[4] and (c != 'Items' or p[0].startswith('category-') or p[0] == 'items.html')]
         pages.append(['category-%s.html' % slug(c), 'Category: ' + c, '# Category: %s\n\n%s' % (c, '\n'.join('- [[%s]]' % m for m in sorted(members))), [], []])
     letters = {}
