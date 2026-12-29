@@ -1,10 +1,13 @@
 """Builds the Wurmonomicon site. Usage: py build.py  -> open docs/index.html"""
 import hashlib, html, json, math, os, re, shutil
 
+import runes
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # file name: categories shown at the bottom of the article
 ARTICLES = {'index': [], 'skillgain': ['Mechanics'], 'repairing': ['Mechanics', 'Skills'], 'meditation': ['Mechanics'], 'special-tiles': ['Mechanics'],
-            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'bloodthirst': ['Spells', 'Mechanics'], 'items': ['Items']}
+            'meditation-questions': ['Mechanics'], 'meditation-messages': ['Mechanics'], 'beehives': ['Mechanics'], 'flowers': ['Mechanics'], 'weapons': ['Mechanics', 'Items'], 'bloodthirst': ['Spells', 'Mechanics'], 'runes': ['Mechanics', 'Runes'], 'items': ['Items']}
+
 LABELS = {'wo': 'Confirmed on WO', 'code': 'WU code', 'open': 'Unverified'}
 # Percent of rolls that give skill; simulated with the roll formula from the skillgain article.
 SG_DIFF = [1, 10, 20, 30, 40, 50, 60, 70, 80, 90]
@@ -255,6 +258,9 @@ def item_page(i, by_name, uses):
          '| Use | On |\n|---|---|\n' + ways]
     if name in uses:
         t += ['## Used to make', '\n'.join('- [[%s]]' % cap(u) for u in sorted(uses[name]))]
+    t += runes.item_part(i)
+    if name.startswith('rune of'):
+        t.append('This is one of 66 runes you can make. See [[Runes]] for all of them.')
     t += ['## Improving and repairing', 'Improving uses %s. [[Repairing]] rolls against difficulty %g.' % ('the creation skill, ' + skill if len(i['skills']) == 1 else 'a creation skill', i['difficulty'])]
     box = [('Difficulty', '%g' % i['difficulty']), ('Weight', '%g kg' % i['kg']), ('Material', i['material']), ('Creation skill', skill)]
     if i['tool']:
@@ -268,6 +274,11 @@ def skill_title(s, by_name):
 
 def item_rows(items):
     return '| Item | Difficulty | Weight (kg) |\n|---|---|---|\n' + '\n'.join('| %s | %g | %g |' % (item_link(i), i['difficulty'], i['kg']) for i in sorted(items, key=lambda i: (i['difficulty'], i['name'])))
+
+
+def rune_marks():
+    return (('{RUNE_TABLE}', runes.big_table), ('{RUNE_TOOLS}', runes.tool_table), ('{RUNE_EFFECTS}', runes.effect_table),
+            ('{SCAVENGER_TABLE}', runes.scavenger_table), ('{VEIN_TABLE}', runes.vein_table))
 
 
 def main():
@@ -286,7 +297,7 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_BONUS}', bt_bonus),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups), ('{BT_CREATURES}', bt_creatures), ('{BT_BONUS}', bt_bonus), *rune_marks(),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())
@@ -305,9 +316,12 @@ def main():
     for i in items:
         text, box = item_page(i, by_name, uses)
         pages.append([i['url'], cap(i['name']), text, box, ['Items', cap(i['category'])]])
+    for r in runes.RUNES:
+        text, box = runes.rune_page(r)
+        pages.append(['rune-%s-%s.html' % (r['metal'], slug(r['god'])), runes.name(r), text, box, ['Runes']])
     for c, members in list(cats.items()):
         pages.append(['category-%s.html' % slug(c), 'Category: ' + c, '# Category: %s\n\n%s' % (c, item_rows(members)), [], ['Items']])
-    for c in ('Mechanics', 'Spells', 'Skills', 'Items'):
+    for c in ('Mechanics', 'Spells', 'Runes', 'Skills', 'Items'):
         members = [p[1] for p in pages if c in p[4] and (c != 'Items' or p[0].startswith('category-') or p[0] == 'items.html')]
         pages.append(['category-%s.html' % slug(c), 'Category: ' + c, '# Category: %s\n\n%s' % (c, '\n'.join('- [[%s]]' % m for m in sorted(members))), [], []])
     letters = {}
@@ -335,6 +349,8 @@ def main():
                 search.append([title, h[1] if h else '', file + ('#' + slug(h[1]) if h else ''), ' '.join(plain(part).split())])
         elif file.startswith('skill-'):
             search.append([title, '', file, 'Skill'])
+        elif file.startswith('rune-'):
+            search.append([title, '', file, dict(box)['Effect']])
         _, body, toc = convert(text.replace('{SKILLGAIN_TABLE}', skillgain_table()))
         body, refs = footnotes(body)
         if refs:

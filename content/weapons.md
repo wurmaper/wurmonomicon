@@ -129,6 +129,8 @@ A weapon with low QL also wears down faster. At 50 QL it takes twice as much dam
 - **Reduced weight:** a lighter weapon is easier to parry with. This is a small effect.
 - **Reduced damage taken** or **reduced decay:** the weapon wears down more slowly, so it keeps its QL longer.
 
+All runes are listed on the page [[Runes]].
+
 ## Critical hits
 
 - [wo] Since 11 March 2021 critical hits also work against creatures. They do 150% of the damage.{ref:Official patch notes of Wurm Online, 11 March 2021.}
