@@ -175,6 +175,29 @@ def weapon_materials():
     return '| Material | Damage | Base swing time | Damage to hostile creatures | Small axe | Large axe | Huge axe | Wear |\n|---|---|---|---|---|---|---|---|\n' + '\n'.join(rows)
 
 
+def best_setups():
+    """Best material for each weapon at QL 90, skill 90 and 30 body strength, against a hostile creature."""
+    def dps(w, m, woa):
+        time = (w['speed'] * m[1] * .91 + .5 - .5 * woa / 100) * (.9 if w['hands'] == 2 else 1)
+        return hit * w['base'] * m[0] * m[2] * (1 + m[3]) * 1.05 / max(3, time)
+    hit = 1000 * (.9 * 1.1 * .75 + 2.4 * .99)  # for 1 point of base damage
+    rows = []
+    for w in json.loads(read('content', 'weapons.json')):
+        if not w['weapon']:
+            continue
+        cells, last = [], 0
+        for woa in (0, 100):
+            top = 0
+            for n, m in (METALS if w['metal'] else {'any': METALS['Iron']}).items():
+                if dps(w, m, woa) > top + 1e-6:
+                    top, name = dps(w, m, woa), n
+            cells += [name, '{:,.0f}'.format(top)]
+        bt = hit * w['base'] / 3 / .9  # Bloodthirst power that equals Flaming Aura 100
+        rows.append((-top, '| %s | %d | %s | %s |' % (cap(w['name']), w['hands'], ' | '.join(cells), '{:,.0f}'.format(bt) if bt < 10000 else 'never')))
+    return ('| Weapon | Hands | Best metal, no WoA | DPS | Best metal, WoA 100 | DPS | Bloodthirst beats Flaming Aura from |\n|---|---|---|---|---|---|---|\n'
+            + '\n'.join(r for _, r in sorted(rows)))
+
+
 def fast_table():
     def need(speed, skill):
         v = math.ceil(max(0, speed * (1 - skill / 1000) + .5 - 3) / .5 * 100 - 1e-6)
@@ -248,7 +271,7 @@ def main():
     pages = []  # file, title, text, infobox, categories
     for name, c in ARTICLES.items():
         text = read('content', name + '.md').replace('{ITEMS}', str(len(items))).replace('{SKILLS}', str(len(skills)))
-        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table),
+        for mark, make in (('{CROP_TABLE}', crop_table), ('{HIVE_TABLE}', hive_table), ('{YIELD_TABLE}', yield_table), ('{WEAPON_MATERIALS}', weapon_materials), ('{FAST_WEAPONS}', fast_table), ('{BEST_SETUPS}', best_setups),
                            ('{MED_QUESTIONS}', lambda: meditation('questions')), ('{MED_MESSAGES}', lambda: meditation('messages'))):
             if mark in text:
                 text = text.replace(mark, make())

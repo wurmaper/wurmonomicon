@@ -13,6 +13,18 @@
 - **Not in the table:** bows, bare hands and unique artifacts.
 - **Not included in the numbers:** the fighting style's own damage bonus, critical hits, and bonuses from gods or meditation.
 
+## Best setup for each weapon
+
+[code] The weapon with the most DPS kills fastest. This is the best metal for each one, against a hostile creature, with QL 90, weapon skill 90 and body strength 30. Two-handed weapons use aggressive style, one-handed weapons normal style. For other values, choose "Best for each weapon" as the material in the table above.
+
+{BEST_SETUPS}
+
+- **Best one-handed weapon: an adamantine sickle.** Even without Wind of Ages it beats every other one-handed weapon that has Wind of Ages 100. The price is a rating penalty of 2, so in an even fight you hit about 4% less often, and it parries badly (20%).
+- **Best two-handed weapons: huge axe and metal staff.** With Wind of Ages 100 they are almost equal. The staff parries much better (100% against 20%).
+- **Fast weapons** (base speed 3 or less) want adamantine. **Slow weapons with Wind of Ages** want glimmersteel, but adamantine is less than 2% behind and wears down more slowly.
+- Against hostile creatures silver gives the same DPS as adamantine. It wears down much faster.
+- **Damage enchant:** Flaming Aura and Frostbrand at power 100 add 33% to every weapon. Bloodthirst beats them only above the power in the last column. "Never" means not even at 10,000.
+
 ## Swing time
 
 [code]

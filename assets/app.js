@@ -49,13 +49,22 @@
   function weaponTable(table) {
     var key = 'dps', dir = -1, mat = $('w-mat');
     var IDS = ['w-mat', 'w-style', 'w-woa', 'w-ench', 'w-pow', 'w-ql', 'w-skill', 'w-str', 'w-hunter', 'w-tools', 'w-hands'];
-    Object.keys(METALS).forEach(function (m) { el('option', m, mat).value = m; });
+    Object.keys(METALS).concat('Best').forEach(function (m) { el('option', m === 'Best' ? 'Best for each weapon' : m, mat).value = m; });
     function val(id, lo, hi) {
       var v = parseFloat($(id).value.replace(',', '.'));
       return Math.min(hi, Math.max(lo, isNaN(v) ? lo : v));
     }
-    function calc(w, s) {
-      var m = w.metal ? METALS[s.mat] : METALS.Iron, q = s.ql / 100;
+    function best(w, s) {
+      var found;
+      if (!w.metal) return calc(w, s, 'Iron');
+      Object.keys(METALS).forEach(function (m) {
+        var r = calc(w, s, m);
+        if (!found || r.dps > found.dps + 1e-6) found = r;
+      });
+      return found;
+    }
+    function calc(w, s, metal) {
+      var m = w.metal ? METALS[metal] : METALS.Iron, q = s.ql / 100;
       var time = w.speed * m[1] * (1 - s.skill / 1000) + 0.5 - 0.5 * s.woa / 100;
       var style = s.aggressive && w.hands === 2 ? 0.9 : 1;
       // Wind of Ages power that brings the swing down to the shortest time, 3 seconds
@@ -71,18 +80,18 @@
       // extra wounds of 500 points or less are dropped
       hit += (extra > 500 ? extra : 0) + (poison > 500 ? poison : 0);
       time = Math.max(3, time);
-      return { hit: hit, time: time, dps: hit / time, need: need };
+      return { hit: hit, time: time, dps: hit / time, need: need, mat: w.metal ? metal : '\u2013' };
     }
     function show() {
       var ench = $('w-ench').value;
       var s = { mat: mat.value, aggressive: $('w-style').value === '1', woa: val('w-woa', 0, 200), ench: ench, pow: val('w-pow', 0, ench === 'bt' ? 10000 : 200),
         ql: val('w-ql', 1, 100), skill: val('w-skill', 1, 100), str: val('w-str', 1, 100), hunter: $('w-hunter').checked };
-      var plain = { mat: 'Iron', ql: s.ql, skill: s.skill, str: s.str, hunter: s.hunter, woa: 0, pow: 0 };
+      var plain = { ql: s.ql, skill: s.skill, str: s.str, hunter: s.hunter, woa: 0, pow: 0 };
       var hands = $('w-hands').value, tools = $('w-tools').checked;
       var rows = WEAPONS.filter(function (w) { return (tools || w.weapon) && (!hands || w.hands === +hands); }).map(function (w) {
-        var r = calc(w, s);
+        var r = s.mat === 'Best' ? best(w, s) : calc(w, s, s.mat);
         for (var k in w) r[k] = w[k];
-        r.gain = (r.dps / calc(w, plain).dps - 1) * 100;
+        r.gain = (r.dps / calc(w, plain, 'Iron').dps - 1) * 100;
         return r;
       }).sort(function (a, b) {
         var c = a[key] < b[key] ? -1 : a[key] > b[key] ? 1 : 0;
@@ -93,6 +102,7 @@
       rows.forEach(function (r) {
         var tr = el('tr', '', body), first = el('td', r.url ? '' : r.name, tr);
         if (r.url) el('a', r.name, first).href = r.url;
+        el('td', r.mat, tr);
         var gain = Math.abs(r.gain) < 0.05 ? '0%' : (r.gain > 0 ? '+' : '\u2212') + Math.abs(r.gain).toFixed(1) + '%';
         [Math.round(r.dps).toLocaleString('en'), gain, Math.round(r.hit).toLocaleString('en'), r.time.toFixed(2), r.need ? r.need > 100 ? 'all' : 'up to ' + r.need : 'none', r.hands].forEach(function (v) { el('td', String(v), tr).className = 'n'; });
         el('td', s.ench === 've' ? 'poison' : r.type, tr);
@@ -116,7 +126,7 @@
     table.tHead.addEventListener('click', function (e) {
       var k = e.target.dataset.k;
       if (!k) return;
-      dir = k === key ? -dir : { name: 1, type: 1, skill: 1, time: 1, speed: 1, penalty: 1, need: 1 }[k] || -1;
+      dir = k === key ? -dir : { name: 1, mat: 1, type: 1, skill: 1, time: 1, speed: 1, penalty: 1, need: 1 }[k] || -1;
       key = k;
       show();
     });
