@@ -36,7 +36,7 @@ What to do with such a weapon:
 
 - **Do not make it from glimmersteel for the speed.** Adamantine and seryll do more, and silver does too against hostile creatures.
 - **Skip Wind of Ages and Blessings of the Dark, and cast Nimbleness instead.** Nimbleness cannot be combined with either of them, so it only fits when there is no Wind of Ages.
-- **For skillgain, add Circle of Cunning.** It goes together with Nimbleness and with every damage enchant. Only Blessings of the Dark makes it pointless, because that is Wind of Ages and Circle of Cunning in one.
+- **Always add Circle of Cunning,** also for normal hunting. You fight anyway, so take the extra skill. It goes together with Nimbleness and with every damage enchant. Only Blessings of the Dark makes it pointless, because that is Wind of Ages and Circle of Cunning in one.
 
 Nimbleness of 100 gives 3.3 combat rating. In an even fight, with 20 rating on both sides, you hit about 5% more often and get hit about 5% less often. Against a much weaker target it does less.
 
@@ -53,7 +53,7 @@ Nimbleness of 100 gives 3.3 combat rating. In an even fight, with 20 rating on b
 - Weapon skill below 50 costs up to 20% of the damage. Above 50 it adds no damage, only speed.
 - Aggressive style can add up to 25% more damage, depending on the aggressive fighting skill and a roll. The table leaves this out.
 - Defensive style takes away 20% to 50% of the damage.
-- **Rarity adds no damage and no speed.** It only raises the critical hit chance, by 10%, 30% or 50% of its value.
+- **Rarity adds no damage and no speed,** but it is still worth it. See [Wear and rarity](#wear-and-rarity).
 
 ## Materials
 
@@ -61,9 +61,10 @@ Nimbleness of 100 gives 3.3 combat rating. In an even fight, with 20 rating on b
 
 {WEAPON_MATERIALS}
 
-The last three columns show the DPS compared with iron, against a hostile creature, with no Wind of Ages, in normal style, at skill 90. Glimmersteel helps fast weapons less because of the limit of 3 seconds.
+The three axe columns show the DPS compared with iron, against a hostile creature, with no Wind of Ages, in normal style, at skill 90. Glimmersteel helps fast weapons less because of the limit of 3 seconds.
 
-- Iron and steel are equal here. Steel only does 2.5% more damage to the armour of the target.
+- **Wear** is how fast the weapon itself takes damage when you hit.
+- Iron and steel have the same DPS. Steel wears down 20% more slowly and does 2.5% more damage to the armour of the target.
 - Copper and lead add a poison wound of 30% and 75% of the hit. That does not make up for their low damage.
 
 ## Enchants
@@ -74,7 +75,7 @@ The last three columns show the DPS compared with iron, against a hostile creatu
 |---|---|
 | Wind of Ages, Blessings of the Dark | 0.5 seconds faster swing |
 | Flaming Aura, Frostbrand | Extra wound of 33% of the hit |
-| Rotting Touch | 20% more damage and an infection |
+| Rotting Touch | 20% more damage and an infection. Your weapon wears down twice as fast |
 | Essence Drain | Extra wound of 10% of the hit, and heals you |
 | Bloodthirst | QL/100 × power added to the damage, so at most 10,000 per hit |
 | Venom | [wo] All damage becomes poison. 80% of normal damage at power 0, 100% at power 100{ref:Official patch notes of Wurm Online, 28 April 2026.} |
@@ -84,13 +85,28 @@ A weapon can hold one enchant from the damage group (Flaming Aura, Frostbrand, R
 
 Bloodthirst adds the same amount to every weapon. That is why it helps light weapons the most.
 
+## Wear and rarity
+
+[code] A rare weapon is always better than a normal one. It wears down more slowly, and it loses less QL when you [[Repairing|repair]] it:
+
+| Rarity | Wear in combat | QL lost in a repair | Both together | Critical hit chance |
+|---|---|---|---|---|
+| Normal | 100% | 100% | 100% | × 1 |
+| Rare | 90% | 50% | 45% | × 1.1 |
+| Supreme | 81% | 33% | 27% | × 1.3 |
+| Fantastic | 73% | 25% | 18% | × 1.5 |
+
+So over the same number of hits a rare weapon loses less than half as much QL. That means less improving, and more damage, because damage depends on QL.
+
+A weapon with low QL also wears down faster. At 50 QL it takes twice as much damage as at 100 QL.
+
 ## Runes
 
 [code] **No rune changes the damage or the swing time.** The combat code never looks at them, and that includes runes with "usage speed". Some runes help in other ways:
 
 - **Skill level on skill checks:** better rolls when you parry with the weapon.
 - **Reduced weight:** a lighter weapon is easier to parry with. This is a small effect.
-- **Reduced damage taken:** the weapon wears down more slowly, so it keeps its QL longer.
+- **Reduced damage taken** or **reduced decay:** the weapon wears down more slowly, so it keeps its QL longer.
 
 ## Critical hits
 
