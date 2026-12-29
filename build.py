@@ -157,13 +157,14 @@ def far_map():
 
 # damage, swing time, damage to hostile creatures, extra poison wound
 METALS = {'Iron': (1, 1, 1, 0), 'Steel': (1, 1, 1, 0), 'Adamantine': (1.1, 1, 1, 0), 'Glimmersteel': (1, .9, 1, 0), 'Seryll': (1.05, .95, 1, 0),
-          'Silver': (1, 1, 1.1, 0), 'Electrum': (1, 1.025, 1.05, 0), 'Gold': (.975, 1.05, 1, 0), 'Brass': (.99, 1, 1, 0), 'Bronze': (.985, 1, 1, 0),
+          'Silver': (1, 1, 1.1, 0), 'Empyrean': (1, 1, 1.075, 0), 'Electrum': (1, 1.025, 1.05, 0), 'Gold': (.975, 1.05, 1, 0), 'Brass': (.99, 1, 1, 0), 'Bronze': (.985, 1, 1, 0),
           'Tin': (.925, .96, 1, 0), 'Zinc': (.9, .95, 1, 0), 'Copper': (.65, 1, 1, .3), 'Lead': (.5, 1, 1, .75)}
 
 
 # how fast the weapon itself wears down
 WEAR = {'Steel': .8, 'Adamantine': .4, 'Glimmersteel': .6, 'Seryll': .5, 'Silver': 1.025, 'Electrum': .9, 'Gold': 1.2, 'Brass': .95, 'Bronze': .9,
         'Tin': 1.2, 'Zinc': 1.25, 'Copper': 1.15, 'Lead': 1.3}
+PARRY = {'Empyrean': 1.05, 'Silver': .975, 'Tin': .95}
 
 
 def weapon_materials():
@@ -171,8 +172,8 @@ def weapon_materials():
         time = lambda k: max(3, speed * k * .91 + .5)
         return (m[0] * m[2] * (1 + m[3]) / time(m[1]) * time(1) - 1) * 100
     sign = lambda v: '0' if abs(v) < .05 else ('%+.1f%%' % v).replace('-', '\u2212').replace('.0%', '%')
-    rows = ['| %s | ' % n + ' | '.join([sign((m[0] - 1) * 100), sign((m[1] - 1) * 100), sign((m[2] - 1) * 100)] + [sign(gain(s, m)) for s in (3, 4, 6)] + [sign((WEAR.get(n, 1) - 1) * 100)]) + ' |' for n, m in METALS.items()]
-    return '| Material | Damage | Base swing time | Damage to hostile creatures | Small axe | Large axe | Huge axe | Wear |\n|---|---|---|---|---|---|---|---|\n' + '\n'.join(rows)
+    rows = ['| %s | ' % ('[open] Empyrean' if n == 'Empyrean' else n) + ' | '.join([sign((m[0] - 1) * 100), sign((m[1] - 1) * 100), sign((m[2] - 1) * 100)] + [sign(gain(s, m)) for s in (3, 4, 6)] + ['?' if n == 'Empyrean' else sign((WEAR.get(n, 1) - 1) * 100), sign((PARRY.get(n, 1) - 1) * 100)]) + ' |' for n, m in METALS.items()]
+    return '| Material | Damage | Base swing time | Damage to hostile creatures | Small axe | Large axe | Huge axe | Wear | Parrying |\n|---|---|---|---|---|---|---|---|---|\n' + '\n'.join(rows)
 
 
 def best_setups():

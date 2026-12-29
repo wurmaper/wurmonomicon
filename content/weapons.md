@@ -19,7 +19,7 @@
 
 {BEST_SETUPS}
 
-- **Best one-handed weapon: an adamantine sickle.** Even without Wind of Ages it beats every other one-handed weapon that has Wind of Ages 100. The price is a rating penalty of 2, so in an even fight you hit about 4% less often, and it parries badly (20%).
+- **Best one-handed weapon: an adamantine sickle.** Even without Wind of Ages it beats every other one-handed weapon that has Wind of Ages 100. The price is a rating penalty of 2, so in an even fight you hit about 4% less often and get hit about 3% more often. It also parries badly (20%).
 - **Best two-handed weapons: huge axe and metal staff.** With Wind of Ages 100 they are almost equal. The staff parries much better (100% against 20%).
 - **Fast weapons** (base speed 3 or less) want adamantine. **Slow weapons with Wind of Ages** want glimmersteel, but adamantine is less than 2% behind and wears down more slowly.
 - Against hostile creatures silver gives the same DPS as adamantine. It wears down much faster.
@@ -76,6 +76,8 @@ Nimbleness of 100 gives 3.3 combat rating. In an even fight, with 20 rating on b
 The three axe columns show the DPS compared with iron, against a hostile creature, with no Wind of Ages, in normal style, at skill 90. Glimmersteel helps fast weapons less because of the limit of 3 seconds.
 
 - **Wear** is how fast the weapon itself takes damage when you hit.
+- **Parrying:** with a silver or tin weapon you wait a little longer between parries, with empyrean a little less.
+- **Empyrean** is not in Wurm Unlimited. Its numbers come from Wurmpedia and nobody has checked them. The other metals in that list match the code.
 - Iron and steel have the same DPS. Steel wears down 20% more slowly and does 2.5% more damage to the armour of the target.
 - Copper and lead add a poison wound of 30% and 75% of the hit. That does not make up for their low damage.
 
@@ -132,7 +134,9 @@ A weapon with low QL also wears down faster. At 50 QL it takes twice as much dam
 
 - **Reach** sets the best distance to the target: 1 metre plus 0.3 metres for each point. If you are off by more than 1 metre, you lose 1 point of combat rating, and by more than 2 metres, 2 points.
 - **Parry %** is the chance that a parry is tried at all. After that you still need a roll. Swords parry about twice as easily as other weapons of the same weight, and light weapons parry more easily than heavy ones.
-- **Rating penalty** is taken from your combat rating while you use the weapon. Most tools have one.
+- **Rating penalty** is taken from your combat rating while you hold the weapon. Combat rating decides how often you hit and how often you get hit. The penalty does not touch the damage, the swing time, your skill or the skillgain.
+- The sickle, the scythe and the huge club have a penalty of 2, the butchering knife 1, and most tools 2 to 5. Nimbleness of 60 makes up for a penalty of 2.
+- The same number has a second use outside combat. When you create an item with a weapon in hand, you only train the skill of that weapon if it has a penalty. So a carving knife or a hatchet gains skill from creating items, and a small axe does not.
 
 ## Changes on Wurm Online
 
@@ -140,5 +144,6 @@ A weapon with low QL also wears down faster. At 50 QL it takes twice as much dam
 
 ## Still to check
 
+- [open] Empyrean: damage to hostile creatures, parrying and wear.
 - [open] Base damage of the huge club. The code says 8, an old player spreadsheet says 7.
 - [open] Are base damage and base speed still the same on Wurm Online? The official patch notes since June 2020 that we searched mention no change.

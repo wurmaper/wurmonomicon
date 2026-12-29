@@ -49,7 +49,7 @@
   function weaponTable(table) {
     var key = 'dps', dir = -1, mat = $('w-mat');
     var IDS = ['w-mat', 'w-style', 'w-woa', 'w-ench', 'w-pow', 'w-ql', 'w-skill', 'w-str', 'w-hunter', 'w-tools', 'w-hands'];
-    Object.keys(METALS).concat('Best').forEach(function (m) { el('option', m === 'Best' ? 'Best for each weapon' : m, mat).value = m; });
+    Object.keys(METALS).concat('Best').forEach(function (m) { el('option', m === 'Best' ? 'Best for each weapon' : m === 'Empyrean' ? 'Empyrean (unverified)' : m, mat).value = m; });
     function val(id, lo, hi) {
       var v = parseFloat($(id).value.replace(',', '.'));
       return Math.min(hi, Math.max(lo, isNaN(v) ? lo : v));
