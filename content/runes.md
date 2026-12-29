@@ -79,9 +79,9 @@ Fewer than 1 in 100 tools have at least 10% of both. A tool with any amount of b
 
 A pickaxe with **usage speed and gathered QL** is an end-game tool. It is worth the best you can add:
 
-1. **A strange bone.** [code] It gives the item the rarity of the bone. The runes and enchants stay. The bone does nothing if the item already has the same or a higher rarity.
-2. **Enchants,** such as Wind of Ages and Circle of Cunning. If the item already has some, new casts can raise them.
-3. **Improving** to a high QL.
+- **A strange bone.** [code] It gives the item the rarity of the bone. The runes and enchants stay. The bone does nothing if the item already has the same or a higher rarity.
+- **Enchants,** such as Wind of Ages and Circle of Cunning. If the item already has some, new casts can raise them.
+- **Improving** to a high QL.
 
 [code] What rarity does for a pickaxe:
 
